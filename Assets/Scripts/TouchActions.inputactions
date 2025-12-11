@@ -29,7 +29,7 @@
                 {
                     "name": "",
                     "id": "06c2ba9a-4bc9-4f57-bbb8-3df11a85d932",
-                    "path": "<Touchscreen>/primaryTouch/position",
+                    "path": "<Touchscreen>/primaryTouch/startPosition",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

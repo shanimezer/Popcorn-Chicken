@@ -17,17 +17,20 @@ public class TouchManagerScript : MonoBehaviour
 
     private void OnEnable()
     {
-        TouchPressAction.performed += TouchPressAction_performed;
+        TouchPositionAction.performed += TouchPressAction_performed;
     }
     private void OnDisable()
     {
-        TouchPressAction.performed -= TouchPressAction_performed;
+        TouchPositionAction.performed -= TouchPressAction_performed;
     }
 
     private void TouchPressAction_performed(InputAction.CallbackContext context)
     {
-        float value = context.ReadValue<float>();
-        Debug.Log($"touched is {value}");
+        Vector3 position = Camera.main.ScreenToWorldPoint(TouchPositionAction.ReadValue<Vector2>());
+
+        Debug.Log($"touched at {position.x},{position.y}");
+        
+
     }
 
     
