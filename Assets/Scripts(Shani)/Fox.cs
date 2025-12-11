@@ -1,47 +1,101 @@
 using System;
+using System.Collections.Generic;
+using System.Threading.Tasks;
 using UnityEngine;
 
 public class Fox : MonoBehaviour, IDamagable
 {
     public int health { get; set; }
+    [SerializeField] private Rigidbody2D _rb;  
+    [SerializeField] private float speed;
+   
+    [SerializeField] private GameObject _target;
+    [SerializeField] private GameObject[] _chickens;
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        Walk();
-    }
+    [SerializeField] private float freezeTimer;
 
+    
+
+    private void Start()
+    {
+        _rb = GetComponent<Rigidbody2D>();
+       // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
+        
+    }
+    
     // Update is called once per frame
     void Update()
     {
+        _chickens = GameObject.FindGameObjectsWithTag("Chicken");
         
+         if (_chickens.Length > 0)
+        {
+            _target = GetNearestChicken().gameObject;
+            Walk();   
+        }
+    }
+    
+    public GameObject GetNearestChicken()
+    {
+        GameObject nearestChicken = _chickens[0];
+        float distanceToNearest = Vector3.Distance(transform.position, nearestChicken.transform.position);
+
+        for (int i = 1; i < _chickens.Length; i++)
+        {
+            float distanceToCurrent =  Vector3.Distance(transform.position, _chickens[i].transform.position);
+
+            if (distanceToCurrent < distanceToNearest)
+            {
+                nearestChicken = _chickens[i];
+                distanceToNearest = distanceToCurrent;
+            }
+        }
+        return nearestChicken;
+    }
+
+    //Fina a Random Chicken
+    void findTarget()
+    {
+        _target = GameObject.FindGameObjectWithTag("Chicken");
     }
 
     public void Walk()
     {
-        //Walk to the nearest chicken
-    }
-
-    public void OnCollisionEnter(Collision other)
-    {
-        throw new NotImplementedException();
-        
-        //If other == chicken
-        //Stop walk
-        Eat(other.gameObject);
-        //Wait until finish eating 
-        Walk();
-    }
-
-    private void Eat(GameObject otherGameObject)
-    {
-        throw new NotImplementedException(); 
-        //load animation
+        if (freezeTimer > 0)
+        {
+            Debug.Log("freezing");
+            freezeTimer -= Time.deltaTime;
+            return;
+        }
+        Vector3 pos = Vector3.MoveTowards(transform.position, _target.transform.position, speed * Time.deltaTime);
+        _rb.MovePosition(pos);
     }
     
+    public async void OnCollisionEnter2D(Collision2D other)
+    {
+        Debug.Log("Collision with " + other.gameObject.tag);
+        if (other.gameObject.tag == "Chicken")
+        {
+            _target = null; 
+            Destroy(other.gameObject);
+            Eat();
+        }
+    }
+     private void Eat()
+    {
+        //load animation
+        Freeze(0.5f);  
+        Debug.Log("Eat");
+    }
+
     public void TakeExplosionForce(int amount)
     {
         throw new System.NotImplementedException();
+    }
+    
+    public void Freeze(float duration)
+    {
+        freezeTimer = duration;
     }
 
     public void Die()
