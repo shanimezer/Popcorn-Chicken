@@ -13,6 +13,7 @@ public class Fox : MonoBehaviour, IDamagable
     [SerializeField] private GameObject[] _chickens;
     
     [SerializeField] private float freezeTimer;
+    [SerializeField] private float stopMovingDuration = 0.5f;
 
     
 
@@ -84,7 +85,7 @@ public class Fox : MonoBehaviour, IDamagable
      private void Eat()
     {
         //load animation
-        Freeze(0.5f);  
+        StopMoving(stopMovingDuration);  
         Debug.Log("Eat");
     }
 
@@ -93,7 +94,7 @@ public class Fox : MonoBehaviour, IDamagable
         throw new System.NotImplementedException();
     }
     
-    public void Freeze(float duration)
+    public void StopMoving(float duration)
     {
         freezeTimer = duration;
     }
