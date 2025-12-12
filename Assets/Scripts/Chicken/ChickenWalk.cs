@@ -24,6 +24,7 @@ public class ChickenWalk : MonoBehaviour
     private void Start()
     {
         ChickenWalkCycle();
+        Debug.Log("Walk Cycle Started");
     }
 
     private void Update()
@@ -45,7 +46,7 @@ public class ChickenWalk : MonoBehaviour
 
         await AwaitForRandomDuration(StopDurationRange);
 
-        Debug.Log("restarting cycle");
+        //Debug.Log("restarting cycle");
         ChickenWalkCycle();
 
     }
