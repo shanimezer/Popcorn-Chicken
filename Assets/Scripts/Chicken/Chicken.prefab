@@ -50,7 +50,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChickenWalk
   WalkSpeed: 0.4
   StopDurationRange: 64000000e8030000
-  WalkDurationRange: f4010000bc020000
+  WalkDurationRange: 64000000bc020000
   IsWalking: 1
   myRb: {fileID: 7543960532790541709}
 --- !u!114 &8705816498585174864
@@ -60,12 +60,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5940642122784996153}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8a7dca3f79bcdd64cba3811c4217bd89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TapExplode
   ChickenHitBox: {fileID: -1545799452276930899}
+  ExplosionRange: 0
 --- !u!212 &5916824276326607880
 SpriteRenderer:
   m_ObjectHideFlags: 0
