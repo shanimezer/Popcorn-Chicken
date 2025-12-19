@@ -2,11 +2,14 @@ using UnityEngine;
 using Unity.Collections;
 using Unity.Mathematics;
 using System.Threading.Tasks;
+using Cysharp.Threading.Tasks;
 using System;
+using Unity.VisualScripting;
+
 
 public class ChickenWalk : MonoBehaviour
 {
-
+    //code is causing issues due to pure async, switch to uniTask
 
 
     // Walking Stats
@@ -20,6 +23,7 @@ public class ChickenWalk : MonoBehaviour
 
     [SerializeField]
     private Rigidbody2D myRb;
+    private GameObject ThisObject;
 
     private void Start()
     {
@@ -34,7 +38,7 @@ public class ChickenWalk : MonoBehaviour
         }
     }
 
-    private async void ChickenWalkCycle() 
+    private async UniTask ChickenWalkCycle() 
     {
         WalkDirection = Generatedirection();
         IsWalking = true;
@@ -45,10 +49,20 @@ public class ChickenWalk : MonoBehaviour
 
         await AwaitForRandomDuration(StopDurationRange);
 
-        Debug.Log("restarting cycle");
-        ChickenWalkCycle();
-
+        ResetChickenWalkCycle();
     }
+    private void ResetChickenWalkCycle() 
+    {
+        if (this)
+        {
+            if (this.enabled)
+            {
+                Debug.Log("restarting cycle");
+                ChickenWalkCycle();
+            }
+        }
+    }
+
 
     private Vector2 Generatedirection() 
     { 
