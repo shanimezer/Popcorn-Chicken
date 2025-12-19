@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fox
   _rb: {fileID: 1220156571099002265}
-  speed: 100
+  speed: 50
   _target: {fileID: 0}
   _chickens: []
   freezeTimer: 0

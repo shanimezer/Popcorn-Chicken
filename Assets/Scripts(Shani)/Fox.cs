@@ -10,9 +10,9 @@ public class Fox : MonoBehaviour, IDamagable
     [SerializeField] private float speed;
    
     [SerializeField] private GameObject _target;
-    [SerializeField] private GameObject[] _chickens;
+    private GameObject[] _chickens;
     
-    [SerializeField] private float freezeTimer;
+    private float freezeTimer;
     [SerializeField] private float stopMovingDuration = 0.5f;
 
     
