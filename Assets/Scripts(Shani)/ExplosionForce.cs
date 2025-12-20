@@ -8,13 +8,9 @@ public class ExplosionForce : MonoBehaviour
     
     public GameObject explosion;
 
-    private void OnCollisionEnter2D(Collision2D other)
-    {
-        Explode();
-    }
-
-    void Explode()
-    { Debug.Log("Explosion");
+    public void Explode()
+    { 
+        Debug.Log("🐔 BOOM");
        GameObject _exp = Instantiate(explosion, transform.position, transform.rotation);
         Destroy(_exp, 1.5f);
         
