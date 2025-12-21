@@ -128,6 +128,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.76
       objectReference: {fileID: 0}
@@ -170,6 +182,14 @@ PrefabInstance:
     - target: {fileID: 2829321021347160754, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_Name
       value: Chicken L
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: WalkSpeed
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: 'WalkDurationRange.Array.data[1]'
+      value: 700
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -357,6 +377,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.6
       objectReference: {fileID: 0}
@@ -399,6 +431,14 @@ PrefabInstance:
     - target: {fileID: 2829321021347160754, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_Name
       value: Chicken L (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: WalkSpeed
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: 'WalkDurationRange.Array.data[1]'
+      value: 700
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -490,6 +530,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.36
       objectReference: {fileID: 0}
@@ -532,6 +584,14 @@ PrefabInstance:
     - target: {fileID: 2829321021347160754, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_Name
       value: Chicken L (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: WalkSpeed
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: 'WalkDurationRange.Array.data[1]'
+      value: 700
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -821,6 +881,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0
       objectReference: {fileID: 0}
@@ -863,6 +935,14 @@ PrefabInstance:
     - target: {fileID: 2829321021347160754, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_Name
       value: Chicken L (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: WalkSpeed
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: 'WalkDurationRange.Array.data[1]'
+      value: 700
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1060,6 +1140,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.84
       objectReference: {fileID: 0}
@@ -1103,6 +1195,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chicken L (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: WalkSpeed
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: 'WalkDurationRange.Array.data[1]'
+      value: 700
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1116,6 +1216,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.02
+      objectReference: {fileID: 0}
     - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.25
@@ -1159,6 +1271,14 @@ PrefabInstance:
     - target: {fileID: 2829321021347160754, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_Name
       value: Chicken L (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: WalkSpeed
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: 'WalkDurationRange.Array.data[1]'
+      value: 700
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1500,6 +1620,10 @@ PrefabInstance:
       propertyPath: m_LinearDamping
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 5844976258755296372, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
+      propertyPath: speed
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6240215836447326839, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: m_Name
       value: Fox
@@ -1518,11 +1642,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6947224074817540175, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.67
+      value: 0.02
       objectReference: {fileID: 0}
     - target: {fileID: 6947224074817540175, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.52
+      value: -1.92
       objectReference: {fileID: 0}
     - target: {fileID: 6947224074817540175, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: m_LocalPosition.z
