@@ -5,8 +5,11 @@ public class TouchManager : MonoBehaviour
 {
     private PlayerInput playerInput;
     
-   private InputAction touchPositionAction;
+    private InputAction touchPositionAction;
     private InputAction doubleTapAction;
+
+    [SerializeField]
+    private Camera mainCamera;
 
     private void Awake()
     {
@@ -51,15 +54,18 @@ public class TouchManager : MonoBehaviour
         }
         
         Vector2 screenPos = touchPositionAction.ReadValue<Vector2>();
-        Vector2 worldPos = Camera.main.ScreenToWorldPoint(screenPos);
-        
+
+        Debug.Log(screenPos);
+
+        Vector2 worldPos = mainCamera.ScreenToWorldPoint(screenPos);
+
         Collider2D hit = Physics2D.OverlapPoint(worldPos);
-        
+
         if (hit != null && hit.CompareTag("Chicken"))
         {
             hit.GetComponent<ExplosionForce>().Explode();
         }
-        
+
 
 
     }

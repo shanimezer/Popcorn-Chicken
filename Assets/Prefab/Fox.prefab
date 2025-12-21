@@ -106,11 +106,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fox
   _rb: {fileID: 1220156571099002265}
-  speed: 50
+  speed: 3.01
   _target: {fileID: 0}
-  _chickens: []
-  freezeTimer: 0
-  stopMovingDuration: 0.5
+  stopMovingDuration: 1.98
 --- !u!50 &1220156571099002265
 Rigidbody2D:
   serializedVersion: 5
@@ -137,7 +135,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!58 &8332152686935626341
 CircleCollider2D:
   m_ObjectHideFlags: 0
