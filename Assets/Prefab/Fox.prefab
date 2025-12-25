@@ -106,9 +106,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fox
   _rb: {fileID: 1220156571099002265}
-  speed: 3.01
+  speed: 1.5
   _target: {fileID: 0}
   stopMovingDuration: 1.98
+  animator: {fileID: 0}
+  SpriteRenderer: {fileID: 7571067162008519767}
 --- !u!50 &1220156571099002265
 Rigidbody2D:
   serializedVersion: 5

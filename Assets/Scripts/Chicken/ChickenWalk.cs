@@ -59,14 +59,20 @@ public class ChickenWalk : MonoBehaviour
     {
         WalkDirection = Generatedirection();
         IsWalking = true;
-        
-        animator.SetBool("IsWalking", IsWalking);
-        FlipSpriteToDirection(WalkDirection);
+
+        if (animator != null) 
+        {
+            animator.SetBool("IsWalking", IsWalking);
+            FlipSpriteToDirection(WalkDirection);
+        }
 
         await AwaitForRandomDuration(WalkDurationRange);
-
         IsWalking = false;
-        animator.SetBool("IsWalking", IsWalking);
+
+        if (animator != null) 
+        {
+            animator.SetBool("IsWalking", IsWalking);
+        }
 
         await AwaitForRandomDuration(StopDurationRange);
 
