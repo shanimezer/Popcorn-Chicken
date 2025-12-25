@@ -119,83 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &119697984
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 4.02
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 4.02
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 4.02
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.76
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.83
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2508401668651204398, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2829321021347160754, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_Name
-      value: Chicken L
-      objectReference: {fileID: 0}
-    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: WalkSpeed
-      value: 0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: 'WalkDurationRange.Array.data[1]'
-      value: 700
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
 --- !u!1 &324840223
 GameObject:
   m_ObjectHideFlags: 0
@@ -936,12 +859,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -294731838134704353, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_Offset.x
-      value: 0.02
+      propertyPath: m_SpriteTilingProperty.pivot.x
+      value: 0.645951
       objectReference: {fileID: 0}
     - target: {fileID: -294731838134704353, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_Offset.y
-      value: -0.01
+      propertyPath: m_SpriteTilingProperty.pivot.y
+      value: 0.389513
       objectReference: {fileID: 0}
     - target: {fileID: -294731838134704353, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_SpriteTilingProperty.border.w
@@ -1024,12 +947,16 @@ PrefabInstance:
       value: Chicken L with anim
       objectReference: {fileID: 0}
     - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 1662953373}
+    - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: WalkSpeed
-      value: 0.4
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 3759040034482014779, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: 'WalkDurationRange.Array.data[1]'
-      value: 700
+      propertyPath: 'StopDurationRange.Array.data[0]'
+      value: 1000
       objectReference: {fileID: 0}
     - target: {fileID: 6973147131580207527, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
       propertyPath: m_FlipX
@@ -1039,18 +966,6 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 2274795569823063983, guid: 748dab3e9c1d4a84fa5a420df3155ca8, type: 3}
-    - target: {fileID: 6973147131580207527, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6973147131580207527, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6973147131580207527, guid: ea400f379acc140409602fd4dc44aa38, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1515,5 +1430,4 @@ SceneRoots:
   - {fileID: 362968241}
   - {fileID: 1796033838}
   - {fileID: 501269034}
-  - {fileID: 119697984}
   - {fileID: 1662953371}

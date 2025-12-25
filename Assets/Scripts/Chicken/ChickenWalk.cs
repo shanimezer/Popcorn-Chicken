@@ -5,6 +5,7 @@ using System.Threading.Tasks;
 using Cysharp.Threading.Tasks;
 using System;
 using Unity.VisualScripting;
+using UnityEditor.Experimental.GraphView;
 
 
 public class ChickenWalk : MonoBehaviour
@@ -20,6 +21,10 @@ public class ChickenWalk : MonoBehaviour
 
     //walking code
     private Vector2 WalkDirection = Vector2.zero;
+    
+    //animation code (make sure works with prefabs)
+    public Animator animator;
+    public SpriteRenderer spriteRenderer;
 
     [SerializeField]
     private Rigidbody2D myRb;
@@ -38,14 +43,30 @@ public class ChickenWalk : MonoBehaviour
         }
     }
 
+    private void FlipSpriteToDirection(Vector2 Direction) 
+    { 
+        if(Direction.x > 0) 
+        {
+            spriteRenderer.flipX = false;
+        }
+        else 
+        {
+            spriteRenderer.flipX = true;
+        }
+    }
+
     private async UniTask ChickenWalkCycle() 
     {
         WalkDirection = Generatedirection();
         IsWalking = true;
+        
+        animator.SetBool("IsWalking", IsWalking);
+        FlipSpriteToDirection(WalkDirection);
 
         await AwaitForRandomDuration(WalkDurationRange);
 
         IsWalking = false;
+        animator.SetBool("IsWalking", IsWalking);
 
         await AwaitForRandomDuration(StopDurationRange);
 
@@ -62,7 +83,6 @@ public class ChickenWalk : MonoBehaviour
             }
         }
     }
-
 
     private Vector2 Generatedirection() 
     { 
