@@ -49,7 +49,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2de07e0c569dc7c438b21ecf377f7e61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChickenWalk
-  WalkSpeed: 0.7
+  WalkSpeed: 0.3
   StopDurationRange: e8030000c4090000
   WalkDurationRange: f4010000bc020000
   IsWalking: 1
@@ -127,7 +127,7 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 10
+  m_LinearDamping: 2
   m_AngularDamping: 0.05
   m_GravityScale: 0
   m_Material: {fileID: 0}
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e130128b1f91a4e47904939b6dcfdb71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ExplosionForce
-  ExplosionorceMulti: 15
+  ExplosionorceMulti: 25
   explosionRadius: 2.14
   explosion: {fileID: 2219896251268688013, guid: bb94bbf2b5f85451899afdefa946db79, type: 3}
 --- !u!61 &992451273523724202

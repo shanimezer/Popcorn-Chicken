@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 5716522170686227229}
   - component: {fileID: -294731838134704353}
   m_Layer: 0
-  m_Name: Chicken L
+  m_Name: outdaterchicken
   m_TagString: Chicken
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
