@@ -82,8 +82,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
-  m_Color: {r: 0.9150943, g: 0.4421642, b: 0, a: 1}
+  m_Sprite: {fileID: 1704063600090276758, guid: 5543f23741f7f174fa7990db5ca5ba89, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fox
   _rb: {fileID: 1220156571099002265}
-  speed: 1.5
+  speed: 1.9
   _target: {fileID: 0}
   stopMovingDuration: 1.98
   animator: {fileID: 0}
@@ -172,5 +172,5 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Offset: {x: 0, y: 0.06}
+  m_Radius: 0.57
