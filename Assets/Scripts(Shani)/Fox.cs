@@ -2,33 +2,33 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using UnityEngine;
+using static UnityEditor.PlayerSettings;
 
 public class Fox : MonoBehaviour, IDamagable
 {
     public int health { get; set; }
-
     [SerializeField] private Rigidbody2D _rb;  
     [SerializeField] private float speed;
-   
+       
     [SerializeField] private GameObject _target;
     private GameObject[] _chickens;
     
     private float freezeTimer;
     [SerializeField] private float stopMovingDuration = 0.5f;
-    
-    public bool isKnockedBac { get; set; }
-    
+
+    //amimation code
+    public Animator animator;
+    public SpriteRenderer SpriteRenderer;
+
     
 
     private void Start()
     {
         _rb = GetComponent<Rigidbody2D>();
-        isKnockedBac = false;
        // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
         
     }
     
-    // Update is called once per frame
     void Update()
     {
         _chickens = GameObject.FindGameObjectsWithTag("Chicken");
@@ -40,6 +40,8 @@ public class Fox : MonoBehaviour, IDamagable
         }
     }
     
+    
+
     public GameObject GetNearestChicken()
     {
         GameObject nearestChicken = _chickens[0];
@@ -72,14 +74,25 @@ public class Fox : MonoBehaviour, IDamagable
             freezeTimer -= Time.deltaTime;
             return;
         }
-        
-        // Vector2 dir = (_target.transform.position - transform.position).normalized;
-        // _rb.linearVelocity = dir * speed;
-        //
-        Vector2 pos = Vector2.MoveTowards(transform.position, _target.transform.position, speed * Time.deltaTime);
+        Vector3 pos = Vector3.MoveTowards(transform.position, _target.transform.position, speed * Time.deltaTime);
         _rb.MovePosition(pos);
+
+        animator.SetBool("IsWalking", true);
+        FlipSpriteToDirection(pos);
     }
-    
+
+    private void FlipSpriteToDirection(Vector3 pos)
+    {
+        if(pos.x > transform.position.x) 
+        { 
+            SpriteRenderer.flipX = false;
+        } else
+        {
+
+            SpriteRenderer.flipX = true;
+        }
+    }
+
     public async void OnCollisionEnter2D(Collision2D other)
     {
         Debug.Log("Collision with " + other.gameObject.tag);
@@ -96,15 +109,16 @@ public class Fox : MonoBehaviour, IDamagable
         StopMoving(stopMovingDuration);  
         Debug.Log("Eat");
     }
-     
+
+    public void TakeExplosionForce(int amount)
+    {
+        throw new System.NotImplementedException();
+    }
+    
     public void StopMoving(float duration)
     {
         freezeTimer = duration;
-    }
-
-    public void TakeExplosionForce(float freezeTime)
-    {
-       freezeTimer = freezeTime;
+        animator.SetBool("IsWalking",false);
     }
 
     public void Die()
