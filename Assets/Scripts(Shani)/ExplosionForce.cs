@@ -24,6 +24,7 @@ public class ExplosionForce : MonoBehaviour
                 if (distanceVector.magnitude > 0)
                 {
                     float explostionForce = ExplosionorceMulti / distanceVector.magnitude;
+                   // o_rb.GetComponent<IDamagable>().TakeExplosionForce(1);
                     o_rb.AddForce(distanceVector.normalized * explostionForce, ForceMode2D.Impulse);
                 } 
             }

@@ -48,7 +48,7 @@ public class TouchManager : MonoBehaviour
         Debug.Log("TapCount: " + tapCount);
         
 
-        if (tapCount != 2)
+        if (tapCount != 1)
         {
             return;
         }
