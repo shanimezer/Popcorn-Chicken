@@ -40,7 +40,6 @@ public class Fox : MonoBehaviour, IDamagable
         }
     }
     
-    
 
     public GameObject GetNearestChicken()
     {

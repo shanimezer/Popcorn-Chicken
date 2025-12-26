@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 4369554658715721459}
   - component: {fileID: 9188558359597470784}
   m_Layer: 0
-  m_Name: ChickenChar
+  m_Name: ChickenChar 1
   m_TagString: Chicken
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
