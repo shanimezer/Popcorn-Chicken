@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "name": "Touch",
+    "maps": [
+        {
+            "name": "Touch",
+            "id": "81033be7-27c4-4ae0-8667-bbb955912147",
+            "actions": [
+                {
+                    "name": "DoubleTap",
+                    "type": "Value",
+                    "id": "50ee1278-8277-4bc0-8697-52959f7de25e",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "TouchPosition",
+                    "type": "Value",
+                    "id": "e21041f6-4073-4c08-ba6e-b8e7ab43c9f3",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "a854c422-ed27-4524-9d12-25bd69d9cb72",
+                    "path": "<Touchscreen>/primaryTouch/tapCount",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DoubleTap",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "73d4b5b8-cb1d-4883-90c8-7b938b063d30",
+                    "path": "<Touchscreen>/primaryTouch/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TouchPosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
