@@ -6,6 +6,7 @@ using UnityEngine;
 public class Fox : MonoBehaviour, IDamagable
 {
     public int health { get; set; }
+
     [SerializeField] private Rigidbody2D _rb;  
     [SerializeField] private float speed;
    
@@ -14,12 +15,15 @@ public class Fox : MonoBehaviour, IDamagable
     
     private float freezeTimer;
     [SerializeField] private float stopMovingDuration = 0.5f;
-
+    
+    public bool isKnockedBac { get; set; }
+    
     
 
     private void Start()
     {
         _rb = GetComponent<Rigidbody2D>();
+        isKnockedBac = false;
        // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
         
     }
@@ -68,7 +72,11 @@ public class Fox : MonoBehaviour, IDamagable
             freezeTimer -= Time.deltaTime;
             return;
         }
-        Vector3 pos = Vector3.MoveTowards(transform.position, _target.transform.position, speed * Time.deltaTime);
+        
+        // Vector2 dir = (_target.transform.position - transform.position).normalized;
+        // _rb.linearVelocity = dir * speed;
+        //
+        Vector2 pos = Vector2.MoveTowards(transform.position, _target.transform.position, speed * Time.deltaTime);
         _rb.MovePosition(pos);
     }
     
@@ -88,15 +96,15 @@ public class Fox : MonoBehaviour, IDamagable
         StopMoving(stopMovingDuration);  
         Debug.Log("Eat");
     }
-
-    public void TakeExplosionForce(int amount)
-    {
-        throw new System.NotImplementedException();
-    }
-    
+     
     public void StopMoving(float duration)
     {
         freezeTimer = duration;
+    }
+
+    public void TakeExplosionForce(float freezeTime)
+    {
+       freezeTimer = freezeTime;
     }
 
     public void Die()
