@@ -16,7 +16,7 @@ public class Fox : MonoBehaviour, IDamagable
     private float freezeTimer;
     [SerializeField] private float stopMovingDuration = 0.5f;
 
-    //amimation code
+    //animation code
     public Animator animator;
     public SpriteRenderer SpriteRenderer;
 
@@ -28,7 +28,6 @@ public class Fox : MonoBehaviour, IDamagable
        // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
         
     }
-    
     void Update()
     {
         _chickens = GameObject.FindGameObjectsWithTag("Chicken");
@@ -40,7 +39,6 @@ public class Fox : MonoBehaviour, IDamagable
         }
     }
     
-
     public GameObject GetNearestChicken()
     {
         GameObject nearestChicken = _chickens[0];
