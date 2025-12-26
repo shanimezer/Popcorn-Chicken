@@ -3,6 +3,7 @@ using UnityEngine;
 public interface IDamagable
 {
   public int health { get; set; }
-  public void TakeExplosionForce(int amount);
+ public bool isKnockedBac { get; set; }
+  public void TakeExplosionForce(float freezeTime);
   public void Die();
 }
