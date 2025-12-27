@@ -1,0 +1,699 @@
+fileFormatVersion: 2
+guid: 8e6404907754f46478064a71c483595a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5789369549417180136
+    second: feathers allclr 1_0
+  - first:
+      213: 4434154961256399712
+    second: feathers allclr 1_1
+  - first:
+      213: -7496458265187664927
+    second: feathers allclr 1_2
+  - first:
+      213: 1997466338607020558
+    second: feathers allclr 1_3
+  - first:
+      213: 1757706971798702019
+    second: feathers allclr 1_4
+  - first:
+      213: -2262545945131564790
+    second: feathers allclr 1_5
+  - first:
+      213: -1226424617894191788
+    second: feathers allclr 1_6
+  - first:
+      213: 7288656212773314840
+    second: feathers allclr 1_7
+  - first:
+      213: -3720853472979770272
+    second: feathers allclr 1_8
+  - first:
+      213: 5179067662966210835
+    second: feathers allclr 1_9
+  - first:
+      213: 5467866571711973211
+    second: feathers allclr 1_10
+  - first:
+      213: 802936398727568639
+    second: feathers allclr 1_11
+  - first:
+      213: -5410746098460281309
+    second: feathers allclr 1_12
+  - first:
+      213: 8417907181165852792
+    second: feathers allclr 1_13
+  - first:
+      213: 6156067455174343558
+    second: feathers allclr 1_14
+  - first:
+      213: -2166911110418978815
+    second: feathers allclr 1_15
+  - first:
+      213: 5898780306660546025
+    second: feathers allclr 1_16
+  - first:
+      213: 7590659632326321326
+    second: feathers allclr 1_17
+  - first:
+      213: 6745377498808762189
+    second: feathers allclr 1_18
+  - first:
+      213: 2997658577022578839
+    second: feathers allclr 1_19
+  - first:
+      213: 3940471711102872275
+    second: feathers allclr 1_20
+  - first:
+      213: -4526200195804792690
+    second: feathers allclr 1_21
+  - first:
+      213: 54319548045090395
+    second: feathers allclr 1_22
+  - first:
+      213: -7655716985342217820
+    second: feathers allclr 1_23
+  - first:
+      213: 5489315590642002555
+    second: feathers allclr 1_24
+  - first:
+      213: 6870754755864731997
+    second: feathers allclr 1_25
+  - first:
+      213: -767413797960143579
+    second: feathers allclr 1_26
+  - first:
+      213: -5113648241468873608
+    second: feathers allclr 1_27
+  - first:
+      213: -7540758754465655457
+    second: feathers allclr 1_28
+  - first:
+      213: 2658633723798712122
+    second: feathers allclr 1_29
+  - first:
+      213: -154228142979173775
+    second: feathers allclr 1_30
+  - first:
+      213: 386552858511578633
+    second: feathers allclr 1_31
+  - first:
+      213: 5217674150228552258
+    second: feathers allclr 1_32
+  - first:
+      213: 4760246002799256540
+    second: feathers allclr 1_33
+  - first:
+      213: -376158670025823313
+    second: feathers allclr 1_34
+  - first:
+      213: -4413678035815120668
+    second: feathers allclr 1_35
+  - first:
+      213: -3793224128221700285
+    second: feathers allclr 1_36
+  - first:
+      213: -8180314161497289433
+    second: feathers allclr 1_37
+  - first:
+      213: 6748873994573724544
+    second: feathers allclr 1_38
+  - first:
+      213: -9060136477497569200
+    second: feathers allclr 1_39
+  - first:
+      213: 7831402384210031055
+    second: feathers allclr 1_40
+  - first:
+      213: -2632569021583008502
+    second: feathers allclr 1_41
+  - first:
+      213: -8945108464302382642
+    second: feathers allclr 1_42
+  - first:
+      213: -4164147393126051211
+    second: feathers allclr 1_43
+  - first:
+      213: 9048746901490294481
+    second: feathers allclr 1_44
+  - first:
+      213: -5253794451807176594
+    second: feathers allclr 1_45
+  - first:
+      213: -8679120008974924656
+    second: feathers allclr 1_46
+  - first:
+      213: 5726890451019889768
+    second: feathers allclr 1_47
+  - first:
+      213: 2848544827065829848
+    second: feathers allclr 1_48
+  - first:
+      213: -5279554810913801047
+    second: feathers allclr 1_49
+  - first:
+      213: -8595438880817693593
+    second: feathers allclr 1_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: feathers allclr 1_0
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 760
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb697a8ee8f75050800000000000000
+      internalID: 5789369549417180136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_1
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 760
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06349b0b178498d30800000000000000
+      internalID: 4434154961256399712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_2
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 760
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebb2fdfcea37f790800000000000000
+      internalID: -7496458265187664927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_3
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 628
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ab87b4d0d68bb10800000000000000
+      internalID: 1997466338607020558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_4
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 628
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c70a499d21a46810800000000000000
+      internalID: 1757706971798702019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_5
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 628
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01ce6c4372d990e0800000000000000
+      internalID: -2262545945131564790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_6
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 496
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d5f92de4ddafee0800000000000000
+      internalID: -1226424617894191788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_7
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 496
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8112c446532862560800000000000000
+      internalID: 7288656212773314840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_8
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 496
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06423c1fa7fdc5cc0800000000000000
+      internalID: -3720853472979770272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_9
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 364
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31140de799ebfd740800000000000000
+      internalID: 5179067662966210835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_10
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 364
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57002e4da3c1eb40800000000000000
+      internalID: 5467866571711973211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_11
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 364
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc5367866a942b00800000000000000
+      internalID: 802936398727568639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_12
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 232
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326b17f371b29e4b0800000000000000
+      internalID: -5410746098460281309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_13
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 232
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878b9953bf962d470800000000000000
+      internalID: 8417907181165852792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_14
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 232
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b7207fbbebe6550800000000000000
+      internalID: 6156067455174343558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_15
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 100
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10821ab63d59de1e0800000000000000
+      internalID: -2166911110418978815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_16
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 100
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e552929f6dacd150800000000000000
+      internalID: 5898780306660546025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: feathers allclr 1_17
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 100
+        width: 331
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea425b3f7b0775960800000000000000
+      internalID: 7590659632326321326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 62195fec4b749704aa61544a6344beb5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":3.0},"gridSpriteSize":{"x":331.0,"y":114.0},"gridSpriteOffset":{"x":710.0,"y":206.0},"gridSpritePadding":{"x":0.0,"y":18.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      feathers allclr 1_0: 5789369549417180136
+      feathers allclr 1_1: 4434154961256399712
+      feathers allclr 1_10: 5467866571711973211
+      feathers allclr 1_11: 802936398727568639
+      feathers allclr 1_12: -5410746098460281309
+      feathers allclr 1_13: 8417907181165852792
+      feathers allclr 1_14: 6156067455174343558
+      feathers allclr 1_15: -2166911110418978815
+      feathers allclr 1_16: 5898780306660546025
+      feathers allclr 1_17: 7590659632326321326
+      feathers allclr 1_2: -7496458265187664927
+      feathers allclr 1_3: 1997466338607020558
+      feathers allclr 1_4: 1757706971798702019
+      feathers allclr 1_5: -2262545945131564790
+      feathers allclr 1_6: -1226424617894191788
+      feathers allclr 1_7: 7288656212773314840
+      feathers allclr 1_8: -3720853472979770272
+      feathers allclr 1_9: 5179067662966210835
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
