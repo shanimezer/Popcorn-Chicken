@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Chicken
+  - Chicken UI
   layers:
   - Default
   - TransparentFX
