@@ -24,7 +24,7 @@ public class ChickenWalk : MonoBehaviour
     
     //animation code (make sure works with prefabs)
     public Animator animator;
-    public SpriteRenderer spriteRenderer;
+    [SerializeField] private SpriteRenderer spriteRenderer;
 
     [SerializeField]
     private Rigidbody2D myRb;

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2058666402775992880}
   - component: {fileID: 7248902171225038599}
   m_Layer: 0
-  m_Name: Popcorn
+  m_Name: Popcorn (Particle System)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -602,7 +602,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    randomizeRotationDirection: 0
+    randomizeRotationDirection: 1
     gravitySource: 1
     maxNumParticles: 1000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
