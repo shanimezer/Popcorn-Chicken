@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 718794022730832528}
   - component: {fileID: 2058666402775992880}
   - component: {fileID: 7248902171225038599}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: Popcorn
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4875,7 +4875,7 @@ ParticleSystemRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0

@@ -105,12 +105,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d852b52f163a842c69733a7ef04066cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fox
-  _rb: {fileID: 1220156571099002265}
-  speed: 2.4
-  _target: {fileID: 0}
+  rb: {fileID: 0}
+  speed: 15
+  target: {fileID: 0}
   stopMovingDuration: 1.98
   animator: {fileID: 0}
-  SpriteRenderer: {fileID: 7571067162008519767}
+  spriteRenderer: {fileID: 7571067162008519767}
 --- !u!50 &1220156571099002265
 Rigidbody2D:
   serializedVersion: 5
@@ -124,7 +124,7 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
+  m_LinearDamping: 3
   m_AngularDamping: 0.05
   m_GravityScale: 0
   m_Material: {fileID: 0}

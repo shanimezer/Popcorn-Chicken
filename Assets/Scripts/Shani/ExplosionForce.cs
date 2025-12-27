@@ -23,8 +23,12 @@ public class ExplosionForce : MonoBehaviour
                 Vector2 distanceVector = o.transform.position - transform.position;
                 if (distanceVector.magnitude > 0)
                 {
+                    if (o.TryGetComponent<Fox>(out Fox fox))
+                    {
+                        fox.TakeExplosionForce(1);
+                    }
+                    SoundManager.instance.PlaySound2D("ChickenPops");
                     float explostionForce = ExplosionorceMulti / distanceVector.magnitude;
-                   // o_rb.GetComponent<IDamagable>().TakeExplosionForce(1);
                     o_rb.AddForce(distanceVector.normalized * explostionForce, ForceMode2D.Impulse);
                 } 
             }

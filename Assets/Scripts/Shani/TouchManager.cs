@@ -63,6 +63,7 @@ public class TouchManager : MonoBehaviour
 
         if (hit != null && hit.CompareTag("Chicken"))
         {
+            SoundManager.instance.PlaySound2D("ChickenSound");
             hit.GetComponent<ExplosionForce>().Explode();
         }
 
