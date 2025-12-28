@@ -94,10 +94,14 @@ public class Fox : MonoBehaviour, IDamagable
         Debug.Log("Collision with " + other.gameObject.tag);
         if (other.gameObject.CompareTag("Chicken"))
         {
-            target = null; 
-            CreateFeatherExplosion(transform.position,transform.rotation);
-            Destroy(other.gameObject);
-            Eat();
+            if (animator.GetBool("IsWalking")) 
+            {
+                target = null;
+                CreateFeatherExplosion(transform.position, transform.rotation);
+                Destroy(other.gameObject);
+                Eat();
+            }
+            
         }
     }
 
