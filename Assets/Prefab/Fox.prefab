@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fox
   rb: {fileID: 0}
-  speed: 15
+  speed: 0
   target: {fileID: 0}
   stopMovingDuration: 1.98
   animator: {fileID: 0}
