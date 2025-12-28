@@ -16,6 +16,9 @@ public class Fox : MonoBehaviour, IDamagable
     public Animator animator;
     public SpriteRenderer spriteRenderer;
 
+    //particle code
+    [SerializeField] private GameObject FeatherExplosion;
+
     
 
     private void Start()
@@ -92,9 +95,16 @@ public class Fox : MonoBehaviour, IDamagable
         if (other.gameObject.CompareTag("Chicken"))
         {
             target = null; 
+            CreateFeatherExplosion(transform.position,transform.rotation);
             Destroy(other.gameObject);
             Eat();
         }
+    }
+
+    private void CreateFeatherExplosion(Vector3 position, Quaternion rotaion) 
+    {
+        GameObject _exp = Instantiate(FeatherExplosion, position, rotaion);
+        Destroy(_exp, 1.5f);
     }
      private void Eat()
     {

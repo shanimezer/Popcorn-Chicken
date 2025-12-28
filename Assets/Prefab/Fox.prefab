@@ -111,6 +111,7 @@ MonoBehaviour:
   stopMovingDuration: 1.98
   animator: {fileID: 0}
   spriteRenderer: {fileID: 7571067162008519767}
+  FeatherExplosion: {fileID: 2384137787008762077, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
 --- !u!50 &1220156571099002265
 Rigidbody2D:
   serializedVersion: 5
