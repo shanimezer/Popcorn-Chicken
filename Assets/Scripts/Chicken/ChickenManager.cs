@@ -28,8 +28,11 @@ public class ChickenManager : MonoBehaviour
             //add Game Over method here -->
             //GameOver();
             Debug.Log("You have lost all your chickens :(");
-            //GameObject.E 
-                //GameOverScreenObject. = true;
+            if (GameOverScreenObject  != null) 
+            { 
+                GameOverScreenObject.SetActive(true);
+            }
+            
         }
     }
 

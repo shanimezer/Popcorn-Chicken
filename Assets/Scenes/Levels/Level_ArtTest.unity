@@ -326,6 +326,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 253790629}
   m_CullTransparentMesh: 1
+--- !u!1 &279179345 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4501129882667982926, guid: aecaf8752300ee841b93c8931a443a98, type: 3}
+  m_PrefabInstance: {fileID: 4814478584456949284}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &279179346 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 105043945437796333, guid: aecaf8752300ee841b93c8931a443a98, type: 3}
@@ -1833,8 +1838,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4501129882667982926, guid: aecaf8752300ee841b93c8931a443a98, type: 3}
+      propertyPath: m_Icon
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4501129882667982926, guid: aecaf8752300ee841b93c8931a443a98, type: 3}
       propertyPath: m_Name
       value: Game Over Screen
+      objectReference: {fileID: 0}
+    - target: {fileID: 4501129882667982926, guid: aecaf8752300ee841b93c8931a443a98, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2101,6 +2114,10 @@ PrefabInstance:
       propertyPath: TextMeshPro
       value: 
       objectReference: {fileID: 887768452}
+    - target: {fileID: 7930541174571733698, guid: dbf4b932cfae745199b9cd7010cfe937, type: 3}
+      propertyPath: GameOverScreenObject
+      value: 
+      objectReference: {fileID: 279179345}
     - target: {fileID: 7930541174571733698, guid: dbf4b932cfae745199b9cd7010cfe937, type: 3}
       propertyPath: ChickenCounterDisplay
       value: 
