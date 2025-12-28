@@ -75,8 +75,11 @@ public class ChickenWalk : MonoBehaviour
         }
 
         await AwaitForRandomDuration(StopDurationRange);
-
-        ResetChickenWalkCycle();
+        if (this != null) 
+        { 
+            ResetChickenWalkCycle();
+        }
+        
     }
     private void ResetChickenWalkCycle() 
     {
