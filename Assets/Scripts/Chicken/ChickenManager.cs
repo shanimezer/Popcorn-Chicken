@@ -13,6 +13,8 @@ public class ChickenManager : MonoBehaviour
     public TextMeshProUGUI ChickenCountDisplayNumber;
     public TextMeshProUGUI TextMeshPro;
 
+    public GameObject GameOverScreenObject;
+
     void Update()
     {
         GameObject[] ChickenNumber = GameObject.FindGameObjectsWithTag("Chicken");
@@ -26,6 +28,8 @@ public class ChickenManager : MonoBehaviour
             //add Game Over method here -->
             //GameOver();
             Debug.Log("You have lost all your chickens :(");
+            //GameObject.E 
+                //GameOverScreenObject. = true;
         }
     }
 
