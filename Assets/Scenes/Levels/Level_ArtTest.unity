@@ -1156,10 +1156,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 348495679071286745, guid: 58bb74c2c7169294ba309cbd862c8ae5, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4801246406713950775, guid: 58bb74c2c7169294ba309cbd862c8ae5, type: 3}
       propertyPath: m_Name
       value: Fox 1
