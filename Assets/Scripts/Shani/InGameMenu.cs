@@ -7,8 +7,8 @@ public class InGameMenu : MonoBehaviour
     
     public void QuitToMainMenu()
     {
-        SceneManager.LoadScene(mainMenuScene);
         MusicManager.instance.StopMusic();
-        MusicManager.instance.PlayMusic("Menu");
+        //MusicManager.instance.PlayMusic("Menu");
+        SceneManager.LoadScene(mainMenuScene);
     }
 }
