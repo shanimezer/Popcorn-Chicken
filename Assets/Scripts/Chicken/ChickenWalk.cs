@@ -5,7 +5,8 @@ using System.Threading.Tasks;
 using Cysharp.Threading.Tasks;
 using System;
 using Unity.VisualScripting;
-using UnityEditor.Experimental.GraphView;
+//temp removal for export
+// using UnityEditor.Experimental.GraphView;
 
 
 public class ChickenWalk : MonoBehaviour
@@ -24,7 +25,7 @@ public class ChickenWalk : MonoBehaviour
     
     //animation code (make sure works with prefabs)
     public Animator animator;
-    public SpriteRenderer spriteRenderer;
+    [SerializeField] private SpriteRenderer spriteRenderer;
 
     [SerializeField]
     private Rigidbody2D myRb;
@@ -75,8 +76,11 @@ public class ChickenWalk : MonoBehaviour
         }
 
         await AwaitForRandomDuration(StopDurationRange);
-
-        ResetChickenWalkCycle();
+        if (this != null) 
+        { 
+            ResetChickenWalkCycle();
+        }
+        
     }
     private void ResetChickenWalkCycle() 
     {
