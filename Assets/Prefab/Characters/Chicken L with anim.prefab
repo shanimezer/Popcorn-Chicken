@@ -50,7 +50,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2de07e0c569dc7c438b21ecf377f7e61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChickenWalk
-  WalkSpeed: 0.3
+  WalkSpeed: 1
   StopDurationRange: e8030000c4090000
   WalkDurationRange: f4010000bc020000
   IsWalking: 1
