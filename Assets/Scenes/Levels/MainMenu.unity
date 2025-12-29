@@ -1344,6 +1344,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8909f97abb3bbe643a7e850708abac14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuScipt
+  LevelToEnter: NewLevel_1
 --- !u!1 &1087002796
 GameObject:
   m_ObjectHideFlags: 0
@@ -1838,6 +1839,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8909f97abb3bbe643a7e850708abac14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuScipt
+  LevelToEnter: 
 --- !u!1 &500921541356188842
 GameObject:
   m_ObjectHideFlags: 0

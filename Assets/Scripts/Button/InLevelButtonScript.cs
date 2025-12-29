@@ -3,14 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class InLevelButtonScript : MonoBehaviour
 {
-    public string LevelToReset;
+    
     public string NextLevel;
     
     public void OnRestart() 
     {
         Debug.Log("restarting...");
 
-        SceneManager.LoadScene(LevelToReset);
+        string currentlevel = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(currentlevel);
+
         
     
     }
