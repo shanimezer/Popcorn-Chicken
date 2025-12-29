@@ -1,7 +1,9 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MainMenuManager : MonoBehaviour
 {
+    [SerializeField] string levelToLoad;
     void Start()
     {
         MusicManager.instance.PlayMusic("MainTheme");
@@ -10,7 +12,7 @@ public class MainMenuManager : MonoBehaviour
     {
         SoundManager.instance.PlaySound2D("Button");
         MusicManager.instance.StopMusic();
-        MusicManager.instance.PlayMusic("GameLoop");
+        SceneManager.LoadScene(levelToLoad);
     }
 
     public void QuitGame()
