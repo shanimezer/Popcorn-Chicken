@@ -8,9 +8,10 @@ public class TimerM : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI timerText;
     [SerializeField] float remainingTime;
+    [SerializeField] bool isPaused = false;
     private void Update()
     {
-        if (remainingTime > 0)
+        if (remainingTime  > 0 && !isPaused)
         {
             remainingTime -= Time.deltaTime;
         }
@@ -24,5 +25,13 @@ public class TimerM : MonoBehaviour
         int minutes = Mathf.FloorToInt(remainingTime / 60);
         int seconds = Mathf.FloorToInt(remainingTime % 60);
         timerText.text = string.Format("{0:00}:{1:00}", minutes, seconds);
+    }
+    public void IsPausedTrue ()
+    {
+        isPaused = true;
+    }
+    public void IsPausedFalse()
+    {
+        isPaused = false;
     }
 }
