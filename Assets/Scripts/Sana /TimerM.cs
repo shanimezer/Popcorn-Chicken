@@ -8,6 +8,8 @@ public class TimerM : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI timerText;
     [SerializeField] float remainingTime;
+    
+    [SerializeField]  LevelManeger levelManager;
     private void Update()
     {
         if (remainingTime > 0)
@@ -18,8 +20,8 @@ public class TimerM : MonoBehaviour
         {
             remainingTime = 0;
             //add Game Over method here -->
-            //GameOver();
-            Debug.Log("You ran out of time!");
+            levelManager.Win();
+            Debug.Log("Time is Up!");
         }
         int minutes = Mathf.FloorToInt(remainingTime / 60);
         int seconds = Mathf.FloorToInt(remainingTime % 60);

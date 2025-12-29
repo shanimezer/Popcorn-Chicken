@@ -12,6 +12,8 @@ public class ChickenManagerM : MonoBehaviour
     public int collectedCount;
     public TextMeshProUGUI ChickenCountDisplayNumber;
     public TextMeshProUGUI TextMeshPro;
+    
+    [SerializeField] LevelManeger levelManeger;
 
     void Update()
     {
@@ -24,7 +26,7 @@ public class ChickenManagerM : MonoBehaviour
         if (CurrentChickenNumber < 1)
         {
             //add Game Over method here -->
-            //GameOver();
+            levelManeger.Lose();
             Debug.Log("You have lost all your chickens :(");
         }
     }

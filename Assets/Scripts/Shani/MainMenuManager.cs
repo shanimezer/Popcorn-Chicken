@@ -13,10 +13,10 @@ public class MainMenuManager : MonoBehaviour
         MusicManager.instance.PlayMusic("GameLoop");
     }
 
-    public void Quit()
+    public void QuitGame()
     {
         SoundManager.instance.PlaySound2D("Button");
         Application.Quit();
     }
-
+    
 }
