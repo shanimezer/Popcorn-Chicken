@@ -15,10 +15,10 @@ public class MainMenuManager : MonoBehaviour
         SceneManager.LoadScene(levelToLoad);
     }
 
-    public void Quit()
+    public void QuitGame()
     {
         SoundManager.instance.PlaySound2D("Button");
         Application.Quit();
     }
-
+    
 }

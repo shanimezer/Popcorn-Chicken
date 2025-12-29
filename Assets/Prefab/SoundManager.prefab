@@ -52,9 +52,11 @@ MonoBehaviour:
   soundEffects:
   - groupID: FoxEat
     clips:
-    - {fileID: 8300000, guid: b0236a287fced41f6a5fe67ae69b2da4, type: 3}
-    - {fileID: 8300000, guid: 6fc6d94ee06ac4ff09d7bf0c77b23c89, type: 3}
-    - {fileID: 8300000, guid: 6813c97e4dff34fd8bd189df874acdd6, type: 3}
+    - {fileID: 8300000, guid: d4586b74abf3e41809b23c4fd8e15f6a, type: 3}
+    - {fileID: 8300000, guid: f8c1b0b2b727743b09bfd7258f67036d, type: 3}
+    - {fileID: 8300000, guid: f87418a6ecdb74af1b8fa180589f91c4, type: 3}
+    - {fileID: 8300000, guid: 095e464bfe2cb4a799fb7f46b2e1265d, type: 3}
+    - {fileID: 8300000, guid: 1963bb863eb3345f18ea59fa354fd2f3, type: 3}
   - groupID: ChickenPops
     clips:
     - {fileID: 8300000, guid: 23aa6bdcdb4ba46a48814101d5739b9c, type: 3}
