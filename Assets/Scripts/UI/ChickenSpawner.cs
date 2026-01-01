@@ -1,26 +1,41 @@
 using System;
 using UnityEngine;
 
-public class ChickenSpawner : ChickenManager
+public class ChickenSpawner : MonoBehaviour
 {
     [SerializeField]
-    public int InitialChickenCount = 10;
+    public int ChickensToSpawn = 10;
+    public int Uses;
+    public Color clrOutOfUse;
 
     //[SerializeField]
     //private int CurrentChickens = ChickenNumber;
+    [SerializeField] private SpriteRenderer spriteRenderer;
+    [SerializeField] private BoxCollider2D boxCollider;
 
+    public GameObject SpawnParticles;
     public GameObject ChickenChar;
-    private void SpawnChickens(int InitialChickenCount)
+    private void SpawnChicken(int InitialChickenCount)
     {
         Instantiate(ChickenChar);
     }
 
-    void Start()
+    public void SpawnBatch()
     {
-        for (int i = 0; i < InitialChickenCount; i++)
+        for (int i = 0; i < ChickensToSpawn; i++)
         {
-            SpawnChickens(InitialChickenCount);
-            ChickenChar.transform.position = Vector3.zero;
+            SpawnChicken(ChickensToSpawn);
+            Vector3 ChickenDispersePos = new Vector3(i/10, i/10, 0);
+            ChickenChar.transform.position = transform.position + ChickenDispersePos;
+            
         }
+        Instantiate(SpawnParticles);
+        Uses--;
+        if (Uses < 1) 
+        { 
+            boxCollider.enabled = false;
+            spriteRenderer.color = clrOutOfUse;
+        }
+
     }
 }

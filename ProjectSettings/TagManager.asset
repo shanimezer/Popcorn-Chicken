@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Chicken
   - Chicken UI
+  - Spawner
   layers:
   - Default
   - TransparentFX

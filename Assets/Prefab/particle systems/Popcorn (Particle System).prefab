@@ -31,7 +31,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
-  - {fileID: 4485740412077482799}
+  - {fileID: 3738513519292626027}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!198 &2058666402775992880
@@ -4876,7 +4876,7 @@ ParticleSystemRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 20
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -4998,8 +4998,8 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a925168a544da914085f7f9697a92836, type: 3}
---- !u!4 &4485740412077482799 stripped
+--- !u!4 &3738513519292626027 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 313273147704675796, guid: a925168a544da914085f7f9697a92836, type: 3}
+  m_CorrespondingSourceObject: {fileID: 718794022730832528, guid: a925168a544da914085f7f9697a92836, type: 3}
   m_PrefabInstance: {fileID: 4186224943025172219}
   m_PrefabAsset: {fileID: 0}
