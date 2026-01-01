@@ -11,6 +11,9 @@ public class Timer : MonoBehaviour
     [SerializeField] bool isPaused = false;
 
     public GameObject NextLevelObject;
+    public GameObject TouchManager;
+    public GameObject ChickenManager;
+
 
     private void Update()
     {
@@ -21,12 +24,12 @@ public class Timer : MonoBehaviour
         else if (remainingTime < 1)
         {
             remainingTime = 0;
-            //add Game Over method here -->
-            //GameOver();
             Debug.Log("You ran out of time!");
             if (this != null) 
             {
                 NextLevelObject.SetActive(true);
+                TouchManager.SetActive(false);
+                ChickenManager.SetActive(false);
             }
         }
         int minutes = Mathf.FloorToInt(remainingTime / 60);
