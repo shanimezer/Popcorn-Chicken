@@ -1,4 +1,5 @@
 using UnityEngine;
+//using static UnityEditor.PlayerSettings;
 
 public class Fox : MonoBehaviour, IDamagable
 {
@@ -70,8 +71,11 @@ public class Fox : MonoBehaviour, IDamagable
             _freezeTimer -= Time.deltaTime;
             return;
         }
+
         Vector3 pos = Vector3.MoveTowards(transform.position, target.transform.position, speed * Time.deltaTime);
         rb.MovePosition(pos);
+
+
 
         animator.SetBool("IsWalking", true);
         FlipSpriteToDirection(pos);
