@@ -752,7 +752,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: No more chickens
+  m_text: Out of chickens
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2ec28459d6be77e4b882f0ec218563fc, type: 2}
   m_sharedMaterial: {fileID: -203756193658983650, guid: 2ec28459d6be77e4b882f0ec218563fc, type: 2}
@@ -957,8 +957,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -7.65}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 557.19464, y: 1362.5621}
-  m_SizeDelta: {x: 673.564, y: 397.0538}
+  m_AnchoredPosition: {x: 562, y: 1359}
+  m_SizeDelta: {x: 673.564, y: 354.2701}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &434869109
 MonoBehaviour:
@@ -3490,7 +3490,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4501129882667982926, guid: aecaf8752300ee841b93c8931a443a98, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6999191719699144080, guid: aecaf8752300ee841b93c8931a443a98, type: 3}
       propertyPath: m_SizeDelta.x
@@ -4836,6 +4836,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 6333950374117063703, guid: e3ed19bb62ecde5469454165973cee9c, type: 3}
+      propertyPath: Uses
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8551708534959670214, guid: e3ed19bb62ecde5469454165973cee9c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.45

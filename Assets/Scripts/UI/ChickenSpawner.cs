@@ -27,9 +27,11 @@ public class ChickenSpawner : MonoBehaviour
             SpawnChicken(ChickensToSpawn);
             Vector3 ChickenDispersePos = new Vector3(i/10, i/10, 0);
             ChickenChar.transform.position = transform.position + ChickenDispersePos;
-            
+            Instantiate(SpawnParticles);
+            SpawnParticles.transform.position = transform.position;
+
         }
-        Instantiate(SpawnParticles);
+        
         Uses--;
         if (Uses < 1) 
         { 
