@@ -57,6 +57,7 @@ MonoBehaviour:
   animator: {fileID: 6752091153340376765}
   spriteRenderer: {fileID: 6777161705121571974}
   myRb: {fileID: 5915186703881684977}
+  IsChicken: 1
 --- !u!114 &3226763574227572629
 MonoBehaviour:
   m_ObjectHideFlags: 0

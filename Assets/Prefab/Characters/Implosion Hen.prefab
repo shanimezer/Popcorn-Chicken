@@ -57,6 +57,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 9036663265710504879, guid: 39e0bc49bc887944eb770ddd10d98fac, type: 3}
     - target: {fileID: 3226763574227572629, guid: a9c5d2d77f6222d4e82710e726b1a822, type: 3}
+      propertyPath: ShowRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226763574227572629, guid: a9c5d2d77f6222d4e82710e726b1a822, type: 3}
       propertyPath: explosionRadius
       value: 4.9
       objectReference: {fileID: 0}
@@ -72,6 +76,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -4812397621701410627, guid: b29f6311b1f98934aad751ea05e7a1cf, type: 3}
+    - target: {fileID: 7780352121823906888, guid: a9c5d2d77f6222d4e82710e726b1a822, type: 3}
+      propertyPath: IsChicken
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

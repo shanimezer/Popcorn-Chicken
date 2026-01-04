@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem.XR;
 //using static UnityEditor.PlayerSettings;
 
 public class Fox : MonoBehaviour, IDamagable
@@ -18,9 +19,10 @@ public class Fox : MonoBehaviour, IDamagable
     public SpriteRenderer spriteRenderer;
 
     //particle code
-    [SerializeField] private GameObject FeatherExplosion;
+    [SerializeField] private GameObject ChickenFeatherExplosion;
+    [SerializeField] private GameObject HenFeatherExplosion;
 
-    
+
 
     private void Start()
     {
@@ -101,7 +103,7 @@ public class Fox : MonoBehaviour, IDamagable
             if (animator.GetBool("IsWalking")) 
             {
                 target = null;
-                CreateFeatherExplosion(transform.position, transform.rotation);
+                CreateFeatherExplosion(transform.position, transform.rotation,other.gameObject);
                 Destroy(other.gameObject);
                 Eat();
             }
@@ -109,9 +111,19 @@ public class Fox : MonoBehaviour, IDamagable
         }
     }
 
-    private void CreateFeatherExplosion(Vector3 position, Quaternion rotaion) 
+    private void CreateFeatherExplosion(Vector3 position, Quaternion rotaion,GameObject chicken) 
     {
-        GameObject _exp = Instantiate(FeatherExplosion, position, rotaion);
+        ChickenWalk chickenWalk = chicken.GetComponent<ChickenWalk>();
+        GameObject featherType;
+        if (chickenWalk.IsChicken) 
+        {
+            featherType = ChickenFeatherExplosion;
+        }
+        else 
+        {
+            featherType = HenFeatherExplosion;
+        }
+        GameObject _exp = Instantiate(featherType, position, rotaion);
         Destroy(_exp, 1.5f);
     }
      private void Eat()

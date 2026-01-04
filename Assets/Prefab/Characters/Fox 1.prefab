@@ -110,6 +110,14 @@ PrefabInstance:
       propertyPath: animator
       value: 
       objectReference: {fileID: 8516107849536616691}
+    - target: {fileID: 5844976258755296372, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
+      propertyPath: HenFeatherExplosion
+      value: 
+      objectReference: {fileID: 6450945112966021029, guid: 4a0f5be802af2314e8e270bf148178b8, type: 3}
+    - target: {fileID: 5844976258755296372, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
+      propertyPath: ChickenFeatherExplosion
+      value: 
+      objectReference: {fileID: 2384137787008762077, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
     - target: {fileID: 6240215836447326839, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: m_Name
       value: Fox 1

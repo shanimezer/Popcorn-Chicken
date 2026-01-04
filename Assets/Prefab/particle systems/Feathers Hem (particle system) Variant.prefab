@@ -53,6 +53,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
+      propertyPath: InitialModule.startColor.maxGradient.ctime0
+      value: 4241
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
+      propertyPath: InitialModule.startColor.maxGradient.ctime1
+      value: 7132
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
       propertyPath: InitialModule.startColor.maxGradient.key0.b
       value: 0.33333334
       objectReference: {fileID: 0}
