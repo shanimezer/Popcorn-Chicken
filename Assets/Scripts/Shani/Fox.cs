@@ -30,7 +30,7 @@ public class Fox : MonoBehaviour, IDamagable
        // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
         
     }
-    void Update()
+    void FixedUpdate()
     {
         _chickens = GameObject.FindGameObjectsWithTag("Chicken");
         
@@ -74,7 +74,7 @@ public class Fox : MonoBehaviour, IDamagable
             return;
         }
 
-        Vector3 pos = Vector3.MoveTowards(transform.position, target.transform.position, speed * Time.deltaTime);
+        Vector3 pos = Vector3.MoveTowards(rb.position, target.transform.position, speed * Time.deltaTime);
         rb.MovePosition(pos);
 
 

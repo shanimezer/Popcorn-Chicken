@@ -103,10 +103,6 @@ PrefabInstance:
       value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 5844976258755296372, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
-      propertyPath: speed
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 5844976258755296372, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: animator
       value: 
       objectReference: {fileID: 8516107849536616691}

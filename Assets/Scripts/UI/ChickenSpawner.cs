@@ -15,20 +15,25 @@ public class ChickenSpawner : MonoBehaviour
 
     public GameObject SpawnParticles;
     public GameObject ChickenChar;
-    private void SpawnChicken(int InitialChickenCount)
+    private GameObject SpawnChicken(int InitialChickenCount)
     {
-        Instantiate(ChickenChar);
+        return Instantiate(ChickenChar);
     }
 
     public void SpawnBatch()
     {
         for (int i = 0; i < ChickensToSpawn; i++)
         {
-            SpawnChicken(ChickensToSpawn);
-            Vector3 ChickenDispersePos = new Vector3(i/10, i/10, 0);
-            ChickenChar.transform.position = transform.position + ChickenDispersePos;
-            Instantiate(SpawnParticles);
-            SpawnParticles.transform.position = transform.position;
+            GameObject spawnedChicken = SpawnChicken(ChickensToSpawn);
+            Vector3 ChickenDispersePos = new Vector3(0,0,0);
+            spawnedChicken.transform.position = transform.position + ChickenDispersePos;
+            spawnedChicken.GetComponent<Animator>().enabled = true;
+            spawnedChicken.GetComponent<ChickenWalk>().enabled = true;
+            spawnedChicken.GetComponent<ExplosionForce>().enabled = true;
+            spawnedChicken.GetComponent<BoxCollider2D>().enabled = true;
+
+            GameObject spawnedParticle = Instantiate(SpawnParticles);
+            spawnedParticle.transform.position = spawnedChicken.transform.position;
 
         }
         
