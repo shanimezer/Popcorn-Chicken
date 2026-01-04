@@ -98,6 +98,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1220156571099002265, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
+      propertyPath: m_LinearDamping
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 5844976258755296372, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
+      propertyPath: speed
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 5844976258755296372, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: animator
       value: 
@@ -108,11 +116,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6947224074817540175, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.185
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6947224074817540175, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.894
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6947224074817540175, guid: 368f1f98a7e154053b99d80aa00d572e, type: 3}
       propertyPath: m_LocalPosition.z
