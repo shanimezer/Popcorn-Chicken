@@ -73,7 +73,7 @@ MonoBehaviour:
   ExplosionorceMulti: 15
   explosionRadius: 2.14
   explosion: {fileID: 2219896251268688013, guid: bb94bbf2b5f85451899afdefa946db79, type: 3}
-  ShowRadius: 1
+  ShowRadius: 0
 --- !u!212 &6777161705121571974
 SpriteRenderer:
   m_ObjectHideFlags: 0
