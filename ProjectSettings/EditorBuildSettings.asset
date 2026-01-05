@@ -5,21 +5,15 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/Sana Scene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/Levels/MainMenu.unity
     guid: a9703fc657296412d9e7fd4d3dd5db37
   - enabled: 1
-    path: Assets/Scenes/Levels/NewLevel_1.unity
+    path: Assets/Scenes/Levels/NewLevel_0.unity
     guid: 57148af16e98bc748a74d20595af7b96
-  - enabled: 0
-    path: Assets/Scenes/Levels/outdate levels/MainMenuShani.unity
-    guid: 8bd907c8a0f8743af97fe6ca78562d4d
-  - enabled: 0
-    path: Assets/Scenes/Levels/Level_ArtTest.unity
-    guid: 093325413dc7f804d856f38fbf90180d
+  - enabled: 1
+    path: Assets/Scenes/Levels/NewLevel_1.unity
+    guid: ef5410349beff2541a3853f0547fdef5
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
