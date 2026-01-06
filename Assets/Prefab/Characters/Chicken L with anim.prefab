@@ -50,7 +50,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2de07e0c569dc7c438b21ecf377f7e61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChickenWalk
-  WalkSpeed: 1
+  WalkSpeed: 0.8
   StopDurationRange: f4010000b0040000
   WalkDurationRange: f4010000bc020000
   IsWalking: 1
@@ -70,7 +70,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e130128b1f91a4e47904939b6dcfdb71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ExplosionForce
-  ExplosionorceMulti: 20
+  ExplosionorceMulti: 23
   explosionRadius: 2.14
   explosion: {fileID: 2219896251268688013, guid: bb94bbf2b5f85451899afdefa946db79, type: 3}
   ShowRadius: 0
