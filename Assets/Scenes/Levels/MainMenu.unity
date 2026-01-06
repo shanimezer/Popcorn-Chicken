@@ -4178,7 +4178,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8909f97abb3bbe643a7e850708abac14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuScipt
-  LevelToEnter: NewLevel_5
+  LevelToEnter: NewLevel_7
 --- !u!114 &1115502822
 MonoBehaviour:
   m_ObjectHideFlags: 0
