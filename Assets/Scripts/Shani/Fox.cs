@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem.XR;
+using static UnityEngine.GraphicsBuffer;
 //using static UnityEditor.PlayerSettings;
 
 public class Fox : MonoBehaviour, IDamagable
@@ -71,14 +72,15 @@ public class Fox : MonoBehaviour, IDamagable
         {
             Debug.Log("freezing");
             _freezeTimer -= Time.deltaTime;
+            
             return;
         }
-
-        Vector3 pos = Vector3.MoveTowards(rb.position, target.transform.position, speed * Time.deltaTime);
+        Rigidbody2D targetRb = target.GetComponent<Rigidbody2D>();
+        Vector3 pos = Vector3.MoveTowards(rb.position, targetRb.position, speed * Time.deltaTime);
         rb.MovePosition(pos);
 
 
-
+        GetComponent<CircleCollider2D>().enabled = true;
         animator.SetBool("IsWalking", true);
         FlipSpriteToDirection(pos);
     }
@@ -95,19 +97,20 @@ public class Fox : MonoBehaviour, IDamagable
         }
     }
 
-    public void OnCollisionEnter2D(Collision2D other)
+    public void OnTriggerEnter2D(Collider2D other)
     {
         Debug.Log("Collision with " + other.gameObject.tag);
         if (other.gameObject.CompareTag("Chicken"))
         {
-            if (animator.GetBool("IsWalking")) 
+            if (animator.GetBool("IsWalking"))
             {
                 target = null;
-                CreateFeatherExplosion(transform.position, transform.rotation,other.gameObject);
+                CreateFeatherExplosion(transform.position, transform.rotation, other.gameObject);
                 Destroy(other.gameObject);
                 Eat();
+                GetComponent<CircleCollider2D>().enabled = false;
             }
-            
+
         }
     }
 
