@@ -48,7 +48,7 @@ public class TouchManager : MonoBehaviour
         Debug.Log("TapCount: " + tapCount);
         
 
-        if (tapCount != 1)
+        if (tapCount < 0)
         {
             return;
         }
@@ -67,6 +67,11 @@ public class TouchManager : MonoBehaviour
             hit.GetComponent<ExplosionForce>().Explode();
         }
 
+        if (hit != null && hit.CompareTag("Spawner"))
+        {
+            //SoundManager.instance.PlaySound2D("ChickenSound");
+            hit.GetComponent<ChickenSpawner>().SpawnBatch();
+        }
 
 
     }

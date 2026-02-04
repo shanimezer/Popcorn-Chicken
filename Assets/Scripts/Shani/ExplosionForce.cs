@@ -8,6 +8,8 @@ public class ExplosionForce : MonoBehaviour
     
     public GameObject explosion;
 
+    public bool ShowRadius = true;
+
     public void Explode()
     { 
         Debug.Log("🐔 BOOM");
@@ -39,6 +41,9 @@ public class ExplosionForce : MonoBehaviour
 
     private void OnDrawGizmos()
     {
-        Gizmos.DrawWireSphere(transform.position, explosionRadius);
+        if (ShowRadius) 
+        {
+            Gizmos.DrawWireSphere(transform.position, explosionRadius);
+        }
     }
 }

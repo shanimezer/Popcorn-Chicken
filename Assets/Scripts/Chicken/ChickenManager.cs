@@ -15,6 +15,10 @@ public class ChickenManager : MonoBehaviour
 
     public GameObject GameOverScreenObject;
 
+    public GameObject TimerObject;
+
+    public GameObject TouchManager;
+
     void Update()
     {
         GameObject[] ChickenNumber = GameObject.FindGameObjectsWithTag("Chicken");
@@ -25,12 +29,15 @@ public class ChickenManager : MonoBehaviour
         
         if (CurrentChickenNumber < 1)
         {
-            //add Game Over method here -->
-            //GameOver();
             Debug.Log("You have lost all your chickens :(");
             if (GameOverScreenObject  != null) 
             { 
+                //open loss screen
                 GameOverScreenObject.SetActive(true);
+                //stop timer
+                Timer timerScript = TimerObject.GetComponent<Timer>();
+                timerScript.IsPausedTrue();
+                TouchManager.SetActive(false);
             }
             
         }

@@ -22,5 +22,6 @@ public class InLevelButtonScript : MonoBehaviour
         Debug.Log($"Entering {NextLevel}...");
 
         SceneManager.LoadScene(NextLevel);
+
     }
 }

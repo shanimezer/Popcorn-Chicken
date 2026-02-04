@@ -1,26 +1,51 @@
 using System;
 using UnityEngine;
 
-public class ChickenSpawner : ChickenManager
+public class ChickenSpawner : MonoBehaviour
 {
     [SerializeField]
-    public int InitialChickenCount = 10;
+    public int ChickensToSpawn = 10;
+    public int Uses;
+    public Color clrOutOfUse;
 
     //[SerializeField]
     //private int CurrentChickens = ChickenNumber;
+    [SerializeField] private SpriteRenderer spriteRenderer;
+    [SerializeField] private BoxCollider2D boxCollider;
 
+    public GameObject SpawnParticles;
     public GameObject ChickenChar;
-    private void SpawnChickens(int InitialChickenCount)
+
+    public GameObject ChickenEnabler; 
+
+    private GameObject SpawnChicken(int InitialChickenCount)
     {
-        Instantiate(ChickenChar);
+        return Instantiate(ChickenChar, ChickenEnabler.transform);
     }
 
-    void Start()
+    public void SpawnBatch()
     {
-        for (int i = 0; i < InitialChickenCount; i++)
+        for (int i = 0; i < ChickensToSpawn; i++)
         {
-            SpawnChickens(InitialChickenCount);
-            ChickenChar.transform.position = Vector3.zero;
+            GameObject spawnedChicken = SpawnChicken(ChickensToSpawn);
+            Vector3 ChickenDispersePos = new Vector3(0,0,0);
+            spawnedChicken.transform.position = transform.position + ChickenDispersePos;
+            spawnedChicken.GetComponent<Animator>().enabled = true;
+            spawnedChicken.GetComponent<ChickenWalk>().enabled = true;
+            spawnedChicken.GetComponent<ExplosionForce>().enabled = true;
+            spawnedChicken.GetComponent<BoxCollider2D>().enabled = true;
+
+            GameObject spawnedParticle = Instantiate(SpawnParticles);
+            spawnedParticle.transform.position = spawnedChicken.transform.position;
+
         }
+        
+        Uses--;
+        if (Uses < 1) 
+        { 
+            boxCollider.enabled = false;
+            spriteRenderer.color = clrOutOfUse;
+        }
+
     }
 }

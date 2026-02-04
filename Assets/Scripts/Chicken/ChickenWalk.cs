@@ -31,12 +31,15 @@ public class ChickenWalk : MonoBehaviour
     private Rigidbody2D myRb;
     private GameObject ThisObject;
 
+    //feathertype
+    public bool IsChicken;
+
     private void Start()
     {
         ChickenWalkCycle();
     }
 
-    private void Update()
+    private void FixedUpdate()
     {
         if (IsWalking) 
         {

@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Hen animation override
+  m_Controller: {fileID: 9100000, guid: e82059e6a3a0a474fa9b4d6d87b4b90e, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 4303617ddefd32447915eeaa963634f0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d045647f2d182ed41b5804266f1c0d52, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0b2aca72cf9a3a74881a300e7253109a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: be6aea2e0c297e148b47b889bfb404e0, type: 2}

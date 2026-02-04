@@ -3,6 +3,7 @@ using UnityEngine;
 using Unity.Collections;
 using TMPro;
 using UnityEngine.Rendering;
+using System.Collections.Generic;
 
 public class Timer : MonoBehaviour
 {
@@ -11,22 +12,24 @@ public class Timer : MonoBehaviour
     [SerializeField] bool isPaused = false;
 
     public GameObject NextLevelObject;
+    public GameObject TouchManager;
+    public GameObject ChickenManager;
+
 
     private void Update()
     {
-        if (remainingTime > 0 && !isPaused)
+        if (remainingTime > 1 && !isPaused)
         {
             remainingTime -= Time.deltaTime;
         }
         else if (remainingTime < 1)
         {
+            isPaused = true;
             remainingTime = 0;
-            //add Game Over method here -->
-            //GameOver();
             Debug.Log("You ran out of time!");
             if (this != null) 
             {
-                NextLevelObject.SetActive(true);
+                DisableObjectsForLevelWin();
             }
         }
         int minutes = Mathf.FloorToInt(remainingTime / 60);
@@ -41,5 +44,17 @@ public class Timer : MonoBehaviour
     public void IsPausedFalse()
     {
         isPaused = false;
+    }
+    private void DisableObjectsForLevelWin() 
+    {
+        NextLevelObject.SetActive(true);
+        TouchManager.SetActive(false);
+        ChickenManager.SetActive(false);
+        List<GameObject> foxlist = new List<GameObject>();
+        GameObject.FindGameObjectsWithTag("fox", foxlist);
+        foreach(GameObject fox in foxlist) 
+        { 
+            fox.SetActive(false);
+        }
     }
 }

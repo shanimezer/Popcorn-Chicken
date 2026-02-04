@@ -10,9 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 3063185103536296263}
   - component: {fileID: 7780352121823906888}
+  - component: {fileID: 3226763574227572629}
   - component: {fileID: 6777161705121571974}
   - component: {fileID: 5915186703881684977}
-  - component: {fileID: 3226763574227572629}
   - component: {fileID: 992451273523724202}
   - component: {fileID: 6752091153340376765}
   m_Layer: 0
@@ -31,7 +31,7 @@ Transform:
   m_GameObject: {fileID: 91323704250440580}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.338, y: 2.454, z: 0}
+  m_LocalPosition: {x: -1.45, y: -3.56, z: 0}
   m_LocalScale: {x: 4.02, y: 4.02, z: 4.02}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -45,18 +45,35 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 91323704250440580}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2de07e0c569dc7c438b21ecf377f7e61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChickenWalk
-  WalkSpeed: 0.3
-  StopDurationRange: e8030000c4090000
+  WalkSpeed: 0.8
+  StopDurationRange: f4010000b0040000
   WalkDurationRange: f4010000bc020000
   IsWalking: 1
   animator: {fileID: 6752091153340376765}
   spriteRenderer: {fileID: 6777161705121571974}
   myRb: {fileID: 5915186703881684977}
+  IsChicken: 1
+--- !u!114 &3226763574227572629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 91323704250440580}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e130128b1f91a4e47904939b6dcfdb71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExplosionForce
+  ExplosionorceMulti: 23
+  explosionRadius: 2.14
+  explosion: {fileID: 2219896251268688013, guid: bb94bbf2b5f85451899afdefa946db79, type: 3}
+  ShowRadius: 0
 --- !u!212 &6777161705121571974
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -142,21 +159,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &3226763574227572629
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 91323704250440580}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e130128b1f91a4e47904939b6dcfdb71, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ExplosionForce
-  ExplosionorceMulti: 25
-  explosionRadius: 2.14
-  explosion: {fileID: 2219896251268688013, guid: bb94bbf2b5f85451899afdefa946db79, type: 3}
 --- !u!61 &992451273523724202
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -164,7 +166,7 @@ BoxCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 91323704250440580}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -211,7 +213,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 91323704250440580}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: e82059e6a3a0a474fa9b4d6d87b4b90e, type: 2}
   m_CullingMode: 0
@@ -303,7 +305,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -13
   m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   m_Color: {r: 0, g: 0, b: 0, a: 0.4392157}
   m_FlipX: 0
