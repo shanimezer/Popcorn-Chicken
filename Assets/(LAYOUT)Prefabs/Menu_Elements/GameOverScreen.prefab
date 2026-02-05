@@ -87,7 +87,7 @@ GameObject:
   - component: {fileID: 105043945437796333}
   - component: {fileID: 7646728022097113026}
   m_Layer: 0
-  m_Name: Game Over Screen
+  m_Name: GameOverScreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -582,7 +582,7 @@ GameObject:
   - component: {fileID: 3926061633309458066}
   - component: {fileID: 7435658444388980382}
   m_Layer: 0
-  m_Name: Level Completed Screen
+  m_Name: LevelCompletedScreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

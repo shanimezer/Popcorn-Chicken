@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 4442839892376374396}
   - component: {fileID: 3672203002041090853}
   m_Layer: 5
-  m_Name: Restart Button
+  m_Name: RestartButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
