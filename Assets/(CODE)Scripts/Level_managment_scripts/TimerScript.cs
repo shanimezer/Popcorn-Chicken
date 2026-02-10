@@ -9,9 +9,9 @@ public class TimerScript : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI timerText;
 
-
     public float TimeInLevel;
     private bool isPaused = true;
+
     public GameObject LevelManager;
 
 
@@ -29,8 +29,7 @@ public class TimerScript : MonoBehaviour
             Debug.Log("You ran out of time!");
             if (this != null) 
             {
-                LevelManagerScript levelManagerScript = LevelManager.GetComponent<LevelManagerScript>();
-                levelManagerScript.WinLevel();
+                LevelManager.GetComponent<LevelManagerScript>().WinLevel();
             }
         }
         int minutes = Mathf.FloorToInt(TimeInLevel / 60);

@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public class ChickenSpawnerM : ChickenManager
+public class ChickenSpawnerM : ChickenCounter
 {
     [SerializeField]
     public int InitialChickenCount = 10;

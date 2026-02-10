@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class LevelManagerScript : MonoBehaviour
 {
+    private bool LevelStarted = false;
+
     //timer properties
     public float TimeInLevel;
     public GameObject TimerObject;
@@ -10,10 +12,12 @@ public class LevelManagerScript : MonoBehaviour
     //chicken counter properties
     public GameObject ChickenCountDisplay;
 
-
-    public GameObject NextLevelObject;
     public GameObject TouchManager;
-    public GameObject ChickenManager;
+    public GameObject ChickenCounter;
+
+    //end level proprties
+    public GameObject GameOverScreenObject;
+    public GameObject WinScreenObject;
 
     private void Start()
     {
@@ -25,24 +29,36 @@ public class LevelManagerScript : MonoBehaviour
         TimerScript TimerScript = TimerObject.GetComponent<TimerScript>();
         TimerScript.TimeInLevel = TimeInLevel;
     }
-
+    public void StartLevel() 
+    {
+        LevelStarted = true;
+        PauseGame(false);
+    }
     public void PauseGame(bool PauseState) 
     {
-        TimerScript TimerScript = TimerObject.GetComponent<TimerScript>();
-        TimerScript.PauseTimer(PauseState);
-        //element enabler code
+        if (LevelStarted) 
+        {
+            TimerScript TimerScript = TimerObject.GetComponent<TimerScript>();
+            TimerScript.PauseTimer(PauseState);
+
+            TouchManager.SetActive(PauseState);
+
+            //element enabler code
+        }
     }
 
     public void WinLevel()
     {
-        NextLevelObject.SetActive(true);
-        TouchManager.SetActive(false);
+        PauseGame(true);
+        WinScreenObject.SetActive(true);
+        
         //disable all fox objects
     }
 
     public void LoseLevel() 
-    { 
-    
+    {
+        PauseGame(true);
+        GameOverScreenObject.SetActive(true);
     }
     
 }
