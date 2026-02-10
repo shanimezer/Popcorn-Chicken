@@ -13,10 +13,10 @@ public class ChickenManager : MonoBehaviour
     public TextMeshProUGUI ChickenCountDisplayNumber;
     public TextMeshProUGUI TextMeshPro;
 
+
+
     public GameObject GameOverScreenObject;
-
     public GameObject TimerObject;
-
     public GameObject TouchManager;
 
     void Update()
@@ -35,8 +35,8 @@ public class ChickenManager : MonoBehaviour
                 //open loss screen
                 GameOverScreenObject.SetActive(true);
                 //stop timer
-                Timer timerScript = TimerObject.GetComponent<Timer>();
-                timerScript.IsPausedTrue();
+                TimerScript timerScript = TimerObject.GetComponent<TimerScript>();
+                //timerScript.IsPausedTrue();
                 TouchManager.SetActive(false);
             }
             

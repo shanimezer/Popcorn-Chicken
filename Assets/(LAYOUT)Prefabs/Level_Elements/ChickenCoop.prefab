@@ -103,7 +103,7 @@ GameObject:
   - component: {fileID: 7109679535802217726}
   - component: {fileID: 2084156990180568499}
   m_Layer: 0
-  m_Name: ChickenSpawner
+  m_Name: ChickenCoop
   m_TagString: Spawner
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
