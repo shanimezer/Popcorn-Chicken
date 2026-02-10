@@ -9,7 +9,7 @@ public class TimerScript : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI timerText;
 
-    public float TimeInLevel;
+    public float TimeInLevel = 10;
     private bool isPaused = true;
 
     public GameObject LevelManager;
@@ -37,9 +37,9 @@ public class TimerScript : MonoBehaviour
         timerText.text = string.Format("{0:00}:{1:00}", minutes, seconds);
     }
     
-    public void PauseTimer (bool PauseState)
+    public void PauseTimer (bool IsPaused)
     {
-        isPaused = PauseState;
+        isPaused = IsPaused;
     }
     
 }

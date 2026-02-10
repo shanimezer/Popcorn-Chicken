@@ -9,19 +9,19 @@ public class LevelManagerScript : MonoBehaviour
     public float TimeInLevel;
     public GameObject TimerObject;
     private TimerScript TimerScript;
-    //chicken counter properties
-    public GameObject ChickenCountDisplay;
-
-    public GameObject TouchManager;
-    public GameObject ChickenCounter;
-
+    
+    //pause properties
+    public GameObject TouchManagerObject;
+    private AnimalEnablerScript AnimalEnablerScript;
+    
     //end level proprties
-    public GameObject GameOverScreenObject;
+    public GameObject LoseScreenObject;
     public GameObject WinScreenObject;
 
     private void Start()
     {
         SetTimerTime();
+        AnimalEnablerScript = GetComponent<AnimalEnablerScript>();
     }
 
     private void SetTimerTime()
@@ -34,15 +34,17 @@ public class LevelManagerScript : MonoBehaviour
         LevelStarted = true;
         PauseGame(false);
     }
-    public void PauseGame(bool PauseState) 
+    public void PauseGame(bool IsPaused) 
     {
+        bool IsActive = !IsPaused;
         if (LevelStarted) 
         {
             TimerScript TimerScript = TimerObject.GetComponent<TimerScript>();
-            TimerScript.PauseTimer(PauseState);
+            TimerScript.PauseTimer(IsPaused);
 
-            TouchManager.SetActive(PauseState);
+            TouchManagerObject.SetActive(IsActive);
 
+            AnimalEnablerScript.SetElementsActive(IsActive);
             //element enabler code
         }
     }
@@ -58,7 +60,7 @@ public class LevelManagerScript : MonoBehaviour
     public void LoseLevel() 
     {
         PauseGame(true);
-        GameOverScreenObject.SetActive(true);
+        LoseScreenObject.SetActive(true);
     }
     
 }
