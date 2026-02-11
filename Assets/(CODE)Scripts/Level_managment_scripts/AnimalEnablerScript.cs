@@ -6,7 +6,7 @@ public class AnimalEnablerScript : MonoBehaviour
     //enables all of it's child objects
     //enabling a fox with chicken enabler method causes missing refrence error
 
-    public void SetElementsActive(bool IsActive)
+    public void SetElementsActive(bool IsActive, bool DoHideFoxes = false)
     {
         Debug.Log("enabling foxes");
         for (int i = 0; i < transform.childCount; i++)
@@ -16,7 +16,14 @@ public class AnimalEnablerScript : MonoBehaviour
             switch (Element.tag)
             {
                 case "fox":
-                    SetFoxActive(Element,IsActive);
+                    if (DoHideFoxes) 
+                    {
+                        Element.gameObject.SetActive(false);
+                    }
+                    else 
+                    { 
+                        SetFoxActive(Element, IsActive);
+                    }
                     break;
                 case "Chicken":
                     SetChickenActive(Element, IsActive);

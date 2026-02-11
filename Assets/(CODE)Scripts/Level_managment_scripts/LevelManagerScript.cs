@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class LevelManagerScript : MonoBehaviour
 {
-    private bool LevelStarted = false;
+    private bool IsLevelRunning = false;
 
     //timer properties
     public float TimeInLevel;
@@ -29,38 +29,43 @@ public class LevelManagerScript : MonoBehaviour
         TimerScript TimerScript = TimerObject.GetComponent<TimerScript>();
         TimerScript.TimeInLevel = TimeInLevel;
     }
+
+    private void PauseTimer(bool IsPaused) 
+    { 
+        TimerScript TimerScript = TimerObject.GetComponent<TimerScript>();
+        TimerScript.PauseTimer(IsPaused);
+    }
     public void StartLevel() 
     {
-        LevelStarted = true;
+        IsLevelRunning = true;
         PauseGame(false);
     }
     public void PauseGame(bool IsPaused) 
     {
         bool IsActive = !IsPaused;
-        if (LevelStarted) 
+        if (IsLevelRunning) 
         {
-            TimerScript TimerScript = TimerObject.GetComponent<TimerScript>();
-            TimerScript.PauseTimer(IsPaused);
-
+            PauseTimer(IsPaused);
             TouchManagerObject.SetActive(IsActive);
-
             AnimalEnablerScript.SetElementsActive(IsActive);
-            //element enabler code
         }
     }
 
     public void WinLevel()
     {
-        PauseGame(true);
         WinScreenObject.SetActive(true);
-        
-        //disable all fox objects
+        TouchManagerObject.SetActive(false);
+        //hides only the fox
+        AnimalEnablerScript.SetElementsActive(true, true);
+        IsLevelRunning = false;
     }
 
-    public void LoseLevel() 
+    public void LoseLevel()
     {
-        PauseGame(true);
+        PauseTimer(true);
+        TouchManagerObject.SetActive(false);
         LoseScreenObject.SetActive(true);
+        IsLevelRunning = false;
     }
-    
+
 }
