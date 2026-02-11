@@ -7,13 +7,15 @@ public class Fox : MonoBehaviour, IDamagable
 {
     public int health { get; set; }
     [SerializeField] private Rigidbody2D rb;  
-    [SerializeField] private float speed;
+    
        
     [SerializeField] private GameObject target;
     private GameObject[] _chickens;
     
     private float _freezeTimer;
-    [SerializeField] private float stopMovingDuration = 0.5f;
+    [SerializeField] private float speed;
+    [SerializeField] private float ChewingDuration = 0.5f;
+    [SerializeField] private float ExplosionStunDuration = 0.5f;
 
     //animation code
     public Animator animator;
@@ -132,14 +134,14 @@ public class Fox : MonoBehaviour, IDamagable
      private void Eat()
     {
         //load animation
-        StopMoving(stopMovingDuration);  
+        StopMoving(ExplosionStunDuration);  
         Debug.Log("Eat");
         SoundManager.instance.PlaySound2D("FoxEat");
     }
 
     public void TakeExplosionForce(int amount)
     {
-        _freezeTimer = amount;
+        _freezeTimer = ExplosionStunDuration;
     }
     
     public void StopMoving(float duration)

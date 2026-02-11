@@ -199,9 +199,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fox
   rb: {fileID: 0}
-  speed: 1
   target: {fileID: 0}
-  stopMovingDuration: 1
+  speed: 1
+  ChewingDuration: 1
+  ExplosionStunDuration: 0.2
   animator: {fileID: 4801086079336830885}
   spriteRenderer: {fileID: 2517916579688826631}
   ChickenFeatherExplosion: {fileID: 2384137787008762077, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
