@@ -646,7 +646,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &294606619
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6246,8 +6246,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 13124a24509702c4eaa4e102e80735ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelNavigator_Script
+  MainMenuSceneName: MainMenu
   LevelNameList:
-  - NewLevel_1
+  - LevelScene
   - NewLevel_2
   - NewLevel_3
   - NewLevel_4

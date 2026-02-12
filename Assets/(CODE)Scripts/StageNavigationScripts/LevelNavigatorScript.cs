@@ -9,6 +9,7 @@ public class LevelNavigatorScript : MonoBehaviour
     public static LevelNavigatorScript instance;
 
     private int _currentLevel = 0;
+    public string MainMenuSceneName;
     public List<string> LevelNameList = new List<string>();
 
 
@@ -27,17 +28,35 @@ public class LevelNavigatorScript : MonoBehaviour
 
     public void LoadLevelByIndex(int levelIndex)
     {
-        _currentLevel = levelIndex;
-        SoundManager.instance.PlaySound2D("Button");
-        MusicManager.instance.StopMusic();
-        SceneManager.LoadScene(LevelNameList[_currentLevel]);
+
+        if (levelIndex < LevelNameList.Count)
+        {
+            _currentLevel = levelIndex;
+            SoundManager.instance.PlaySound2D("Button");
+            MusicManager.instance.StopMusic();
+            SceneManager.LoadScene(LevelNameList[_currentLevel]);
+        }
+        else
+        {
+            Debug.LogError("Level index out of scope");
+        }
     }
 
-    public void LoadNextLevel() 
+    public void LoadNextLevel()
     {
-        _currentLevel++;
-        SoundManager.instance.PlaySound2D("Button");
-        MusicManager.instance.StopMusic();
-        SceneManager.LoadScene(LevelNameList[_currentLevel]);
+        int nextLevelIndex = _currentLevel + 1;
+        if (nextLevelIndex < LevelNameList.Count)
+        {
+            _currentLevel++;
+            SoundManager.instance.PlaySound2D("Button");
+            MusicManager.instance.StopMusic();
+            SceneManager.LoadScene(LevelNameList[_currentLevel]);
+
+        }
+        else 
+        {
+            Debug.Log("Last level index reached, returning to menu...");
+            SceneManager.LoadScene(MainMenuSceneName);
+        }
     }
 }

@@ -32,6 +32,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/(LAYOUT)Scenes/Levels/NewLevel_7.unity
     guid: 69f6dda92b688bb4ab9f7ff7b2de902b
+  - enabled: 1
+    path: Assets/(LAYOUT)Scenes/LevelScene.unity
+    guid: e5c3bb351562fc2438a93dfea7d01bd2
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
