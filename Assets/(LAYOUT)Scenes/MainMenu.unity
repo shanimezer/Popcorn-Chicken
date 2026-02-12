@@ -1585,7 +1585,6 @@ GameObject:
   - component: {fileID: 573055091}
   - component: {fileID: 573055090}
   - component: {fileID: 573055089}
-  - component: {fileID: 573055088}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -1613,18 +1612,6 @@ RectTransform:
   m_AnchoredPosition: {x: 39.9, y: -50.7}
   m_SizeDelta: {x: 112.94584, y: 33.0613}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &573055088
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 573055086}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8909f97abb3bbe643a7e850708abac14, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenuScipt
 --- !u!114 &573055089
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2098,7 +2085,6 @@ GameObject:
   - component: {fileID: 637710695}
   - component: {fileID: 637710694}
   - component: {fileID: 637710693}
-  - component: {fileID: 637710692}
   m_Layer: 5
   m_Name: 'SoundButton '
   m_TagString: Untagged
@@ -2127,18 +2113,6 @@ RectTransform:
   m_AnchoredPosition: {x: 75.458, y: -503}
   m_SizeDelta: {x: 150.9155, y: 55.4778}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &637710692
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 637710690}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8909f97abb3bbe643a7e850708abac14, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenuScipt
 --- !u!114 &637710693
 MonoBehaviour:
   m_ObjectHideFlags: 0
