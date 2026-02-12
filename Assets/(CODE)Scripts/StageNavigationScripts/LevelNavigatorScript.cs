@@ -4,12 +4,12 @@ using UnityEditor.SearchService;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class LevelNavigator_Script : MonoBehaviour
+public class LevelNavigatorScript : MonoBehaviour
 {
-    public static LevelNavigator_Script instance;
+    public static LevelNavigatorScript instance;
 
     private int _currentLevel = 0;
-    public List<string> LevelListName = new List<string>();
+    public List<string> LevelNameList = new List<string>();
 
 
     private void Awake()
@@ -25,15 +25,19 @@ public class LevelNavigator_Script : MonoBehaviour
         }
     }
 
-    public void LoadLevelByIndex(int levelIndex) 
+    public void LoadLevelByIndex(int levelIndex)
     {
         _currentLevel = levelIndex;
-        SceneManager.LoadScene(LevelListName[_currentLevel]);
+        SoundManager.instance.PlaySound2D("Button");
+        MusicManager.instance.StopMusic();
+        SceneManager.LoadScene(LevelNameList[_currentLevel]);
     }
 
     public void LoadNextLevel() 
     {
         _currentLevel++;
-        SceneManager.LoadScene(LevelListName[_currentLevel]);
+        SoundManager.instance.PlaySound2D("Button");
+        MusicManager.instance.StopMusic();
+        SceneManager.LoadScene(LevelNameList[_currentLevel]);
     }
 }
