@@ -134,7 +134,7 @@ public class Fox : MonoBehaviour, IDamagable
      private void Eat()
     {
         //load animation
-        StopMoving(ExplosionStunDuration);  
+        StopMoving(ChewingDuration);  
         Debug.Log("Eat");
         SoundManager.instance.PlaySound2D("FoxEat");
     }
