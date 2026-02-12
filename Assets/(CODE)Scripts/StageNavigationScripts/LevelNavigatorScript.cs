@@ -6,25 +6,25 @@ using UnityEngine.SceneManagement;
 
 public class LevelNavigatorScript : MonoBehaviour
 {
-    public static LevelNavigatorScript instance;
+    //public static LevelNavigatorScript instance;
 
-    private int _currentLevel = 0;
+    private static int _currentLevel = 0;
     public string MainMenuSceneName;
     public List<string> LevelNameList = new List<string>();
 
 
-    private void Awake()
-    {
-        if (instance != null)
-        {
-            Destroy(gameObject);
-        }
-        else
-        {
-            instance = this;
-            DontDestroyOnLoad(gameObject);
-        }
-    }
+    //private void Awake()
+    //{
+    //    if (instance != null)
+    //    {
+    //        Destroy(gameObject);
+    //    }
+    //    else
+    //    {
+    //        instance = this;
+    //        DontDestroyOnLoad(gameObject);
+    //    }
+    //}
 
     public void LoadLevelByIndex(int levelIndex)
     {

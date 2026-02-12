@@ -46,10 +46,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelNavigator_Script
   MainMenuSceneName: MainMenu
   LevelNameList:
-  - LevelScene
+  - NewLevel_1
   - NewLevel_2
   - NewLevel_3
   - NewLevel_4
   - NewLevel_5
-  - NewLevel_6
+  - LevelScene
   - LevelScene
