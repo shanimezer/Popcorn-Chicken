@@ -124,6 +124,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5103478552884161009, guid: 8c6984dbf28b549d0b38c14a92d392c6, type: 3}
   m_PrefabInstance: {fileID: 7601436903913762210}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &213484257 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4887501488217743836, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+  m_PrefabInstance: {fileID: 1750581327}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13124a24509702c4eaa4e102e80735ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelNavigator_Script
 --- !u!1 &324840223
 GameObject:
   m_ObjectHideFlags: 0
@@ -892,6 +903,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a9c5d2d77f6222d4e82710e726b1a822, type: 3}
+--- !u!1001 &1750581327
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3064368839180742715, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_Name
+      value: LevelNavigator
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.14512
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -11.64439
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5492158000796855149, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 44e43ce92539e804e8e72013e41d5f80, type: 3}
 --- !u!1 &1960569809
 GameObject:
   m_ObjectHideFlags: 0
@@ -1389,6 +1457,8 @@ RectTransform:
   m_Children:
   - {fileID: 2995934137892777572}
   - {fileID: 7699257502296383912}
+  - {fileID: 4489305367715559124}
+  - {fileID: 7449804174018717776}
   - {fileID: 4001449290068350126}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2087,7 +2157,7 @@ GameObject:
   - component: {fileID: 3071701034104956872}
   - component: {fileID: 2071495678436960014}
   m_Layer: 5
-  m_Name: restart
+  m_Name: chickenIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2150,19 +2220,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1257756450383452071
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1485940289640023273}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f40d75a49babb60468e93a451f2ef366, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InLevelButtonScript
-  NextLevel: 
 --- !u!114 &1263828367209851764
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2296,9 +2353,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5458999876614782030}
-        m_TargetAssemblyTypeName: InGameMenu, Assembly-CSharp
-        m_MethodName: QuitToMainMenu
+      - m_Target: {fileID: 213484257}
+        m_TargetAssemblyTypeName: LevelNavigatorScript, Assembly-CSharp
+        m_MethodName: ExitToMenu
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2447,7 +2504,6 @@ GameObject:
   - component: {fileID: 5808200754511732013}
   - component: {fileID: 1381215148183782210}
   - component: {fileID: 2173576883143235838}
-  - component: {fileID: 1257756450383452071}
   m_Layer: 5
   m_Name: Restart Button
   m_TagString: Untagged
@@ -2721,9 +2777,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1257756450383452071}
-        m_TargetAssemblyTypeName: InLevelButtonScript, Assembly-CSharp
-        m_MethodName: OnRestart
+      - m_Target: {fileID: 213484257}
+        m_TargetAssemblyTypeName: LevelNavigatorScript, Assembly-CSharp
+        m_MethodName: RestartLevel
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2793,7 +2849,6 @@ GameObject:
   - component: {fileID: 7185637649728978024}
   - component: {fileID: 2879297058152521218}
   - component: {fileID: 3791253031324342785}
-  - component: {fileID: 4997955141623251602}
   m_Layer: 5
   m_Name: NextLevel Button
   m_TagString: Untagged
@@ -3312,7 +3367,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8909f97abb3bbe643a7e850708abac14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuScipt
-  LevelToEnter: MainMenu
 --- !u!222 &3071701034104956872
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3703,9 +3757,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1257756450383452071}
-        m_TargetAssemblyTypeName: InLevelButtonScript, Assembly-CSharp
-        m_MethodName: OnRestart
+      - m_Target: {fileID: 213484257}
+        m_TargetAssemblyTypeName: LevelNavigatorScript, Assembly-CSharp
+        m_MethodName: RestartLevel
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3968,9 +4022,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4997955141623251602}
-        m_TargetAssemblyTypeName: InLevelButtonScript, Assembly-CSharp
-        m_MethodName: OnNextLevel
+      - m_Target: {fileID: 213484257}
+        m_TargetAssemblyTypeName: LevelNavigatorScript, Assembly-CSharp
+        m_MethodName: LoadNextLevel
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4653,11 +4707,11 @@ RectTransform:
   - {fileID: 534289915244256371}
   - {fileID: 5516033782285227721}
   - {fileID: 5666808896496763082}
-  m_Father: {fileID: 7699257502296383912}
+  m_Father: {fileID: 561226086484528435}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -400.38217, y: -1567.2839}
+  m_AnchoredPosition: {x: -400.38217, y: -777.06165}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4544947141188464130
@@ -4677,7 +4731,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4001449290068350126}
-  - component: {fileID: 5458999876614782030}
   m_Layer: 5
   m_Name: MajorPauseMenu
   m_TagString: Untagged
@@ -5047,19 +5100,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 115880100105107129}
   m_CullTransparentMesh: 1
---- !u!114 &4997955141623251602
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2232980322212546916}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f40d75a49babb60468e93a451f2ef366, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InLevelButtonScript
-  NextLevel: NewLevel_3
 --- !u!114 &5019163316040461495
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5568,19 +5608,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &5458999876614782030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4562561058841575933}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8369593b90e34f45905a0ffe6708f66d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InGameMenu
-  mainMenuScene: MainMenu
 --- !u!222 &5459976581458857696
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6089,9 +6116,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5458999876614782030}
-        m_TargetAssemblyTypeName: InGameMenu, Assembly-CSharp
-        m_MethodName: QuitToMainMenu
+      - m_Target: {fileID: 213484257}
+        m_TargetAssemblyTypeName: LevelNavigatorScript, Assembly-CSharp
+        m_MethodName: ExitToMenu
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -6839,11 +6866,11 @@ RectTransform:
   - {fileID: 7215849319577112554}
   - {fileID: 6019571696239411660}
   - {fileID: 5606969377292730629}
-  m_Father: {fileID: 7699257502296383912}
+  m_Father: {fileID: 561226086484528435}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -400.3821, y: -1567.2839}
+  m_AnchoredPosition: {x: -400.3821, y: -777.06165}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &7502550033602163481
@@ -7045,8 +7072,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4137223594017327258}
-  - {fileID: 4489305367715559124}
-  - {fileID: 7449804174018717776}
   - {fileID: 4693633065137934532}
   - {fileID: 4705233532527952516}
   - {fileID: 3024589189880808718}
@@ -7480,19 +7505,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &8231884895364416574
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8635348491079063408}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f40d75a49babb60468e93a451f2ef366, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InLevelButtonScript
-  NextLevel: 
 --- !u!114 &8232735688911466045
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7818,7 +7830,6 @@ GameObject:
   - component: {fileID: 3734375457593069236}
   - component: {fileID: 8098310759738790107}
   - component: {fileID: 9035326729020148583}
-  - component: {fileID: 8231884895364416574}
   m_Layer: 5
   m_Name: Restart Button
   m_TagString: Untagged
@@ -8274,9 +8285,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8231884895364416574}
-        m_TargetAssemblyTypeName: InLevelButtonScript, Assembly-CSharp
-        m_MethodName: OnRestart
+      - m_Target: {fileID: 213484257}
+        m_TargetAssemblyTypeName: LevelNavigatorScript, Assembly-CSharp
+        m_MethodName: RestartLevel
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -8411,3 +8422,4 @@ SceneRoots:
   - {fileID: 561226086484528435}
   - {fileID: 1960569810}
   - {fileID: 778612146}
+  - {fileID: 1750581327}

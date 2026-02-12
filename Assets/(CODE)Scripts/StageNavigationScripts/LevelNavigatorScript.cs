@@ -53,10 +53,26 @@ public class LevelNavigatorScript : MonoBehaviour
             SceneManager.LoadScene(LevelNameList[_currentLevel]);
 
         }
-        else 
+        else
         {
             Debug.Log("Last level index reached, returning to menu...");
             SceneManager.LoadScene(MainMenuSceneName);
         }
+    }
+
+    public void RestartLevel()
+    {
+        Debug.Log("restarting...");
+
+        string currentlevel = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(currentlevel);
+
+    }
+
+    public void ExitToMenu() 
+    {
+        SoundManager.instance.PlaySound2D("Button");
+        MusicManager.instance.StopMusic();
+        SceneManager.LoadScene(MainMenuSceneName);
     }
 }

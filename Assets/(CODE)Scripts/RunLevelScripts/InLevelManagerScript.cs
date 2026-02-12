@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class LevelManagerScript : MonoBehaviour
+public class InLevelManagerScript : MonoBehaviour
 {
     private bool IsLevelRunning = false;
 

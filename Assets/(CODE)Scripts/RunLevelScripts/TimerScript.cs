@@ -29,7 +29,7 @@ public class TimerScript : MonoBehaviour
             Debug.Log("You ran out of time!");
             if (this != null) 
             {
-                LevelManager.GetComponent<LevelManagerScript>().WinLevel();
+                LevelManager.GetComponent<InLevelManagerScript>().WinLevel();
             }
         }
         int minutes = Mathf.FloorToInt(TimeInLevel / 60);
