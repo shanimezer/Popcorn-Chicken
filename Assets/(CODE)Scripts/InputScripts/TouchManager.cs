@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using static UnityEngine.UI.Image;
 
 public class TouchManager : MonoBehaviour
 {
@@ -10,6 +11,8 @@ public class TouchManager : MonoBehaviour
 
 
     //raycast code
+    public float CircleCastRadius = 1f;
+    public bool ShowRadius = true;
 
     private int TapableLayerMaskNumber = 7;
     private int TapableLayerMask;
@@ -57,10 +60,10 @@ public class TouchManager : MonoBehaviour
         Debug.Log("TapCount: " + tapCount);
         
 
-        if (tapCount < 0)
-        {
-            return;
-        }
+        //if (tapCount < 0)
+        //{
+        //    return;
+        //}
         
         Vector2 screenPos = touchPositionAction.ReadValue<Vector2>();
 
@@ -68,7 +71,9 @@ public class TouchManager : MonoBehaviour
 
         Vector2 worldPos = mainCamera.ScreenToWorldPoint(screenPos);
 
-        Collider2D hit = Physics2D.OverlapPoint(worldPos,TapableLayerMask);
+        //Collider2D hit = Physics2D.OverlapPoint(worldPos,TapableLayerMask);
+
+        Collider2D hit = Physics2D.OverlapCircle(worldPos, CircleCastRadius, TapableLayerMask);
 
         if (hit != null && hit.CompareTag("Chicken"))
         {
@@ -84,5 +89,12 @@ public class TouchManager : MonoBehaviour
         }
 
 
+    }
+    private void OnDrawGizmos()
+    {
+        if (ShowRadius)
+        {
+            Gizmos.DrawWireSphere(transform.position, CircleCastRadius);
+        }
     }
 }
