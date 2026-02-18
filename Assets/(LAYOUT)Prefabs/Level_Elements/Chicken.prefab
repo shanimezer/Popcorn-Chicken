@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 5915186703881684977}
   - component: {fileID: 992451273523724202}
   - component: {fileID: 6752091153340376765}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Chicken
   m_TagString: Chicken
   m_Icon: {fileID: 0}

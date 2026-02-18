@@ -8,8 +8,14 @@ public class TouchManager : MonoBehaviour
     private InputAction touchPositionAction;
     private InputAction doubleTapAction;
 
+
+    //raycast code
+
+    private int TapableLayerMaskNumber = 7;
+    private int TapableLayerMask;
     [SerializeField]
     private Camera mainCamera;
+
 
     private void Awake()
     {
@@ -17,6 +23,9 @@ public class TouchManager : MonoBehaviour
         
         touchPositionAction = playerInput.actions.FindAction("TouchPosition");
         doubleTapAction = playerInput.actions.FindAction("DoubleTap");
+
+        TapableLayerMask = 1 << TapableLayerMaskNumber;
+
     }
 
     private void OnEnable()
@@ -59,10 +68,11 @@ public class TouchManager : MonoBehaviour
 
         Vector2 worldPos = mainCamera.ScreenToWorldPoint(screenPos);
 
-        Collider2D hit = Physics2D.OverlapPoint(worldPos);
+        Collider2D hit = Physics2D.OverlapPoint(worldPos,TapableLayerMask);
 
         if (hit != null && hit.CompareTag("Chicken"))
         {
+            //this play sound should probably go to the chickens
             SoundManager.instance.PlaySound2D("ChickenSound");
             hit.GetComponent<ExplosionForce>().Explode();
         }
