@@ -94,7 +94,8 @@ public class TouchManager : MonoBehaviour
     {
         if (ShowRadius)
         {
-            Gizmos.DrawWireSphere(transform.position, CircleCastRadius);
+            Vector3 gizomTransform = transform.position + new Vector3(0,2,0);
+            Gizmos.DrawWireSphere(gizomTransform, CircleCastRadius);
         }
     }
 }

@@ -27,9 +27,9 @@ public class boxCasterTest : MonoBehaviour
     {
         
         Vector2 origin = transform.position;
-        Vector2 size = transform.localScale;
+        //Vector2 size = transform.localScale;
         float Radius = transform.localScale.x;
-        float angle = 0f;
+        //float angle = 0f;
         Vector2 direction = Vector2.zero;
         //Collider2D hit = Physics2D.OverlapBox(origin, size, angle, TapableLayerMask);
         Collider2D hit = Physics2D.OverlapCircle(origin, Radius, TapableLayerMask);
