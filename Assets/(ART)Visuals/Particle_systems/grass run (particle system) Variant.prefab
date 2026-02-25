@@ -10,11 +10,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.24
+      value: -0.92
       objectReference: {fileID: 0}
     - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.27
+      value: -1.4
       objectReference: {fileID: 0}
     - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
       propertyPath: m_LocalPosition.z
@@ -69,6 +69,10 @@ PrefabInstance:
       value: 1.25
       objectReference: {fileID: 0}
     - target: {fileID: 8779942747637264510, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8779942747637264510, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
       propertyPath: UVModule.frameOverTime.minMaxState
       value: 3
       objectReference: {fileID: 0}
@@ -108,6 +112,10 @@ PrefabInstance:
       propertyPath: UVModule.sprites.Array.data[2].sprite
       value: 
       objectReference: {fileID: 3068277145116309971, guid: 2b7f211eef7f2ec4aaae90e7218df95f, type: 3}
+    - target: {fileID: 8779942747637264510, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: EmissionModule.rateOverDistance.scalar
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 9036663265710504879, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
       propertyPath: m_Name
       value: grass run (particle system) Variant

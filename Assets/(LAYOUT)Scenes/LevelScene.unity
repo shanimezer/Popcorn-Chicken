@@ -119,63 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &124003130
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -1.18
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.49
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4326092272669155978, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5159239410543083873, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
-      propertyPath: m_Name
-      value: grass run (particle system) Variant
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: d2b29d510bae59b4f9d735a048d7d091, type: 3}
 --- !u!4 &179782166 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5103478552884161009, guid: 8c6984dbf28b549d0b38c14a92d392c6, type: 3}
@@ -774,6 +717,68 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3063185103536296263, guid: a9c5d2d77f6222d4e82710e726b1a822, type: 3}
   m_PrefabInstance: {fileID: 1358659036}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1407310072
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1137895133}
+    m_Modifications:
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.11
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9036663265710504879, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_Name
+      value: Dirt run (particle system)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+--- !u!4 &1407310073 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+  m_PrefabInstance: {fileID: 1407310072}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1465352394
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -831,7 +836,7 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4874341770476250658, guid: af42786e3e1d7ba4b883b894b6cb0bc5, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 2070635247}
+      addedObject: {fileID: 1407310073}
     - targetCorrespondingSourceObject: {fileID: 4874341770476250658, guid: af42786e3e1d7ba4b883b894b6cb0bc5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1770331911}
@@ -1202,11 +1207,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b74a3915969d8194195b1d3457c132eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnimalEnablerScript
---- !u!4 &2070635247 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-  m_PrefabInstance: {fileID: 6208103264790299827}
-  m_PrefabAsset: {fileID: 0}
 --- !u!224 &52868248578295231
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6509,63 +6509,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0.49999878, y: -0.7000069}
   m_SizeDelta: {x: 153.68713, y: 126.08586}
   m_Pivot: {x: 0.44733864, y: 0.4380513}
---- !u!1001 &6208103264790299827
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1137895133}
-    m_Modifications:
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.02762438
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.11205471
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9036663265710504879, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
-      propertyPath: m_Name
-      value: Dirt run (particle system)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
 --- !u!1 &6229377658497687824
 GameObject:
   m_ObjectHideFlags: 0
@@ -8674,4 +8617,3 @@ SceneRoots:
   - {fileID: 778612146}
   - {fileID: 1750581327}
   - {fileID: 1913315285}
-  - {fileID: 124003130}
