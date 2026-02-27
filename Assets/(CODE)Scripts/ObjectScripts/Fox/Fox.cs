@@ -26,9 +26,7 @@ public class Fox : MonoBehaviour, IDamagable
     [SerializeField] private GameObject HenFeatherExplosion;
 
     //SlowEffect code
-    private float SpeedEffectDuration;
-    private float SpeedEffectPower = 0;
-    private float SpeedEffectFadeOut;
+    public float SpeedModifier = 0;
 
 
     private void Start()
@@ -46,8 +44,6 @@ public class Fox : MonoBehaviour, IDamagable
             target = GetNearestChicken().gameObject;
             Walk();
         }
-
-        RunSpeedEffectTick();
     }
 
     public GameObject GetNearestChicken()
@@ -84,7 +80,7 @@ public class Fox : MonoBehaviour, IDamagable
             return;
         }
         Rigidbody2D targetRb = target.GetComponent<Rigidbody2D>();
-        Vector3 pos = Vector3.MoveTowards(rb.position, targetRb.position, (speed + SpeedEffectPower) * Time.deltaTime);
+        Vector3 pos = Vector3.MoveTowards(rb.position, targetRb.position, (speed + SpeedModifier) * Time.deltaTime);
         rb.MovePosition(pos);
 
 
@@ -161,36 +157,5 @@ public class Fox : MonoBehaviour, IDamagable
         throw new System.NotImplementedException();
     }
     
-    public void ApplySpeedEffect(float speedEffectPower, int speedEffectDuration, float speedEffectFadeOut)
-    {
-        SpeedEffectPower = speedEffectPower;
-        SpeedEffectDuration = speedEffectDuration;
-        if (speedEffectFadeOut < SpeedEffectPower) 
-        {
-            SpeedEffectFadeOut = speedEffectFadeOut;
-        }
-        
-
-    }
-
-    public void RunSpeedEffectTick() 
-    { 
-        if(SpeedEffectDuration <= 0) 
-        {
-            SpeedEffectPower = 0;
-            SpeedEffectFadeOut = 0;
-            return;
-        }
-        
-        SpeedEffectDuration -= 1f * Time.deltaTime;
-
-        if (Mathf.Abs(SpeedEffectPower)/ Mathf.Abs(SpeedEffectFadeOut) <= SpeedEffectDuration) 
-        { 
-            float speedEffectPowerAbs = Mathf.Abs(SpeedEffectPower);
-            speedEffectPowerAbs -= Mathf.Abs(SpeedEffectFadeOut) * Time.deltaTime;
-            SpeedEffectPower = Mathf.Sign(SpeedEffectPower) * speedEffectPowerAbs;
-        }
-
-    }
 
 }
