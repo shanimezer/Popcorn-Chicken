@@ -8,6 +8,7 @@ TagManager:
   - Chicken UI
   - Spawner
   - fox
+  - Dummy
   layers:
   - Default
   - TransparentFX

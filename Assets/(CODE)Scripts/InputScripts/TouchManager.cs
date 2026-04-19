@@ -79,7 +79,10 @@ public class TouchManager : MonoBehaviour
         {
             //this play sound should probably go to the chickens
             SoundManager.instance.PlaySound2D("ChickenSound");
-            hit.GetComponent<ExplosionForce>().Explode();
+            if(hit.GetComponent<ExplosionForce>() != null) 
+            {
+                hit.GetComponent<ExplosionForce>().Explode();
+            }
         }
 
         if (hit != null && hit.CompareTag("Spawner"))

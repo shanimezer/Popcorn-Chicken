@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem.XR;
 using static UnityEngine.GraphicsBuffer;
@@ -10,7 +11,8 @@ public class Fox : MonoBehaviour, IDamagable
 
 
     [SerializeField] private GameObject target;
-    private GameObject[] _chickens;
+    private GameObject[] _chickenTargets;
+    private GameObject[] _dummyTargets;
 
     private float _freezeTimer;
     [SerializeField] private float speed;
@@ -24,6 +26,8 @@ public class Fox : MonoBehaviour, IDamagable
     //particle code
     [SerializeField] private GameObject ChickenFeatherExplosion;
     [SerializeField] private GameObject HenFeatherExplosion;
+    [SerializeField] private GameObject BabyChickFeatherExplosion;
+    [SerializeField] private GameObject DummyFeatherExplosion;
 
     //SlowEffect code
     public float SpeedModifier = 0;
@@ -33,13 +37,18 @@ public class Fox : MonoBehaviour, IDamagable
     {
         rb = GetComponent<Rigidbody2D>();
         // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
-
     }
     void FixedUpdate()
     {
-        _chickens = GameObject.FindGameObjectsWithTag("Chicken");
+        _chickenTargets = GameObject.FindGameObjectsWithTag("Chicken");
+        _dummyTargets = GameObject.FindGameObjectsWithTag("Dummy");
 
-        if (_chickens.Length > 0)
+        if(_dummyTargets.Length > 0) 
+        {
+            _dummyTargets.CopyTo(_chickenTargets,0);
+        }
+
+        if (_chickenTargets.Length > 0)
         {
             target = GetNearestChicken().gameObject;
             Walk();
@@ -48,16 +57,16 @@ public class Fox : MonoBehaviour, IDamagable
 
     public GameObject GetNearestChicken()
     {
-        GameObject nearestChicken = _chickens[0];
+        GameObject nearestChicken = _chickenTargets[0];
         float distanceToNearest = Vector3.Distance(transform.position, nearestChicken.transform.position);
 
-        for (int i = 1; i < _chickens.Length; i++)
+        for (int i = 1; i < _chickenTargets.Length; i++)
         {
-            float distanceToCurrent = Vector3.Distance(transform.position, _chickens[i].transform.position);
+            float distanceToCurrent = Vector3.Distance(transform.position, _chickenTargets[i].transform.position);
 
             if (distanceToCurrent < distanceToNearest)
             {
-                nearestChicken = _chickens[i];
+                nearestChicken = _chickenTargets[i];
                 distanceToNearest = distanceToCurrent;
             }
         }
@@ -104,7 +113,7 @@ public class Fox : MonoBehaviour, IDamagable
     public void OnTriggerEnter2D(Collider2D other)
     {
         Debug.Log("Collision with " + other.gameObject.tag);
-        if (other.gameObject.CompareTag("Chicken"))
+        if (other.gameObject.CompareTag("Chicken") || other.gameObject.CompareTag("Dummy"))
         {
             if (animator.GetBool("IsWalking"))
             {
@@ -120,16 +129,25 @@ public class Fox : MonoBehaviour, IDamagable
 
     private void CreateFeatherExplosion(Vector3 position, Quaternion rotaion, GameObject chicken)
     {
-        ChickenWalk chickenWalk = chicken.GetComponent<ChickenWalk>();
-        GameObject featherType;
-        if (chickenWalk.IsChicken)
+        string FeatherTypeName = chicken.GetComponent<FeatherTypeData>().FeatherType;
+        GameObject featherType = ChickenFeatherExplosion;
+        switch (FeatherTypeName)
         {
-            featherType = ChickenFeatherExplosion;
+            case "Chicken":
+                featherType = ChickenFeatherExplosion;
+                break;
+            case "Hen":
+                featherType = HenFeatherExplosion;
+                break;
+            case "BabyChick":
+                featherType = BabyChickFeatherExplosion;
+                break;
+            case "Dummy":
+                featherType = DummyFeatherExplosion;
+                break;
         }
-        else
-        {
-            featherType = HenFeatherExplosion;
-        }
+            
+        
         GameObject _exp = Instantiate(featherType, position, rotaion);
         Destroy(_exp, 1.5f);
     }

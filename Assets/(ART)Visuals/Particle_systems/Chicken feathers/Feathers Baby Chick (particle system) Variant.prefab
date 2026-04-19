@@ -98,15 +98,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
       propertyPath: InitialModule.startColor.maxGradient.ctime1
-      value: 30647
+      value: 15227
       objectReference: {fileID: 0}
     - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
       propertyPath: InitialModule.startColor.maxGradient.ctime2
-      value: 62451
+      value: 45489
       objectReference: {fileID: 0}
     - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
       propertyPath: InitialModule.startColor.maxGradient.ctime3
-      value: 65342
+      value: 48380
       objectReference: {fileID: 0}
     - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
       propertyPath: InitialModule.startColor.maxGradient.key0.b
@@ -141,12 +141,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
+      propertyPath: InitialModule.startColor.maxGradient.key3.b
+      value: 0.1254902
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
       propertyPath: InitialModule.startColor.maxGradient.key3.g
-      value: 0.65882355
+      value: 0.48627454
       objectReference: {fileID: 0}
     - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
       propertyPath: InitialModule.startColor.maxGradient.key3.r
-      value: 0.9725491
+      value: 0.5254902
       objectReference: {fileID: 0}
     - target: {fileID: 5244129280233728678, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
       propertyPath: InitialModule.startColor.maxGradient.m_NumColorKeys

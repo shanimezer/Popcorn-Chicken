@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 5915186703881684977}
   - component: {fileID: 992451273523724202}
   - component: {fileID: 6752091153340376765}
+  - component: {fileID: 2888484021759411749}
   m_Layer: 7
   m_Name: Chicken
   m_TagString: Chicken
@@ -52,7 +53,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChickenWalk
   WalkSpeed: 0.8
   StopDurationRange: f4010000b0040000
-  WalkDurationRange: f4010000bc020000
+  WalkDurationRange: bc020000b0040000
   IsWalking: 1
   animator: {fileID: 6752091153340376765}
   spriteRenderer: {fileID: 6777161705121571974}
@@ -227,6 +228,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2888484021759411749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 91323704250440580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2a2cf0c815ec3642ad63022588c23ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FeatherTypeData
+  FeatherType: Chicken
 --- !u!1 &5710946823639881186
 GameObject:
   m_ObjectHideFlags: 0
