@@ -136,6 +136,7 @@ public class Fox : MonoBehaviour, IDamagable
         {
             EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
             SetParticleActive("MudTrail", true);
+
         }
     }
     public void OnTriggerExit2D(Collider2D other)
@@ -154,11 +155,28 @@ public class Fox : MonoBehaviour, IDamagable
             UnityEngine.Transform Element = transform.GetChild(i);
             if(Element.tag == ParticleTag) 
             {
-                Element.gameObject.SetActive(SetActive);
+                if(SetActive == true) 
+                {
+                    Element.gameObject.SetActive(SetActive);
+                    ParticleSystem mudSystem = Element.GetComponent<ParticleSystem>();
+                    mudSystem.Play();
+                }
+                else 
+                {
+                    ParticleSystem mudSystem = Element.GetComponent<ParticleSystem>();
+                    mudSystem.Stop();
+                    if(Element.tag == "MudTrail") 
+                    {
+                        return;
+                    }
+                    Element.gameObject.SetActive(SetActive);
+                }
                 return;
             }
         }
     }
+
+
     private void CreateFeatherExplosion(Vector3 position, Quaternion rotaion, GameObject chicken)
     {
         string FeatherTypeName = chicken.GetComponent<FeatherTypeData>().FeatherType;
