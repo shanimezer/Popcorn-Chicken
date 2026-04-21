@@ -31,6 +31,10 @@ public class Fox : MonoBehaviour, IDamagable
 
     //SlowEffect code
     public float SpeedModifier = 0;
+    [SerializeField] private NewMonoBehaviourScript EffectsManager;
+    //mud effect
+    [SerializeField] private float MudSlowPower = -30000;
+    [SerializeField] private int MudSlowDuration = 30;
 
 
     private void Start()
@@ -88,8 +92,11 @@ public class Fox : MonoBehaviour, IDamagable
 
             return;
         }
+
+        float cappedSpeedModifier = Mathf.Clamp(SpeedModifier, -speed,100f);
+        
         Rigidbody2D targetRb = target.GetComponent<Rigidbody2D>();
-        Vector3 pos = Vector3.MoveTowards(rb.position, targetRb.position, (speed + SpeedModifier) * Time.deltaTime);
+        Vector3 pos = Vector3.MoveTowards(rb.position, targetRb.position, (speed + cappedSpeedModifier) * Time.deltaTime);
         rb.MovePosition(pos);
 
 
@@ -125,8 +132,33 @@ public class Fox : MonoBehaviour, IDamagable
             }
 
         }
+        if (other.gameObject.CompareTag("Mud"))
+        {
+            EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
+            SetParticleActive("MudTrail", true);
+        }
+    }
+    public void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.gameObject.CompareTag("Mud"))
+        {
+            EffectsManager.AddEffect("MudSlow", -MudSlowDuration, MudSlowPower);
+            SetParticleActive("MudTrail",false);
+        }
     }
 
+    private void SetParticleActive(string ParticleTag, bool SetActive) 
+    {
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            UnityEngine.Transform Element = transform.GetChild(i);
+            if(Element.tag == ParticleTag) 
+            {
+                Element.gameObject.SetActive(SetActive);
+                return;
+            }
+        }
+    }
     private void CreateFeatherExplosion(Vector3 position, Quaternion rotaion, GameObject chicken)
     {
         string FeatherTypeName = chicken.GetComponent<FeatherTypeData>().FeatherType;

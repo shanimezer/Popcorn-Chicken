@@ -9,6 +9,8 @@ TagManager:
   - Spawner
   - fox
   - Dummy
+  - Mud
+  - MudTrail
   layers:
   - Default
   - TransparentFX

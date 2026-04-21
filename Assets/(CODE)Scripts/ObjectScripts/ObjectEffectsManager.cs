@@ -15,26 +15,30 @@ public class NewMonoBehaviourScript : MonoBehaviour
     public void RunEffectTick() 
     {
         if(EffectDictionary.Count <= 0) 
-        { 
+        {
+            FoxScript.SpeedModifier = 0;
             return;
         }
         List<string> effectNamesToRemove = new List<string>();
         foreach (KeyValuePair<string, ObjectEffect> effect in EffectDictionary)
         {
-            effect.Value.EffectDuration =+ -1;
+            effect.Value.EffectDuration += -1;
             if (effect.Value.EffectDuration <= 0) 
             { 
                 effectNamesToRemove.Add(effect.Key);
             }
         }
-        if(effectNamesToRemove.Count >= 1) 
+
+        FoxScript.SpeedModifier = GetTotalEffectSpeedPower();
+
+        if (effectNamesToRemove.Count >= 1) 
         {
             foreach (string effectNames in effectNamesToRemove)
             {
                 EffectDictionary.Remove(effectNames);
             }
         }
-        FoxScript.SpeedModifier = GetTotalEffectSpeedPower();
+        
     }
 
     private float GetTotalEffectSpeedPower() 
@@ -42,14 +46,17 @@ public class NewMonoBehaviourScript : MonoBehaviour
         float modifiedSpeed = 0;
         foreach (KeyValuePair<string, ObjectEffect> effect in EffectDictionary)
         {
+            Debug.Log($"Calculating, adding {effect.Key} power {effect.Value.EffectPower} duration {effect.Value.EffectDuration}");
             modifiedSpeed =+ effect.Value.EffectPower;
         }
+
+        Debug.Log($"current modified speed {modifiedSpeed},with {EffectDictionary.Count} effects, effect");
         return modifiedSpeed;
     }
 
     public void AddEffect(string effectName, int effectDuration, float effectPower) 
     {
-        if (EffectDictionary.Count <= 0)
+        if (EffectDictionary.Count != 0)
         {            
             if (GetEffectExists(effectName, effectDuration))
             {
