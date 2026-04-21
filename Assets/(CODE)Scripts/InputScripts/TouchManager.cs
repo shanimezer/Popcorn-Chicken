@@ -78,9 +78,9 @@ public class TouchManager : MonoBehaviour
         if (hit != null && hit.CompareTag("Chicken"))
         {
             //this play sound should probably go to the chickens
-            SoundManager.instance.PlaySound2D("ChickenSound");
             if(hit.GetComponent<ExplosionForce>() != null) 
             {
+                SoundManager.instance.PlaySound2D("ChickenSound");
                 hit.GetComponent<ExplosionForce>().Explode();
             }
         }
@@ -90,6 +90,14 @@ public class TouchManager : MonoBehaviour
             //SoundManager.instance.PlaySound2D("ChickenSound");
             hit.GetComponent<ChickenSpawner>().SpawnBatch();
         }
+
+        if (hit != null && hit.CompareTag("fox"))
+        {
+            Fox FoxCode = hit.GetComponent<Fox>();
+            FoxCode.StunFox();
+
+        }
+
 
 
     }

@@ -105,6 +105,7 @@ GameObject:
   - component: {fileID: 6790859918331155522}
   - component: {fileID: 4801086079336830885}
   - component: {fileID: 2820699727306232023}
+  - component: {fileID: 4691704683429569938}
   m_Layer: 0
   m_Name: Fox
   m_TagString: fox
@@ -212,6 +213,11 @@ MonoBehaviour:
   BabyChickFeatherExplosion: {fileID: 7869001039259587711, guid: 48fe458ce6738c6448a1a8cf65f4cd0b, type: 3}
   DummyFeatherExplosion: {fileID: 6771959979322035999, guid: 6a14a0e312f9d1d46addc7a82a46e396, type: 3}
   SpeedModifier: 0
+  EffectsManager: {fileID: 4691704683429569938}
+  MudSlowPower: -0.7
+  MudSlowDuration: 100000
+  StunPower: -0.5
+  StunDuration: 30
 --- !u!50 &5325107745765306371
 Rigidbody2D:
   serializedVersion: 5
@@ -343,6 +349,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.1, y: 0.1}
   m_EdgeRadius: 0.13
+--- !u!114 &4691704683429569938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7008050790239641214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9434fd753e76ee40861a9c18f745921, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  FoxScript: {fileID: 1375993172341153}
 --- !u!1001 &7664725041058206221
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -394,6 +413,14 @@ PrefabInstance:
     - target: {fileID: 9036663265710504879, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
       propertyPath: m_Name
       value: Dirt run (particle system)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9036663265710504879, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9036663265710504879, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
+      propertyPath: m_TagString
+      value: MudTrail
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -453,9 +480,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8779942747637264510, guid: 232bd5f1be73376499390f1854bea745, type: 3}
+      propertyPath: looping
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8779942747637264510, guid: 232bd5f1be73376499390f1854bea745, type: 3}
+      propertyPath: stopAction
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9036663265710504879, guid: 232bd5f1be73376499390f1854bea745, type: 3}
       propertyPath: m_Name
       value: Fox Stun Effect(Particle System) Variant 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9036663265710504879, guid: 232bd5f1be73376499390f1854bea745, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9036663265710504879, guid: 232bd5f1be73376499390f1854bea745, type: 3}
+      propertyPath: m_TagString
+      value: FoxStun
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

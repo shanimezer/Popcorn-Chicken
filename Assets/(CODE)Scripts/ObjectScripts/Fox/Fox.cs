@@ -35,7 +35,10 @@ public class Fox : MonoBehaviour, IDamagable
     //mud effect
     [SerializeField] private float MudSlowPower = -30000;
     [SerializeField] private int MudSlowDuration = 30;
-
+    //stun effect
+    [SerializeField] private float StunPower = -30000;
+    [SerializeField] private int StunDuration = 30;
+    private bool WasStunned = false;
 
     private void Start()
     {
@@ -148,32 +151,33 @@ public class Fox : MonoBehaviour, IDamagable
         }
     }
 
-    private void SetParticleActive(string ParticleTag, bool SetActive) 
+    private ParticleSystem SetParticleActive(string ParticleTag, bool SetActive) 
     {
         for (int i = 0; i < transform.childCount; i++)
         {
             UnityEngine.Transform Element = transform.GetChild(i);
             if(Element.tag == ParticleTag) 
             {
-                if(SetActive == true) 
+                ParticleSystem childParticleSystem = Element.GetComponent<ParticleSystem>();
+                if (SetActive == true) 
                 {
                     Element.gameObject.SetActive(SetActive);
-                    ParticleSystem mudSystem = Element.GetComponent<ParticleSystem>();
-                    mudSystem.Play();
+                    childParticleSystem.Play();
                 }
                 else 
                 {
-                    ParticleSystem mudSystem = Element.GetComponent<ParticleSystem>();
-                    mudSystem.Stop();
+
+                    childParticleSystem.Stop();
                     if(Element.tag == "MudTrail") 
                     {
-                        return;
+                        return childParticleSystem;
                     }
                     Element.gameObject.SetActive(SetActive);
                 }
-                return;
+                return childParticleSystem;
             }
         }
+        return null;
     }
 
 
@@ -200,6 +204,20 @@ public class Fox : MonoBehaviour, IDamagable
         
         GameObject _exp = Instantiate(featherType, position, rotaion);
         Destroy(_exp, 1.5f);
+    }
+
+    public void StunFox() 
+    {
+        if (WasStunned) 
+        {
+            return;
+        }
+        Debug.Log("stunning fox");
+        EffectsManager.AddEffect("StunFox", StunDuration, StunPower);
+        ParticleSystem stunParticleSystem = SetParticleActive("FoxStun", true);
+        var main = stunParticleSystem.main;
+        main.startLifetime = StunDuration/50;
+        WasStunned = true;
     }
     private void Eat()
     {
