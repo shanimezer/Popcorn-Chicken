@@ -106,7 +106,7 @@ GameObject:
   - component: {fileID: 4801086079336830885}
   - component: {fileID: 2820699727306232023}
   - component: {fileID: 4691704683429569938}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Fox
   m_TagString: fox
   m_Icon: {fileID: 0}
@@ -216,8 +216,8 @@ MonoBehaviour:
   EffectsManager: {fileID: 4691704683429569938}
   MudSlowPower: -0.7
   MudSlowDuration: 100000
-  StunPower: -0.5
-  StunDuration: 30
+  StunPower: -2
+  StunDuration: 200
 --- !u!50 &5325107745765306371
 Rigidbody2D:
   serializedVersion: 5

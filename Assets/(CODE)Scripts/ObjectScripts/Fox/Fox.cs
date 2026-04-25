@@ -218,6 +218,23 @@ public class Fox : MonoBehaviour, IDamagable
         var main = stunParticleSystem.main;
         main.startLifetime = StunDuration/50;
         WasStunned = true;
+        UnityEngine.Transform FoxStunIndicator = GetParticleEffectObjectByTag("FoxStunIndicator");
+        FoxStunIndicator.gameObject.SetActive(false);
+
+    }
+
+    private UnityEngine.Transform GetParticleEffectObjectByTag(string Tag)
+    {
+        UnityEngine.Transform ParticleObject = null;
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            UnityEngine.Transform tempChild = transform.GetChild(i);
+            if (tempChild.tag == Tag)
+            {
+                ParticleObject = tempChild;
+            }
+        }
+        return ParticleObject;
     }
     private void Eat()
     {

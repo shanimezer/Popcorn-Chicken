@@ -12,6 +12,7 @@ TagManager:
   - Mud
   - MudTrail
   - FoxStun
+  - FoxStunIndicator
   layers:
   - Default
   - TransparentFX

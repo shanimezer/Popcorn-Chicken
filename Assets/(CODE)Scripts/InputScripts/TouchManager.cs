@@ -94,7 +94,10 @@ public class TouchManager : MonoBehaviour
         if (hit != null && hit.CompareTag("fox"))
         {
             Fox FoxCode = hit.GetComponent<Fox>();
-            FoxCode.StunFox();
+            if (FoxCode.enabled) 
+            {
+                FoxCode.StunFox();
+            }
 
         }
 
