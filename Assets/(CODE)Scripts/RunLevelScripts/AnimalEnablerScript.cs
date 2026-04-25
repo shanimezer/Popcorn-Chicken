@@ -44,7 +44,11 @@ public class AnimalEnablerScript : MonoBehaviour
         PauseStunParticleEffect(Element, !IsActive);
         //hide fox stun indicator
         UnityEngine.Transform FoxStunIndicator = GetParticleEffectObjectByTag(Element, "FoxStunIndicator");
-        FoxStunIndicator.gameObject.SetActive(IsActive);
+        if (!Element.GetComponent<Fox>().WasStunned) 
+        {
+            FoxStunIndicator.gameObject.SetActive(IsActive);
+        }
+        
     }
 
     private void PauseStunParticleEffect(UnityEngine.Transform ParticleOwner, bool DoPause)

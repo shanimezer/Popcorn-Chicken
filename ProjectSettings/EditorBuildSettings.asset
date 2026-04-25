@@ -9,28 +9,28 @@ EditorBuildSettings:
     path: Assets/(LAYOUT)Scenes/MainMenu.unity
     guid: a9703fc657296412d9e7fd4d3dd5db37
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels/NewLevel_0.unity
+    path: Assets/(LAYOUT)Scenes/Levels(OUTDATED)/NewLevel_0.unity
     guid: 57148af16e98bc748a74d20595af7b96
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels/NewLevel_1.unity
+    path: Assets/(LAYOUT)Scenes/Levels(OUTDATED)/NewLevel_1.unity
     guid: ef5410349beff2541a3853f0547fdef5
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels/NewLevel_2.unity
+    path: Assets/(LAYOUT)Scenes/Levels(OUTDATED)/NewLevel_2.unity
     guid: 542d712933a9ccd4aa1d46084aa9bbdd
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels/NewLevel_3.unity
+    path: Assets/(LAYOUT)Scenes/Levels(OUTDATED)/NewLevel_3.unity
     guid: 2df5a7dc6051ea543831f4d938383f01
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels/NewLevel_4.unity
+    path: Assets/(LAYOUT)Scenes/Levels(OUTDATED)/NewLevel_4.unity
     guid: 53c24f10488d797448d6a1e71a1b5204
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels/NewLevel_5.unity
+    path: Assets/(LAYOUT)Scenes/Levels(OUTDATED)/NewLevel_5.unity
     guid: 9c0b077323dd3d44388172d9a4258b72
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels/NewLevel_6.unity
+    path: Assets/(LAYOUT)Scenes/Levels(OUTDATED)/NewLevel_6.unity
     guid: c3bb8fd70b80ea343bb6afe3a9435a05
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels/NewLevel_7.unity
+    path: Assets/(LAYOUT)Scenes/Levels(OUTDATED)/NewLevel_7.unity
     guid: 69f6dda92b688bb4ab9f7ff7b2de902b
   - enabled: 1
     path: Assets/(LAYOUT)Scenes/LevelScene.unity
