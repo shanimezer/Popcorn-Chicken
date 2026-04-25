@@ -44,7 +44,10 @@ public class AnimalEnablerScript : MonoBehaviour
     {
         Element.GetComponent<Animator>().enabled = IsActive;
         Element.GetComponent<ChickenWalk>().enabled = IsActive;
-        Element.GetComponent<ExplosionForce>().enabled = IsActive;
+        if (Element.GetComponent<ExplosionForce>() != null) 
+        {
+            Element.GetComponent<ExplosionForce>().enabled = IsActive;
+        }
         Element.GetComponent<BoxCollider2D>().enabled = IsActive;
     }
 }
