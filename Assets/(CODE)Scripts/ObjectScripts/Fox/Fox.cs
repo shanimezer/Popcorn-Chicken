@@ -38,7 +38,7 @@ public class Fox : MonoBehaviour, IDamagable
     //stun effect
     [SerializeField] private float StunPower = -30000;
     [SerializeField] private int StunDuration = 30;
-    private bool WasStunned = false;
+    public bool WasStunned = false;
 
     private void Start()
     {
@@ -137,6 +137,8 @@ public class Fox : MonoBehaviour, IDamagable
         }
         if (other.gameObject.CompareTag("Mud"))
         {
+            //here the sound effect will play
+
             EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
             SetParticleActive("MudTrail", true);
 
@@ -212,6 +214,9 @@ public class Fox : MonoBehaviour, IDamagable
         {
             return;
         }
+
+        //here the sound effect will play
+
         Debug.Log("stunning fox");
         EffectsManager.AddEffect("StunFox", StunDuration, StunPower);
         ParticleSystem stunParticleSystem = SetParticleActive("FoxStun", true);
