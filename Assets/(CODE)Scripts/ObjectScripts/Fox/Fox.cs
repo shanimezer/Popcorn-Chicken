@@ -50,10 +50,21 @@ public class Fox : MonoBehaviour, IDamagable
         _chickenTargets = GameObject.FindGameObjectsWithTag("Chicken");
         _dummyTargets = GameObject.FindGameObjectsWithTag("Dummy");
 
-        if(_dummyTargets.Length > 0) 
+        
+        if (_dummyTargets.Length > 0) 
         {
-            _dummyTargets.CopyTo(_chickenTargets,0);
+            if (_chickenTargets.Length >= _dummyTargets.Length) 
+            {
+                _dummyTargets.CopyTo(_chickenTargets, 0);
+            }
+            else 
+            {
+                _chickenTargets.CopyTo(_dummyTargets, 0);
+                _chickenTargets = _dummyTargets;
+            }
+            
         }
+        
 
         if (_chickenTargets.Length > 0)
         {
