@@ -217,7 +217,7 @@ MonoBehaviour:
   EffectsManager: {fileID: 4691704683429569938}
   MudSlowPower: -0.7
   MudSlowDuration: 100000
-  StunPower: -2
+  StunPower: -0.6
   StunDuration: 200
   WasStunned: 0
 --- !u!50 &5325107745765306371
