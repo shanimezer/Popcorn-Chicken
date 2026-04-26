@@ -30,10 +30,17 @@ public class ChickenSpawner : MonoBehaviour
             GameObject spawnedChicken = SpawnChicken(ChickensToSpawn);
             Vector3 ChickenDispersePos = new Vector3(0,0,0);
             spawnedChicken.transform.position = transform.position + ChickenDispersePos;
-            spawnedChicken.GetComponent<Animator>().enabled = true;
-            spawnedChicken.GetComponent<ChickenWalk>().enabled = true;
-            spawnedChicken.GetComponent<ExplosionForce>().enabled = true;
-            spawnedChicken.GetComponent<BoxCollider2D>().enabled = true;
+            if (spawnedChicken.tag == "Chicken") 
+            {
+                spawnedChicken.GetComponent<Animator>().enabled = true;
+                spawnedChicken.GetComponent<ChickenWalk>().enabled = true;
+                spawnedChicken.GetComponent<BoxCollider2D>().enabled = true;
+                if (spawnedChicken.GetComponent<ExplosionForce>()) 
+                {
+                    spawnedChicken.GetComponent<ExplosionForce>().enabled = true;
+                }
+            }
+            
 
             GameObject spawnedParticle = Instantiate(SpawnParticles);
             spawnedParticle.transform.position = spawnedChicken.transform.position;
