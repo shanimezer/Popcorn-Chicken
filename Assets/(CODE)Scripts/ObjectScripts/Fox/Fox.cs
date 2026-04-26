@@ -51,7 +51,7 @@ public class Fox : MonoBehaviour, IDamagable
         _dummyTargets = GameObject.FindGameObjectsWithTag("Dummy");
 
 
-        if (_chickenTargets.Length > 0 && _dummyTargets.Length > 0)
+        if (_chickenTargets.Length > 0)
         {
             target = GetNearestChicken().gameObject;
             Walk();
@@ -64,7 +64,7 @@ public class Fox : MonoBehaviour, IDamagable
         float distanceToNearest = Vector3.Distance(transform.position, nearestChicken.transform.position);
 
         //find nearest chicken
-        for (int i = 1; i < _chickenTargets.Length; i++)
+        for (int i = 0; i < _chickenTargets.Length; i++)
         {
             float distanceToCurrent = Vector3.Distance(transform.position, _chickenTargets[i].transform.position);
 
@@ -74,15 +74,18 @@ public class Fox : MonoBehaviour, IDamagable
                 distanceToNearest = distanceToCurrent;
             }
         }
-        //find nearest dummy
-        for (int i = 1; i < _dummyTargets.Length; i++)
+        if(_dummyTargets.Length > 0) 
         {
-            float distanceToCurrent = Vector3.Distance(transform.position, _dummyTargets[i].transform.position);
-
-            if (distanceToCurrent < distanceToNearest)
+            //find nearest dummy
+            for (int i = 0; i < _dummyTargets.Length; i++)
             {
-                nearestChicken = _dummyTargets[i];
-                distanceToNearest = distanceToCurrent;
+                float distanceToCurrent = Vector3.Distance(transform.position, _dummyTargets[i].transform.position);
+
+                if (distanceToCurrent < distanceToNearest)
+                {
+                    nearestChicken = _dummyTargets[i];
+                    distanceToNearest = distanceToCurrent;
+                }
             }
         }
 
