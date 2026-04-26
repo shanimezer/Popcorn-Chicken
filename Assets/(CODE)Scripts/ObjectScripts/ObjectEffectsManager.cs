@@ -46,8 +46,8 @@ public class NewMonoBehaviourScript : MonoBehaviour
         float modifiedSpeed = 0;
         foreach (KeyValuePair<string, ObjectEffect> effect in EffectDictionary)
         {
-            //Debug.Log($"Calculating, adding {effect.Key} power {effect.Value.EffectPower} duration {effect.Value.EffectDuration}");
-            modifiedSpeed =+ effect.Value.EffectPower;
+            Debug.Log($"Calculating, adding {effect.Key} power {effect.Value.EffectPower} duration {effect.Value.EffectDuration}");
+            modifiedSpeed = modifiedSpeed + effect.Value.EffectPower;
         }
 
         //Debug.Log($"current modified speed {modifiedSpeed},with {EffectDictionary.Count} effects, effect");
