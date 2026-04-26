@@ -1,4 +1,5 @@
-using Unity.Android.Gradle;
+//using Unity.Android.Gradle;
+//using Unity.Android;
 using UnityEngine;
 using static UnityEngine.RuleTile.TilingRuleOutput;
 
