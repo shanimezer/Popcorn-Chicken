@@ -139,6 +139,7 @@ public class Fox : MonoBehaviour, IDamagable
         {
             EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
             SetParticleActive("MudTrail", true);
+            SoundManager.instance.PlaySound2D("Mud");
 
         }
     }
@@ -218,6 +219,7 @@ public class Fox : MonoBehaviour, IDamagable
         var main = stunParticleSystem.main;
         main.startLifetime = StunDuration/50;
         WasStunned = true;
+        SoundManager.instance.PlaySound2D("Zbang");
     }
     private void Eat()
     {
