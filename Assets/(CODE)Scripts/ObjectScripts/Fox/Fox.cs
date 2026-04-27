@@ -149,11 +149,12 @@ public class Fox : MonoBehaviour, IDamagable
         }
         if (other.gameObject.CompareTag("Mud"))
         {
-            //here the sound effect will play
+            
 
             EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
             SetParticleActive("MudTrail", true);
 
+            //SoundManager.instance.PlaySound2D("Mud");
         }
     }
     public void OnTriggerExit2D(Collider2D other)
@@ -227,8 +228,6 @@ public class Fox : MonoBehaviour, IDamagable
             return;
         }
 
-        //here the sound effect will play
-
         Debug.Log("stunning fox");
         EffectsManager.AddEffect("StunFox", StunDuration, StunPower);
         ParticleSystem stunParticleSystem = SetParticleActive("FoxStun", true);
@@ -238,6 +237,7 @@ public class Fox : MonoBehaviour, IDamagable
         UnityEngine.Transform FoxStunIndicator = GetParticleEffectObjectByTag("FoxStunIndicator");
         FoxStunIndicator.gameObject.SetActive(false);
 
+        SoundManager.instance.PlaySound2D("Zbang");
     }
 
     private UnityEngine.Transform GetParticleEffectObjectByTag(string Tag)
