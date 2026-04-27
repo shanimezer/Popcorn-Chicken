@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem.XR;
 using static UnityEngine.GraphicsBuffer;
@@ -10,7 +11,8 @@ public class Fox : MonoBehaviour, IDamagable
 
 
     [SerializeField] private GameObject target;
-    private GameObject[] _chickens;
+    private GameObject[] _chickenTargets;
+    private GameObject[] _dummyTargets;
 
     private float _freezeTimer;
     [SerializeField] private float speed;
@@ -24,44 +26,54 @@ public class Fox : MonoBehaviour, IDamagable
     //particle code
     [SerializeField] private GameObject ChickenFeatherExplosion;
     [SerializeField] private GameObject HenFeatherExplosion;
+    [SerializeField] private GameObject BabyChickFeatherExplosion;
+    [SerializeField] private GameObject DummyFeatherExplosion;
 
     //SlowEffect code
-    private float SpeedEffectDuration;
-    private float SpeedEffectPower = 0;
-    private float SpeedEffectFadeOut;
-
+    public float SpeedModifier = 0;
+    [SerializeField] private NewMonoBehaviourScript EffectsManager;
+    //mud effect
+    [SerializeField] private float MudSlowPower = -30000;
+    [SerializeField] private int MudSlowDuration = 30;
+    //stun effect
+    [SerializeField] private float StunPower = -30000;
+    [SerializeField] private int StunDuration = 30;
+    private bool WasStunned = false;
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
-
     }
     void FixedUpdate()
     {
-        _chickens = GameObject.FindGameObjectsWithTag("Chicken");
+        _chickenTargets = GameObject.FindGameObjectsWithTag("Chicken");
+        _dummyTargets = GameObject.FindGameObjectsWithTag("Dummy");
 
-        if (_chickens.Length > 0)
+        if(_dummyTargets.Length > 0) 
+        {
+            _dummyTargets.CopyTo(_chickenTargets,0);
+        }
+
+        if (_chickenTargets.Length > 0)
         {
             target = GetNearestChicken().gameObject;
             Walk();
         }
-
-        RunSpeedEffectTick();
     }
 
     public GameObject GetNearestChicken()
     {
-        GameObject nearestChicken = _chickens[0];
+        GameObject nearestChicken = _chickenTargets[0];
         float distanceToNearest = Vector3.Distance(transform.position, nearestChicken.transform.position);
 
-        for (int i = 1; i < _chickens.Length; i++)
+        for (int i = 1; i < _chickenTargets.Length; i++)
         {
-            float distanceToCurrent = Vector3.Distance(transform.position, _chickens[i].transform.position);
+            float distanceToCurrent = Vector3.Distance(transform.position, _chickenTargets[i].transform.position);
 
             if (distanceToCurrent < distanceToNearest)
             {
-                nearestChicken = _chickens[i];
+                nearestChicken = _chickenTargets[i];
                 distanceToNearest = distanceToCurrent;
             }
         }
@@ -83,8 +95,11 @@ public class Fox : MonoBehaviour, IDamagable
 
             return;
         }
+
+        float cappedSpeedModifier = Mathf.Clamp(SpeedModifier, -speed,100f);
+        
         Rigidbody2D targetRb = target.GetComponent<Rigidbody2D>();
-        Vector3 pos = Vector3.MoveTowards(rb.position, targetRb.position, (speed + SpeedEffectPower) * Time.deltaTime);
+        Vector3 pos = Vector3.MoveTowards(rb.position, targetRb.position, (speed + cappedSpeedModifier) * Time.deltaTime);
         rb.MovePosition(pos);
 
 
@@ -108,7 +123,7 @@ public class Fox : MonoBehaviour, IDamagable
     public void OnTriggerEnter2D(Collider2D other)
     {
         Debug.Log("Collision with " + other.gameObject.tag);
-        if (other.gameObject.CompareTag("Chicken"))
+        if (other.gameObject.CompareTag("Chicken") || other.gameObject.CompareTag("Dummy"))
         {
             if (animator.GetBool("IsWalking"))
             {
@@ -120,22 +135,91 @@ public class Fox : MonoBehaviour, IDamagable
             }
 
         }
+        if (other.gameObject.CompareTag("Mud"))
+        {
+            EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
+            SetParticleActive("MudTrail", true);
+            SoundManager.instance.PlaySound2D("Mud");
+
+        }
     }
+    public void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.gameObject.CompareTag("Mud"))
+        {
+            EffectsManager.AddEffect("MudSlow", -MudSlowDuration, MudSlowPower);
+            SetParticleActive("MudTrail",false);
+        }
+    }
+
+    private ParticleSystem SetParticleActive(string ParticleTag, bool SetActive) 
+    {
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            UnityEngine.Transform Element = transform.GetChild(i);
+            if(Element.tag == ParticleTag) 
+            {
+                ParticleSystem childParticleSystem = Element.GetComponent<ParticleSystem>();
+                if (SetActive == true) 
+                {
+                    Element.gameObject.SetActive(SetActive);
+                    childParticleSystem.Play();
+                }
+                else 
+                {
+
+                    childParticleSystem.Stop();
+                    if(Element.tag == "MudTrail") 
+                    {
+                        return childParticleSystem;
+                    }
+                    Element.gameObject.SetActive(SetActive);
+                }
+                return childParticleSystem;
+            }
+        }
+        return null;
+    }
+
 
     private void CreateFeatherExplosion(Vector3 position, Quaternion rotaion, GameObject chicken)
     {
-        ChickenWalk chickenWalk = chicken.GetComponent<ChickenWalk>();
-        GameObject featherType;
-        if (chickenWalk.IsChicken)
+        string FeatherTypeName = chicken.GetComponent<FeatherTypeData>().FeatherType;
+        GameObject featherType = ChickenFeatherExplosion;
+        switch (FeatherTypeName)
         {
-            featherType = ChickenFeatherExplosion;
+            case "Chicken":
+                featherType = ChickenFeatherExplosion;
+                break;
+            case "Hen":
+                featherType = HenFeatherExplosion;
+                break;
+            case "BabyChick":
+                featherType = BabyChickFeatherExplosion;
+                break;
+            case "Dummy":
+                featherType = DummyFeatherExplosion;
+                break;
         }
-        else
-        {
-            featherType = HenFeatherExplosion;
-        }
+            
+        
         GameObject _exp = Instantiate(featherType, position, rotaion);
         Destroy(_exp, 1.5f);
+    }
+
+    public void StunFox() 
+    {
+        if (WasStunned) 
+        {
+            return;
+        }
+        Debug.Log("stunning fox");
+        EffectsManager.AddEffect("StunFox", StunDuration, StunPower);
+        ParticleSystem stunParticleSystem = SetParticleActive("FoxStun", true);
+        var main = stunParticleSystem.main;
+        main.startLifetime = StunDuration/50;
+        WasStunned = true;
+        SoundManager.instance.PlaySound2D("Zbang");
     }
     private void Eat()
     {
@@ -161,36 +245,5 @@ public class Fox : MonoBehaviour, IDamagable
         throw new System.NotImplementedException();
     }
     
-    public void ApplySpeedEffect(float speedEffectPower, int speedEffectDuration, float speedEffectFadeOut)
-    {
-        SpeedEffectPower = speedEffectPower;
-        SpeedEffectDuration = speedEffectDuration;
-        if (speedEffectFadeOut < SpeedEffectPower) 
-        {
-            SpeedEffectFadeOut = speedEffectFadeOut;
-        }
-        
-
-    }
-
-    public void RunSpeedEffectTick() 
-    { 
-        if(SpeedEffectDuration <= 0) 
-        {
-            SpeedEffectPower = 0;
-            SpeedEffectFadeOut = 0;
-            return;
-        }
-        
-        SpeedEffectDuration -= 1f * Time.deltaTime;
-
-        if (Mathf.Abs(SpeedEffectPower)/ Mathf.Abs(SpeedEffectFadeOut) <= SpeedEffectDuration) 
-        { 
-            float speedEffectPowerAbs = Mathf.Abs(SpeedEffectPower);
-            speedEffectPowerAbs -= Mathf.Abs(SpeedEffectFadeOut) * Time.deltaTime;
-            SpeedEffectPower = Mathf.Sign(SpeedEffectPower) * speedEffectPowerAbs;
-        }
-
-    }
 
 }

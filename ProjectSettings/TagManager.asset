@@ -8,6 +8,10 @@ TagManager:
   - Chicken UI
   - Spawner
   - fox
+  - Dummy
+  - Mud
+  - MudTrail
+  - FoxStun
   layers:
   - Default
   - TransparentFX

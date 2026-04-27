@@ -1,0 +1,283 @@
+fileFormatVersion: 2
+guid: 2b7f211eef7f2ec4aaae90e7218df95f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8503074691275744262
+    second: paricles dummy hay_0
+  - first:
+      213: -2087525865597930750
+    second: paricles dummy hay_1
+  - first:
+      213: 3201703760174600447
+    second: paricles dummy hay_2
+  - first:
+      213: 3068277145116309971
+    second: paricles dummy hay_3
+  - first:
+      213: 796387633556865802
+    second: paricles dummy hay_4
+  - first:
+      213: -719804347081568856
+    second: paricles dummy hay_5
+  - first:
+      213: 356827562726438863
+    second: paricles dummy hay_6
+  - first:
+      213: -1375749289349454697
+    second: paricles dummy hay_7
+  - first:
+      213: -2992286381084859280
+    second: paricles dummy hay_8
+  - first:
+      213: 4976892822966508962
+    second: paricles dummy hay_9
+  - first:
+      213: -4131598409113385408
+    second: paricles dummy hay_10
+  - first:
+      213: -977986680023469928
+    second: paricles dummy hay_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: paricles dummy hay_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 658
+        width: 186
+        height: 176
+      alignment: 9
+      pivot: {x: 0.47241828, y: 0.49561206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604ea18616df00670800000000000000
+      internalID: 8503074691275744262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paricles dummy hay_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 276
+        width: 266
+        height: 128
+      alignment: 9
+      pivot: {x: 0.525489, y: 0.34697795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9876cf7f591a607469b0c946417bcca3
+      internalID: -2087525865597930750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paricles dummy hay_2
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 149
+        width: 241
+        height: 92
+      alignment: 9
+      pivot: {x: 0.51562953, y: 0.3771727}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c719b3f13252da439a0e6dfa149448a
+      internalID: 3201703760174600447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paricles dummy hay_3
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 44
+        width: 144
+        height: 62
+      alignment: 9
+      pivot: {x: 0.51046306, y: 0.3177401}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01825f3c920b927469a3b02d4601515e
+      internalID: 3068277145116309971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paricles dummy hay_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 162
+        width: 124
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83ea356f7cd431046b8113296c77f2ec
+      internalID: 989804327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a90cecc5a467b784f95ca5fd2641272d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":466.0,"y":834.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      paricles dummy hay_0: 8503074691275744262
+      paricles dummy hay_1: -2087525865597930750
+      paricles dummy hay_2: 3201703760174600447
+      paricles dummy hay_3: 3068277145116309971
+      paricles dummy hay_4: 989804327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
