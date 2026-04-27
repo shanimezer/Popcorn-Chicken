@@ -82,4 +82,12 @@ public class NewMonoBehaviourScript : MonoBehaviour
         return false;
         
     }
+    public void PlayMudSound()
+    {
+        if (EffectDictionary.ContainsKey("MudSlow"))
+        {
+            SoundManager.instance.PlaySound2D("Mud");
+        }
+
+    }
 }

@@ -28,6 +28,7 @@ public class Fox : MonoBehaviour, IDamagable
     [SerializeField] private GameObject HenFeatherExplosion;
     [SerializeField] private GameObject BabyChickFeatherExplosion;
     [SerializeField] private GameObject DummyFeatherExplosion;
+    private int _mudpitsEntered = 0;
 
     //SlowEffect code
     public float SpeedModifier = 0;
@@ -149,12 +150,10 @@ public class Fox : MonoBehaviour, IDamagable
         }
         if (other.gameObject.CompareTag("Mud"))
         {
-            
-
+            _mudpitsEntered++;
             EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
             SetParticleActive("MudTrail", true);
 
-            //SoundManager.instance.PlaySound2D("Mud");
         }
     }
     public void OnTriggerExit2D(Collider2D other)
@@ -162,7 +161,13 @@ public class Fox : MonoBehaviour, IDamagable
         if (other.gameObject.CompareTag("Mud"))
         {
             EffectsManager.AddEffect("MudSlow", -MudSlowDuration, MudSlowPower);
-            SetParticleActive("MudTrail",false);
+            _mudpitsEntered = _mudpitsEntered - 1;
+            if (_mudpitsEntered <= 0) 
+            {
+                SetParticleActive("MudTrail", false);
+                _mudpitsEntered = 0;
+            }
+            
         }
     }
 
@@ -276,6 +281,7 @@ public class Fox : MonoBehaviour, IDamagable
     {
         throw new System.NotImplementedException();
     }
+    
     
 
 }
