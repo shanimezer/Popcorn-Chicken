@@ -463,7 +463,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -258, y: -521}
+  m_AnchoredPosition: {x: -247, y: -608}
   m_SizeDelta: {x: 120.0974, y: 106.9617}
   m_Pivot: {x: 0.49999982, y: 0.49999988}
 --- !u!114 &459489661
@@ -973,7 +973,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -196, y: 301}
+  m_AnchoredPosition: {x: 226, y: 298}
   m_SizeDelta: {x: 120.0974, y: 106.9617}
   m_Pivot: {x: 0.49999982, y: 0.49999988}
 --- !u!114 &680859243
@@ -1048,7 +1048,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -121, y: 0}
+  m_AnchoredPosition: {x: -121, y: -14}
   m_SizeDelta: {x: 159.41882, y: -158.73517}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &704443035
@@ -1071,7 +1071,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: you have 5 chickens
+  m_text: 'you have 5 chickens,
+
+    if you run out you lose'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2ec28459d6be77e4b882f0ec218563fc, type: 2}
   m_sharedMaterial: {fileID: -203756193658983650, guid: 2ec28459d6be77e4b882f0ec218563fc, type: 2}
@@ -1098,8 +1100,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 77.37
-  m_fontSizeBase: 77.37
+  m_fontSize: 65.8
+  m_fontSizeBase: 65.8
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -4078,8 +4080,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 19.000021, y: 782}
-  m_SizeDelta: {x: 625.2305, y: 468.6168}
+  m_AnchoredPosition: {x: 17, y: 779.0193}
+  m_SizeDelta: {x: 625.2305, y: 530.3453}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2103868119
 MonoBehaviour:
