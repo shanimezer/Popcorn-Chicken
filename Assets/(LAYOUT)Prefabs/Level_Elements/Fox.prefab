@@ -106,7 +106,7 @@ GameObject:
   - component: {fileID: 4801086079336830885}
   - component: {fileID: 2820699727306232023}
   - component: {fileID: 4691704683429569938}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Fox
   m_TagString: fox
   m_Icon: {fileID: 0}
@@ -127,6 +127,7 @@ Transform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 4878109803467866124}
+  - {fileID: 1191667999287914382}
   - {fileID: 7828994913989691977}
   - {fileID: 8523623265439423172}
   m_Father: {fileID: 0}
@@ -204,7 +205,7 @@ MonoBehaviour:
   rb: {fileID: 0}
   target: {fileID: 0}
   speed: 1
-  ChewingDuration: 1
+  ChewingDuration: 0.8
   ExplosionStunDuration: 0.2
   animator: {fileID: 4801086079336830885}
   spriteRenderer: {fileID: 2517916579688826631}
@@ -216,8 +217,9 @@ MonoBehaviour:
   EffectsManager: {fileID: 4691704683429569938}
   MudSlowPower: -0.7
   MudSlowDuration: 100000
-  StunPower: -0.5
-  StunDuration: 30
+  StunPower: -0.6
+  StunDuration: 200
+  WasStunned: 0
 --- !u!50 &5325107745765306371
 Rigidbody2D:
   serializedVersion: 5
@@ -280,7 +282,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.11
+  m_Radius: 0.13
 --- !u!95 &4801086079336830885
 Animator:
   serializedVersion: 7
@@ -431,6 +433,68 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 502362139372214340, guid: 6e274dabe91b2a648ad53cf6a1086798, type: 3}
   m_PrefabInstance: {fileID: 7664725041058206221}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7755727333339404105
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4874341770476250658}
+    m_Modifications:
+    - target: {fileID: 4108768390031177714, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_Name
+      value: FoxStunIndicator
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 26.53
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+--- !u!4 &1191667999287914382 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8874421475960568007, guid: adb40f70041d0294ea749285ef3e17cd, type: 3}
+  m_PrefabInstance: {fileID: 7755727333339404105}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8120343652915954304
 PrefabInstance:

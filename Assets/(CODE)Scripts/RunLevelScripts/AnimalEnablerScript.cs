@@ -1,3 +1,5 @@
+//using Unity.Android.Gradle;
+//using Unity.Android;
 using UnityEngine;
 using static UnityEngine.RuleTile.TilingRuleOutput;
 
@@ -38,6 +40,45 @@ public class AnimalEnablerScript : MonoBehaviour
         Element.GetComponent<Animator>().enabled = IsActive;
         Element.GetComponent<Fox>().enabled = IsActive;
         Element.GetComponent<CircleCollider2D>().enabled = IsActive;
+        //ObjectEffectSctipt
+        Element.GetComponent<NewMonoBehaviourScript>().enabled = IsActive;
+        PauseStunParticleEffect(Element, !IsActive);
+        //hide fox stun indicator
+        UnityEngine.Transform FoxStunIndicator = GetParticleEffectObjectByTag(Element, "FoxStunIndicator");
+        if (!Element.GetComponent<Fox>().WasStunned) 
+        {
+            FoxStunIndicator.gameObject.SetActive(IsActive);
+        }
+        
+    }
+
+    private void PauseStunParticleEffect(UnityEngine.Transform ParticleOwner, bool DoPause)
+    {
+        ParticleSystem childParticleSystem = GetParticleEffectObjectByTag(ParticleOwner, "FoxStun").GetComponent<ParticleSystem>();
+        if (DoPause == true)
+        {
+            childParticleSystem.Pause();
+        }
+        else
+        {
+            childParticleSystem.Play();
+        }
+        return;
+        
+    }
+
+    private UnityEngine.Transform GetParticleEffectObjectByTag(UnityEngine.Transform ParticleOwner,string Tag) 
+    {
+        UnityEngine.Transform ParticleObject = null;
+        for (int i = 0; i < ParticleOwner.childCount; i++)
+        {
+            UnityEngine.Transform tempChild = ParticleOwner.GetChild(i);
+            if (tempChild.tag == Tag)
+            {
+                ParticleObject = tempChild;
+            }
+        }
+        return ParticleObject;
     }
 
     private void SetChickenActive(UnityEngine.Transform Element, bool IsActive)

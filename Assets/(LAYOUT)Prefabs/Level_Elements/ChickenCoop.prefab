@@ -102,7 +102,7 @@ GameObject:
   - component: {fileID: 6333950374117063703}
   - component: {fileID: 7109679535802217726}
   - component: {fileID: 2084156990180568499}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: ChickenCoop
   m_TagString: Spawner
   m_Icon: {fileID: 0}
@@ -144,6 +144,7 @@ MonoBehaviour:
   boxCollider: {fileID: 2084156990180568499}
   SpawnParticles: {fileID: 2384137787008762077, guid: 5ba08cc8f16aebe469206b12de19ef33, type: 3}
   ChickenChar: {fileID: 91323704250440580, guid: a9c5d2d77f6222d4e82710e726b1a822, type: 3}
+  ChickenEnabler: {fileID: 0}
 --- !u!212 &7109679535802217726
 SpriteRenderer:
   m_ObjectHideFlags: 0

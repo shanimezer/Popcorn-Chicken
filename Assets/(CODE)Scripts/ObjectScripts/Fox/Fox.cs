@@ -28,6 +28,7 @@ public class Fox : MonoBehaviour, IDamagable
     [SerializeField] private GameObject HenFeatherExplosion;
     [SerializeField] private GameObject BabyChickFeatherExplosion;
     [SerializeField] private GameObject DummyFeatherExplosion;
+    private int _mudpitsEntered = 0;
 
     //SlowEffect code
     public float SpeedModifier = 0;
@@ -38,7 +39,7 @@ public class Fox : MonoBehaviour, IDamagable
     //stun effect
     [SerializeField] private float StunPower = -30000;
     [SerializeField] private int StunDuration = 30;
-    private bool WasStunned = false;
+    public bool WasStunned = false;
 
     private void Start()
     {
@@ -50,10 +51,6 @@ public class Fox : MonoBehaviour, IDamagable
         _chickenTargets = GameObject.FindGameObjectsWithTag("Chicken");
         _dummyTargets = GameObject.FindGameObjectsWithTag("Dummy");
 
-        if(_dummyTargets.Length > 0) 
-        {
-            _dummyTargets.CopyTo(_chickenTargets,0);
-        }
 
         if (_chickenTargets.Length > 0)
         {
@@ -67,7 +64,8 @@ public class Fox : MonoBehaviour, IDamagable
         GameObject nearestChicken = _chickenTargets[0];
         float distanceToNearest = Vector3.Distance(transform.position, nearestChicken.transform.position);
 
-        for (int i = 1; i < _chickenTargets.Length; i++)
+        //find nearest chicken
+        for (int i = 0; i < _chickenTargets.Length; i++)
         {
             float distanceToCurrent = Vector3.Distance(transform.position, _chickenTargets[i].transform.position);
 
@@ -77,6 +75,21 @@ public class Fox : MonoBehaviour, IDamagable
                 distanceToNearest = distanceToCurrent;
             }
         }
+        if(_dummyTargets.Length > 0) 
+        {
+            //find nearest dummy
+            for (int i = 0; i < _dummyTargets.Length; i++)
+            {
+                float distanceToCurrent = Vector3.Distance(transform.position, _dummyTargets[i].transform.position);
+
+                if (distanceToCurrent < distanceToNearest)
+                {
+                    nearestChicken = _dummyTargets[i];
+                    distanceToNearest = distanceToCurrent;
+                }
+            }
+        }
+
         return nearestChicken;
     }
 
@@ -137,6 +150,7 @@ public class Fox : MonoBehaviour, IDamagable
         }
         if (other.gameObject.CompareTag("Mud"))
         {
+            _mudpitsEntered++;
             EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
             SetParticleActive("MudTrail", true);
             SoundManager.instance.PlaySound2D("Mud");
@@ -148,7 +162,13 @@ public class Fox : MonoBehaviour, IDamagable
         if (other.gameObject.CompareTag("Mud"))
         {
             EffectsManager.AddEffect("MudSlow", -MudSlowDuration, MudSlowPower);
-            SetParticleActive("MudTrail",false);
+            _mudpitsEntered = _mudpitsEntered - 1;
+            if (_mudpitsEntered <= 0) 
+            {
+                SetParticleActive("MudTrail", false);
+                _mudpitsEntered = 0;
+            }
+            
         }
     }
 
@@ -213,6 +233,7 @@ public class Fox : MonoBehaviour, IDamagable
         {
             return;
         }
+
         Debug.Log("stunning fox");
         EffectsManager.AddEffect("StunFox", StunDuration, StunPower);
         ParticleSystem stunParticleSystem = SetParticleActive("FoxStun", true);
@@ -244,6 +265,7 @@ public class Fox : MonoBehaviour, IDamagable
     {
         throw new System.NotImplementedException();
     }
+    
     
 
 }
