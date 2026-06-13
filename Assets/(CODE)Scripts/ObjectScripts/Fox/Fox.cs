@@ -153,6 +153,7 @@ public class Fox : MonoBehaviour, IDamagable
             _mudpitsEntered++;
             EffectsManager.AddEffect("MudSlow", MudSlowDuration, MudSlowPower);
             SetParticleActive("MudTrail", true);
+            SoundManager.instance.PlaySound2D("Mud");
 
         }
     }
@@ -239,24 +240,7 @@ public class Fox : MonoBehaviour, IDamagable
         var main = stunParticleSystem.main;
         main.startLifetime = StunDuration/50;
         WasStunned = true;
-        UnityEngine.Transform FoxStunIndicator = GetParticleEffectObjectByTag("FoxStunIndicator");
-        FoxStunIndicator.gameObject.SetActive(false);
-
         SoundManager.instance.PlaySound2D("Zbang");
-    }
-
-    private UnityEngine.Transform GetParticleEffectObjectByTag(string Tag)
-    {
-        UnityEngine.Transform ParticleObject = null;
-        for (int i = 0; i < transform.childCount; i++)
-        {
-            UnityEngine.Transform tempChild = transform.GetChild(i);
-            if (tempChild.tag == Tag)
-            {
-                ParticleObject = tempChild;
-            }
-        }
-        return ParticleObject;
     }
     private void Eat()
     {

@@ -7,7 +7,7 @@
             "id": "81033be7-27c4-4ae0-8667-bbb955912147",
             "actions": [
                 {
-                    "name": "DoubleTap",
+                    "name": "OnDoubleTap",
                     "type": "Value",
                     "id": "50ee1278-8277-4bc0-8697-52959f7de25e",
                     "expectedControlType": "Integer",
@@ -33,7 +33,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "DoubleTap",
+                    "action": "OnDoubleTap",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
