@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class boxCasterTest : MonoBehaviour
 {
-    public int ExplodeRepeatNumber;
+    //public int ExplodeRepeatNumber;
     public bool DoExplodeAll = false;
     public int castsMissedCounter = 0;
-
+    public bool ShowRadius;
     private int TapableLayerMask = 7;
 
 
@@ -43,8 +43,18 @@ public class boxCasterTest : MonoBehaviour
         }
         Debug.Log("attack missed");
         castsMissedCounter++;
-        DoExplodeAll = false;
+        //DoExplodeAll = false;
 
 
+    }
+
+    public void OnDrawGizmos()
+    {
+        if (ShowRadius)
+        {
+            //Vector2 mousePos1 = mousePos;
+
+            Gizmos.DrawWireSphere(transform.position, transform.localScale.x);
+        }
     }
 }

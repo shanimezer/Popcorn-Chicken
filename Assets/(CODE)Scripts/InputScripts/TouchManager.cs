@@ -1,6 +1,8 @@
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using static UnityEngine.UI.Image;
+
 
 public class TouchManager : MonoBehaviour
 {
@@ -8,7 +10,7 @@ public class TouchManager : MonoBehaviour
 
     private InputAction touchPositionAction;
     private InputAction doubleTapAction;
-
+    private InputAction mouseAction;
 
     //raycast code
     public float CircleCastRadius = 1f;
@@ -25,6 +27,7 @@ public class TouchManager : MonoBehaviour
 
         touchPositionAction = playerInput.actions.FindAction("TouchPosition");
         doubleTapAction = playerInput.actions.FindAction("DoubleTap");
+        mouseAction = playerInput.actions.FindAction("MouseInteract");
 
         TapableLayerMask = 1 << TapableLayerMaskNumber;
 
@@ -32,7 +35,7 @@ public class TouchManager : MonoBehaviour
 
     private void OnEnable()
     {
-        if (doubleTapAction == null || touchPositionAction == null)
+        if (doubleTapAction == null || touchPositionAction == null || mouseAction == null)
         {
             Debug.Log("InputActions not found");
             return;
@@ -41,6 +44,8 @@ public class TouchManager : MonoBehaviour
         touchPositionAction.Enable();
         doubleTapAction.Enable();
         doubleTapAction.performed += OnDoubleTap;
+        mouseAction.Enable();
+        mouseAction.performed += mouseInteract;
     }
 
     private void OnDisable()
@@ -51,7 +56,11 @@ public class TouchManager : MonoBehaviour
         doubleTapAction.performed -= OnDoubleTap;
         touchPositionAction.Disable();
         doubleTapAction.Disable();
+        mouseAction.performed -= mouseInteract;
+        mouseAction.Disable();
+        
     }
+
 
     private void OnDoubleTap(InputAction.CallbackContext ctx)
     {
@@ -66,8 +75,24 @@ public class TouchManager : MonoBehaviour
 
         Vector2 screenPos = touchPositionAction.ReadValue<Vector2>();
 
+        CastInteractRay(screenPos);
+
         Debug.Log(screenPos);
 
+
+    }
+
+    private void mouseInteract(InputAction.CallbackContext ctx) 
+    {
+        Vector2 screenPos = Mouse.current.position.ReadValue();
+
+        CastInteractRay(screenPos);
+
+        Debug.Log(screenPos);
+    }
+
+    private void CastInteractRay(Vector2 screenPos) 
+    {
         Vector2 worldPos = mainCamera.ScreenToWorldPoint(screenPos);
 
         //Collider2D hit = Physics2D.OverlapPoint(worldPos,TapableLayerMask);
@@ -86,8 +111,6 @@ public class TouchManager : MonoBehaviour
             //SoundManager.instance.PlaySound2D("ChickenSound");
             hit.GetComponent<ChickenSpawner>().SpawnBatch();
         }
-
-
     }
 
     private void OnDrawGizmos()

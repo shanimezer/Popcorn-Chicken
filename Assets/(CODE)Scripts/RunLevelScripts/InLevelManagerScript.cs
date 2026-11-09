@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class InLevelManagerScript : MonoBehaviour
 {
@@ -22,6 +23,16 @@ public class InLevelManagerScript : MonoBehaviour
     {
         SetTimerTime();
         AnimalEnablerScript = GetComponent<AnimalEnablerScript>();
+
+        //subscribe to egg
+        MouseTouch reduceTimeEvent = FindAnyObjectByType<MouseTouch>().GetComponent<MouseTouch>();
+        
+        reduceTimeEvent.ReduceLevelTime.AddListener((num) =>
+        {
+
+        });
+
+        reduceTimeEvent.ReduceLevelTime.AddListener(AddLevelTime);
     }
 
     private void SetTimerTime()
@@ -67,5 +78,9 @@ public class InLevelManagerScript : MonoBehaviour
         LoseScreenObject.SetActive(true);
         IsLevelRunning = false;
     }
-
+    public void AddLevelTime(float timeToAdd) 
+    {
+        
+        TimerObject.GetComponent<TimerScript>().AddLevelTime(timeToAdd);
+    }
 }

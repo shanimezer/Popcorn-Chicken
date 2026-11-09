@@ -26,7 +26,7 @@ public class TimerScript : MonoBehaviour
         {
             isPaused = true;
             TimeInLevel = 0;
-            Debug.Log("You ran out of time!");
+            Debug.Log("You ran out of time! :)");
             if (this != null) 
             {
                 LevelManager.GetComponent<InLevelManagerScript>().WinLevel();
@@ -40,6 +40,17 @@ public class TimerScript : MonoBehaviour
     public void PauseTimer (bool IsPaused)
     {
         isPaused = IsPaused;
+    }
+
+    public void AddLevelTime(float timeToAdd) 
+    {
+        
+        if (TimeInLevel >= 1) 
+        {
+            TimeInLevel += timeToAdd;
+            return;
+        }
+        
     }
     
 }

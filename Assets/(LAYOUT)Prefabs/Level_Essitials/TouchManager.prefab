@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4007256742131382192}
   - component: {fileID: 4119948170714216394}
-  - component: {fileID: 4190848561533024338}
+  - component: {fileID: 8753105656838706578}
   m_Layer: 0
   m_Name: TouchManager
   m_TagString: Untagged
@@ -63,7 +63,7 @@ MonoBehaviour:
   m_DefaultActionMap: Touch
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
---- !u!114 &4190848561533024338
+--- !u!114 &8753105656838706578
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -72,7 +72,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 2194710066863155941}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f044c51e9cb004277ad23ad76f82a55d, type: 3}
+  m_Script: {fileID: 11500000, guid: 85688b14513b9364c87fc9540c31c891, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TouchManager
+  m_EditorClassIdentifier: Assembly-CSharp::MouseTouch
+  CircleCastRadius: 0.1
+  ShowRadius: 1
   mainCamera: {fileID: 0}

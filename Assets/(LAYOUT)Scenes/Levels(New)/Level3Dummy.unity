@@ -1682,8 +1682,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4119948170714216394, guid: 33c431b2011a81d429509a6a8db15e11, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 324840225}
+    - target: {fileID: 4119948170714216394, guid: 33c431b2011a81d429509a6a8db15e11, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4119948170714216394, guid: 33c431b2011a81d429509a6a8db15e11, type: 3}
+      propertyPath: m_DefaultActionMap
+      value: ff526664-50f6-47ac-bad7-53012480d48f
       objectReference: {fileID: 0}
     - target: {fileID: 4190848561533024338, guid: 33c431b2011a81d429509a6a8db15e11, type: 3}
       propertyPath: m_Enabled

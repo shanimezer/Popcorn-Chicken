@@ -1,8 +1,6 @@
 using UnityEngine;
 using Unity.Collections;
 using Unity.Mathematics;
-using System.Threading.Tasks;
-using Cysharp.Threading.Tasks;
 using System;
 using Unity.VisualScripting;
 //temp removal for export
@@ -22,6 +20,7 @@ public class ChickenWalk : MonoBehaviour
 
     //walking code
     private Vector2 WalkDirection = Vector2.zero;
+    private int _chickentimetick = 0;
     
     //animation code (make sure works with prefabs)
     public Animator animator;
@@ -33,9 +32,10 @@ public class ChickenWalk : MonoBehaviour
 
     //feathertype
     public bool IsChicken;
-
+    
     private void Start()
     {
+        IsWalking = false;
         ChickenWalkCycle();
     }
 
@@ -44,6 +44,12 @@ public class ChickenWalk : MonoBehaviour
         if (IsWalking) 
         {
             WalkChickenInDirection(WalkDirection);
+        }
+        _chickentimetick--;
+
+        if (_chickentimetick <= 0)
+        {
+            ChickenWalkCycle();
         }
     }
 
@@ -58,41 +64,42 @@ public class ChickenWalk : MonoBehaviour
             spriteRenderer.flipX = true;
         }
     }
-
-    private async UniTask ChickenWalkCycle() 
+    
+    private void ChickenWalkCycle() 
     {
-        WalkDirection = Generatedirection();
-        IsWalking = true;
+        switch (IsWalking)
+            { 
+            case true:
+                
+                int delay0 = GenerateIntFromRange(StopDurationRange);
+                
+                ResetChickenWalkCycle(delay0);
 
-        if (animator != null) 
+                break;
+            case false:
+
+                int delay1 = GenerateIntFromRange(WalkDurationRange);
+                WalkDirection = Generatedirection();
+                ResetChickenWalkCycle(delay1);
+
+                break;
+        }
+        if (animator != null)
         {
             animator.SetBool("IsWalking", IsWalking);
             FlipSpriteToDirection(WalkDirection);
         }
 
-        await AwaitForRandomDuration(WalkDurationRange);
-        IsWalking = false;
-
-        if (animator != null) 
-        {
-            animator.SetBool("IsWalking", IsWalking);
-        }
-
-        await AwaitForRandomDuration(StopDurationRange);
-        if (this != null) 
-        { 
-            ResetChickenWalkCycle();
-        }
-        
     }
-    private void ResetChickenWalkCycle() 
+    private void ResetChickenWalkCycle(int delay) 
     {
         if (this)
         {
             if (this.enabled)
             {
                 Debug.Log("restarting cycle");
-                ChickenWalkCycle();
+                _chickentimetick = delay/25;
+                IsWalking = !IsWalking;
             }
         }
     }
@@ -115,9 +122,11 @@ public class ChickenWalk : MonoBehaviour
         myRb.AddForce(walkDirection);
     }
 
-    private async Task AwaitForRandomDuration(int[] timeRange) 
+    private int GenerateIntFromRange(int[] timeRange) 
     {
         int time = UnityEngine.Random.Range(timeRange[0], timeRange[1]);
-        await Task.Delay(time);
+        //await Task.Delay(time);
+        return time;
     }
+    
 }
