@@ -571,8 +571,8 @@ MonoBehaviour:
   EggObject: {fileID: 5847148950321305536, guid: 5c6c2c91827cfb74386a07ef23459f88, type: 3}
   EggLifeTime: 250
   EggSweetSpotTime: 180
-  EggIdleValue: 0
-  EggSweetSpotValue: 0
+  EggIdleValue: -1
+  EggSweetSpotValue: -2
   DrawGizmos: 1
 --- !u!1 &778612145
 GameObject:

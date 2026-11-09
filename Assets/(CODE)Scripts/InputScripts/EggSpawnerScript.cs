@@ -61,13 +61,12 @@ public class EggSpawnerScript : MonoBehaviour
     {
         GameObject spawnedEgg = Instantiate<GameObject>(EggObject);
         spawnedEgg.transform.position = GenerateEggLocation();
-        EggObjectScript spawnedEggScript = spawnedEgg.GetComponent<EggObjectScript>();
-        /*
+        EggObjectScript spawnedEggScript = spawnedEgg.GetComponentInChildren<EggObjectScript>();
         spawnedEggScript.EggIdleValue = EggIdleValue;
         spawnedEggScript.EggSweetSpotValue = EggSweetSpotValue;
         spawnedEggScript.EggLifeTime = EggLifeTime;
         spawnedEggScript.EggSweetSpotTime = EggSweetSpotTime;
-        */
+        
     }
 
     private void OnDrawGizmos()
