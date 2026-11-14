@@ -16,7 +16,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &447931967246456328
 Transform:
   m_ObjectHideFlags: 0
@@ -45,8 +45,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b04f4fcd903ba946922701bc5a7a08c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EggSpawnerScript
-  EggSpawnRateMin: 200
-  EggSpawnRateMax: 300
+  EggSpawnRateMin: 50
+  EggSpawnRateMax: 100
   AchorObject: {fileID: 5243676148779236522}
   EggObject: {fileID: 5847148950321305536, guid: 5c6c2c91827cfb74386a07ef23459f88, type: 3}
   EggLifeTime: 250
@@ -79,7 +79,7 @@ Transform:
   m_GameObject: {fileID: 5243676148779236522}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.63, y: -8.04, z: 0}
+  m_LocalPosition: {x: 4.63, y: -7.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

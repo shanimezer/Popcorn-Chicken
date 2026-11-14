@@ -56,9 +56,12 @@ public class TimerScript : MonoBehaviour
 
     private void PingReduceTimeUI(float timeToDisplay) 
     {
+        transform.GetChild(0).gameObject.SetActive(false);
         transform.GetChild(0).gameObject.SetActive(true);
 
         TextMeshProUGUI reduceTimeUIScript = transform.GetChild(0).GetComponent<TextMeshProUGUI>();
+        
+
         string plusOrMinus = null;
         if(timeToDisplay > 0) 
         {

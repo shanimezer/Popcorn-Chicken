@@ -11,7 +11,7 @@ public class ChickenCounter : MonoBehaviour
 
     public GameObject LevelManager;
 
-    private void Update()
+    private void FixedUpdate()
     {
         if (GetChickenCount() < 1)
         {
@@ -27,7 +27,23 @@ public class ChickenCounter : MonoBehaviour
 
         ChickenCountDisplayNumber.text = $"{CurrentChickenNumber}";
 
+        if(CurrentChickenNumber == 1) 
+        {
+            TriggerLowChickenUI(true);
+        }
+        else 
+        {
+            TriggerLowChickenUI(false);
+        }
+
         return CurrentChickenNumber;
+    }
+
+    private void TriggerLowChickenUI(bool IsUIActive) 
+    {
+        GetComponentInChildren<Animator>().enabled = IsUIActive;
+
+    
     }
 
 }
