@@ -1,10 +1,25 @@
 fileFormatVersion: 2
-guid: d4d15ce1ae2a06a41b8320c6e188a328
+guid: 1106f20d2e2845b449b6d3ed45aa89dd
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6517198679008889002
-    second: settings pin (2)_0
+      213: 5737047887298483891
+    second: tutorial UI_0
+  - first:
+      213: -2586436760220816857
+    second: tutorial UI_1
+  - first:
+      213: 3477529650211766789
+    second: tutorial UI_2
+  - first:
+      213: 1162234539980599502
+    second: tutorial UI_3
+  - first:
+      213: -7925484709088709746
+    second: tutorial UI_4
+  - first:
+      213: 5141551172965443981
+    second: tutorial UI_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +61,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -56,7 +71,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -109,27 +126,97 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: settings pin (2)_0
+      name: tutorial UI_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 68
-        height: 80
+        x: 145
+        y: 1669
+        width: 788
+        height: 643
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aa848f04badb17a50800000000000000
-      internalID: 6517198679008889002
+      spriteID: 3b6d4d548a61e9f40800000000000000
+      internalID: 5737047887298483891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial UI_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1014
+        width: 732
+        height: 563
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72aa60958712b1cd0800000000000000
+      internalID: -2586436760220816857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial UI_3
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 448
+        width: 692
+        height: 194
+      alignment: 9
+      pivot: {x: 0.7020014, y: 0.47117883}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0bb350826112010800000000000000
+      internalID: 1162234539980599502
       vertices: []
       indices: 
       edges: []
@@ -138,7 +225,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 69099deaa03b23441baac89c1686d99a
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +235,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      settings pin (2)_0: 6517198679008889002
+      tutorial UI_0: 5737047887298483891
+      tutorial UI_1: -2586436760220816857
+      tutorial UI_2: 3477529650211766789
+      tutorial UI_3: 1162234539980599502
+      tutorial UI_4: -7925484709088709746
+      tutorial UI_5: 5141551172965443981
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

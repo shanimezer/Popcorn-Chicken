@@ -1,25 +1,25 @@
 fileFormatVersion: 2
-guid: 1106f20d2e2845b449b6d3ed45aa89dd
+guid: 5d42622b4c58c65498a100eb8462357f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5737047887298483891
-    second: tutorial UI_0
+      213: -2986818500251847579
+    second: Main menu_0
   - first:
-      213: -2586436760220816857
-    second: tutorial UI_1
+      213: -9197904816170755652
+    second: Main menu_1
   - first:
-      213: 3477529650211766789
-    second: tutorial UI_2
+      213: -3160397305440190666
+    second: Main menu_2
   - first:
-      213: 1162234539980599502
-    second: tutorial UI_3
+      213: 8784170157948912044
+    second: Main menu_3
   - first:
-      213: -7925484709088709746
-    second: tutorial UI_4
+      213: 1240549741992187090
+    second: Main menu_4
   - first:
-      213: 5141551172965443981
-    second: tutorial UI_5
+      213: 1014865199700067234
+    second: Main menu_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -71,7 +71,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -124,71 +126,163 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: tutorial UI_0
+      name: Main menu_0
       rect:
         serializedVersion: 2
-        x: 145
-        y: 1669
-        width: 788
-        height: 643
+        x: 584
+        y: 1896
+        width: 278
+        height: 263
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3b6d4d548a61e9f40800000000000000
-      internalID: 5737047887298483891
+      spriteID: 5647ceb1660bc86d0800000000000000
+      internalID: -2986818500251847579
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tutorial UI_1
+      name: Main menu_1
       rect:
         serializedVersion: 2
-        x: 159
-        y: 1014
-        width: 732
-        height: 563
+        x: 107
+        y: 1081
+        width: 959
+        height: 745
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 72aa60958712b1cd0800000000000000
-      internalID: -2586436760220816857
+      spriteID: cb999426d4a7a5080800000000000000
+      internalID: -9197904816170755652
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tutorial UI_3
+      name: Main menu_2
       rect:
         serializedVersion: 2
-        x: 146
-        y: 448
-        width: 692
-        height: 194
-      alignment: 9
-      pivot: {x: 0.7020014, y: 0.47117883}
+        x: 326
+        y: 508
+        width: 508
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ec0bb350826112010800000000000000
-      internalID: 1162234539980599502
+      spriteID: 63fb22c25630424d0800000000000000
+      internalID: -3160397305440190666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main menu_3
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 861
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1c127d734a7e970800000000000000
+      internalID: 8784170157948912044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main menu_4
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 502
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d495a9ea61573110800000000000000
+      internalID: 1240549741992187090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main menu_5
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 93
+        width: 570
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3470ba586851e00800000000000000
+      internalID: 1014865199700067234
       vertices: []
       indices: 
       edges: []
@@ -197,7 +291,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 69099deaa03b23441baac89c1686d99a
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -207,12 +301,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      tutorial UI_0: 5737047887298483891
-      tutorial UI_1: -2586436760220816857
-      tutorial UI_2: 3477529650211766789
-      tutorial UI_3: 1162234539980599502
-      tutorial UI_4: -7925484709088709746
-      tutorial UI_5: 5141551172965443981
+      Main menu_0: -2986818500251847579
+      Main menu_1: -9197904816170755652
+      Main menu_2: -3160397305440190666
+      Main menu_3: 8784170157948912044
+      Main menu_4: 1240549741992187090
+      Main menu_5: 1014865199700067234
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

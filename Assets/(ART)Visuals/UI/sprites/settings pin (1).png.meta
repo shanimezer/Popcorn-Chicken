@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: fc71d97ca37a26c4988e535e2ed2e2c5
+guid: 142d1136d6baab340bdc127319648503
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7533974303749504112
-    second: cork background_0
+      213: -4828518212628118770
+    second: settings pin (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -56,7 +56,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -109,17 +111,43 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: cork background_0
+      name: settings pin (1)_0
       rect:
         serializedVersion: 2
-        x: 21
-        y: 115
-        width: 1022
-        height: 2225
+        x: 0
+        y: 0
+        width: 66
+        height: 86
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +156,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 09307169942f17790800000000000000
-      internalID: -7533974303749504112
+      spriteID: e030cc8a448adfcb0800000000000000
+      internalID: -4828518212628118770
       vertices: []
       indices: 
       edges: []
@@ -148,7 +176,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      cork background_0: -7533974303749504112
+      settings pin (1)_0: -4828518212628118770
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

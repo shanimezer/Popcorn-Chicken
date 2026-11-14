@@ -1,9 +1,10 @@
 using System;
-using UnityEngine;
-using Unity.Collections;
-using TMPro;
-using UnityEngine.Rendering;
 using System.Collections.Generic;
+using TMPro;
+using Unity.Collections;
+using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.Rendering;
 
 public class TimerScript : MonoBehaviour
 {
@@ -13,7 +14,6 @@ public class TimerScript : MonoBehaviour
     private bool isPaused = true;
 
     public GameObject LevelManager;
-
 
 
     private void Update()
@@ -47,9 +47,28 @@ public class TimerScript : MonoBehaviour
         
         if (TimeInLevel >= 1) 
         {
+            PingReduceTimeUI(timeToAdd);
             TimeInLevel += timeToAdd;
             return;
         }
+        
+    }
+
+    private void PingReduceTimeUI(float timeToDisplay) 
+    {
+        transform.GetChild(0).gameObject.SetActive(true);
+
+        TextMeshProUGUI reduceTimeUIScript = transform.GetChild(0).GetComponent<TextMeshProUGUI>();
+        string plusOrMinus = null;
+        if(timeToDisplay > 0) 
+        {
+            plusOrMinus = "+";
+        }else if(timeToDisplay < 0) 
+        {
+            plusOrMinus = "-";
+        }
+
+        reduceTimeUIScript.text = $"{plusOrMinus}{Mathf.Abs(timeToDisplay)}s";
         
     }
     

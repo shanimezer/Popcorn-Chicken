@@ -6,16 +6,17 @@ public class InLevelManagerScript : MonoBehaviour
 {
     private bool IsLevelRunning = false;
 
-    //timer properties
+    [Header("Time Properties")]
     public float TimeInLevel;
     public GameObject TimerObject;
     private TimerScript TimerScript;
-    
-    //pause properties
+
+    [Header("Pause Properties")]
     public GameObject TouchManagerObject;
     private AnimalEnablerScript AnimalEnablerScript;
-    
-    //end level proprties
+    public GameObject EggSpawnerObject;
+
+    [Header("End Level Objects")]
     public GameObject LoseScreenObject;
     public GameObject WinScreenObject;
 
@@ -59,6 +60,11 @@ public class InLevelManagerScript : MonoBehaviour
             PauseTimer(IsPaused);
             TouchManagerObject.SetActive(IsActive);
             AnimalEnablerScript.SetElementsActive(IsActive);
+            if (EggSpawnerObject != null) 
+            {
+                EggSpawnerObject.SetActive(IsActive);
+            }
+            
         }
     }
 

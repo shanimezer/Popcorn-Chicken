@@ -13,30 +13,31 @@ public class Fox : MonoBehaviour, IDamagable
     [SerializeField] private GameObject target;
     private GameObject[] _chickenTargets;
     private GameObject[] _dummyTargets;
-
+    
+    [Header("Stats")]
     private float _freezeTimer;
     [SerializeField] private float speed;
     [SerializeField] private float ChewingDuration = 0.5f;
     [SerializeField] private float ExplosionStunDuration = 0.5f;
 
-    //animation code
+    [Header("Animation")]
     public Animator animator;
     public SpriteRenderer spriteRenderer;
 
-    //particle code
+    [Header("Particles")]
     [SerializeField] private GameObject ChickenFeatherExplosion;
     [SerializeField] private GameObject HenFeatherExplosion;
     [SerializeField] private GameObject BabyChickFeatherExplosion;
     [SerializeField] private GameObject DummyFeatherExplosion;
     private int _mudpitsEntered = 0;
 
-    //SlowEffect code
+    
     public float SpeedModifier = 0;
     [SerializeField] private NewMonoBehaviourScript EffectsManager;
-    //mud effect
+    [Header("Mud Power")]
     [SerializeField] private float MudSlowPower = -30000;
     [SerializeField] private int MudSlowDuration = 30;
-    //stun effect
+    [Header("Stun Properties")]
     [SerializeField] private float StunPower = -30000;
     [SerializeField] private int StunDuration = 30;
     public bool WasStunned = false;
