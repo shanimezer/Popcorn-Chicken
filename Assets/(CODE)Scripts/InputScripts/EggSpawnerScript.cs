@@ -11,14 +11,18 @@ public class EggSpawnerScript : MonoBehaviour
     public int EggSpawnRateMin;
     public int EggSpawnRateMax;
 
-    [Header("location")]
+    [Header("Egg Spawn Location Range")]
     public GameObject AchorObject;
+
+    [Header("LevelManager (AnimalEnabler)")]
+    public GameObject LevelManager;
 
     [Header("Egg Stats")]
 
     public GameObject EggObject;
     [Header("Egg lifespan")]
-    public int EggLifeTime;
+    public int EggGrowingTime;
+    public int EggIdleTime;
     public int EggSweetSpotTime;
     [Header("Egg time reduction")]
     public float EggIdleValue;
@@ -59,12 +63,15 @@ public class EggSpawnerScript : MonoBehaviour
 
     private void SpawnEgg() 
     {
-        GameObject spawnedEgg = Instantiate<GameObject>(EggObject);
+        GameObject spawnedEgg = Instantiate<GameObject>(EggObject,LevelManager.transform);
         spawnedEgg.transform.position = GenerateEggLocation();
         EggObjectScript spawnedEggScript = spawnedEgg.GetComponentInChildren<EggObjectScript>();
+        //eggvalue
         spawnedEggScript.EggIdleValue = EggIdleValue;
         spawnedEggScript.EggSweetSpotValue = EggSweetSpotValue;
-        spawnedEggScript.EggLifeTime = EggLifeTime;
+        //lifespan
+        spawnedEggScript.EggGrowingTime = EggGrowingTime;
+        spawnedEggScript.EggIdleTime = EggIdleTime;
         spawnedEggScript.EggSweetSpotTime = EggSweetSpotTime;
         
     }

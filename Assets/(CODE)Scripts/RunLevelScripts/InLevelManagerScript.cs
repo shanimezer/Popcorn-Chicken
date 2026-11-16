@@ -75,6 +75,7 @@ public class InLevelManagerScript : MonoBehaviour
         //hides only the fox
         AnimalEnablerScript.SetElementsActive(true, true);
         IsLevelRunning = false;
+        EggSpawnerObject.SetActive(false);
     }
 
     public void LoseLevel()
@@ -83,6 +84,7 @@ public class InLevelManagerScript : MonoBehaviour
         TouchManagerObject.SetActive(false);
         LoseScreenObject.SetActive(true);
         IsLevelRunning = false;
+        EggSpawnerObject.SetActive(false);
     }
     public void AddLevelTime(float timeToAdd) 
     {

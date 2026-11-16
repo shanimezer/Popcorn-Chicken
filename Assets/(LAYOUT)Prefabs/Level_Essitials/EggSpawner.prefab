@@ -48,8 +48,10 @@ MonoBehaviour:
   EggSpawnRateMin: 50
   EggSpawnRateMax: 100
   AchorObject: {fileID: 5243676148779236522}
+  LevelManager: {fileID: 0}
   EggObject: {fileID: 5847148950321305536, guid: 5c6c2c91827cfb74386a07ef23459f88, type: 3}
-  EggLifeTime: 250
+  EggGrowingTime: 100
+  EggIdleTime: 200
   EggSweetSpotTime: 180
   EggIdleValue: -1
   EggSweetSpotValue: -2

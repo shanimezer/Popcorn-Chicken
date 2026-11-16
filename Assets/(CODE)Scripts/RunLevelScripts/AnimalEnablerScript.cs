@@ -30,7 +30,9 @@ public class AnimalEnablerScript : MonoBehaviour
                 case "Chicken":
                     SetChickenActive(Element, IsActive);
                     break;
-
+                case "Egg":
+                    SetEggActive(Element, IsActive);
+                    break;
             }
         }
     }
@@ -90,5 +92,21 @@ public class AnimalEnablerScript : MonoBehaviour
             Element.GetComponent<ExplosionForce>().enabled = IsActive;
         }
         Element.GetComponent<BoxCollider2D>().enabled = IsActive;
+    }
+
+    private void SetEggActive(UnityEngine.Transform Element, bool IsActive)
+    {
+        //Element.GetComponent<Animator>().enabled = IsActive;
+        Element.GetComponentInChildren<Animator>().enabled = IsActive;
+
+        EggObjectScript eggScript = Element.GetComponentInChildren<EggObjectScript>();
+        if (!eggScript.isGrowing)
+        {
+            Element.GetComponent<BoxCollider2D>().enabled = IsActive;
+        }
+        eggScript.enabled = IsActive;
+        
+
+        
     }
 }

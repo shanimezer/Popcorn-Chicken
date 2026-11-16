@@ -73,6 +73,8 @@ public class TimerScript : MonoBehaviour
 
         reduceTimeUIScript.text = $"{plusOrMinus}{Mathf.Abs(timeToDisplay)}s";
         
+        Animator timeAnimator = GetComponent<Animator>();
+        timeAnimator.PlayInFixedTime("TimeChanged", 0,0f);
     }
     
 }

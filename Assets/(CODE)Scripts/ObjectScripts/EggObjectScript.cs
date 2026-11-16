@@ -3,9 +3,11 @@ using UnityEngine;
 public class EggObjectScript : MonoBehaviour
 {
     private int _eggTick;
+    public bool isGrowing = true;
     private bool isIdle = true;
     [Header ("Egg lifespan")]
-    public int EggLifeTime;
+    public int EggGrowingTime;
+    public int EggIdleTime;
     public int EggSweetSpotTime;
     [Header("Egg time reduction")]
     private float _eggValue;
@@ -27,6 +29,14 @@ public class EggObjectScript : MonoBehaviour
 
         if (_eggTick <= 0) 
         {
+            if (isGrowing) 
+            {
+                _eggTick = EggIdleTime;
+                isGrowing = false;
+                GetComponent<Animator>().SetTrigger("Spawned");
+                GetComponentInParent<BoxCollider2D>().enabled = true;
+                return;
+            }
             if (isIdle) 
             {
                 isIdle = false;
@@ -48,10 +58,8 @@ public class EggObjectScript : MonoBehaviour
 
     public void ResetEggLifeSpan()
     {
-        _eggTick = EggLifeTime;
+        _eggTick = EggGrowingTime;
         _eggValue = EggIdleValue;
-        isIdle = true;
-        GetComponent<Animator>().SetBool("isIdle", true);
     }
 
     public float GetEggValue() 

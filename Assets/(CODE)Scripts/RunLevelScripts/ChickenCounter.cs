@@ -11,6 +11,14 @@ public class ChickenCounter : MonoBehaviour
 
     public GameObject LevelManager;
 
+    private int PreviousChickenNumber;
+
+    private void Start()
+    {
+        GameObject[] ChickenNumber = GameObject.FindGameObjectsWithTag("Chicken");
+        PreviousChickenNumber = ChickenNumber.Length;
+    }
+
     private void FixedUpdate()
     {
         if (GetChickenCount() < 1)
@@ -24,6 +32,7 @@ public class ChickenCounter : MonoBehaviour
     {
         GameObject[] ChickenNumber = GameObject.FindGameObjectsWithTag("Chicken");
         int CurrentChickenNumber = ChickenNumber.Length;
+        CheckIfChickenNumChanged(CurrentChickenNumber);
 
         ChickenCountDisplayNumber.text = $"{CurrentChickenNumber}";
 
@@ -41,9 +50,33 @@ public class ChickenCounter : MonoBehaviour
 
     private void TriggerLowChickenUI(bool IsUIActive) 
     {
-        GetComponentInChildren<Animator>().enabled = IsUIActive;
+        GetComponentInChildren<Animator>().SetBool("LastChicken", IsUIActive);
 
     
     }
 
+    private void TriggerChickenLossUI() 
+    {
+        GetComponentInChildren<Animator>().PlayInFixedTime("Lost Chicken",0,0f);
+    }
+
+    private void TriggerChickenGainUI()
+    {
+        GetComponentInChildren<Animator>().PlayInFixedTime("Gain Chicken", 0, 0f);
+    }
+
+    private void CheckIfChickenNumChanged(int CurrentChickenNumber) 
+    {
+        if (PreviousChickenNumber > CurrentChickenNumber)
+        {
+            TriggerChickenLossUI();
+            PreviousChickenNumber = CurrentChickenNumber;
+        }
+        else
+        if (PreviousChickenNumber < CurrentChickenNumber)
+        {
+            TriggerChickenGainUI();
+            PreviousChickenNumber = CurrentChickenNumber;
+        }
+    }
 }
