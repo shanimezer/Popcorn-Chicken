@@ -55,6 +55,7 @@ MonoBehaviour:
   EggSweetSpotTime: 180
   EggIdleValue: -1
   EggSweetSpotValue: -2
+  EggSweetSpotMoneyValue: 2
   DrawGizmos: 1
 --- !u!1 &5243676148779236522
 GameObject:

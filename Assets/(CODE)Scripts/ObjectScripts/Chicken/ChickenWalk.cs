@@ -97,7 +97,7 @@ public class ChickenWalk : MonoBehaviour
         {
             if (this.enabled)
             {
-                Debug.Log("restarting cycle");
+                //Debug.Log("restarting cycle");
                 _chickentimetick = delay/25;
                 IsWalking = !IsWalking;
             }

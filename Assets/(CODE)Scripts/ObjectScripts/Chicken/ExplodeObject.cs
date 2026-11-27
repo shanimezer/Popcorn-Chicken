@@ -12,7 +12,7 @@ public class ExplosionForce : MonoBehaviour
 
     public void Explode()
     { 
-        Debug.Log("🐔 BOOM");
+       //Debug.Log("🐔 BOOM");
        GameObject _exp = Instantiate(explosion, transform.position, transform.rotation);
         Destroy(_exp, 1.5f);
         

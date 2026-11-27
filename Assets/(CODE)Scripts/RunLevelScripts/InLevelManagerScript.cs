@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
-public class InLevelManagerScript : MonoBehaviour
+public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
 {
     private bool IsLevelRunning = false;
 
@@ -19,6 +19,8 @@ public class InLevelManagerScript : MonoBehaviour
     [Header("End Level Objects")]
     public GameObject LoseScreenObject;
     public GameObject WinScreenObject;
+
+    private bool IsLevelWon = false;
 
     private void Start()
     {
@@ -64,31 +66,63 @@ public class InLevelManagerScript : MonoBehaviour
             {
                 EggSpawnerObject.SetActive(IsActive);
             }
-            
         }
     }
 
     public void WinLevel()
     {
-        WinScreenObject.SetActive(true);
-        TouchManagerObject.SetActive(false);
-        //hides only the fox
-        AnimalEnablerScript.SetElementsActive(true, true);
-        IsLevelRunning = false;
-        EggSpawnerObject.SetActive(false);
+        EndLevel(true);
     }
 
     public void LoseLevel()
     {
-        PauseTimer(true);
-        TouchManagerObject.SetActive(false);
-        LoseScreenObject.SetActive(true);
-        IsLevelRunning = false;
-        EggSpawnerObject.SetActive(false);
+        EndLevel(false);
     }
     public void AddLevelTime(float timeToAdd) 
     {
         
         TimerObject.GetComponent<TimerScript>().AddLevelTime(timeToAdd);
     }
+
+    private void EndLevel(bool isLevelWon) 
+    {
+        PauseTimer(true);
+        TouchManagerObject.SetActive(false);
+        LoseScreenObject.SetActive(!isLevelWon);
+        WinScreenObject.SetActive(isLevelWon);
+        IsLevelRunning = false;
+        if (EggSpawnerObject != null)
+        {
+            EggSpawnerObject.SetActive(false);
+        }
+
+        //hides only the fox
+        if (isLevelWon) 
+        {
+            AnimalEnablerScript.SetElementsActive(true, true);
+        }
+
+        IsLevelWon = isLevelWon;
+        DataPersistenceManager.Instance.SaveGame();
+        
+    }
+
+    public void SaveData(GameData gamedata)
+    {
+        if (!IsLevelWon) 
+        {
+            return;
+        }
+
+        if (LevelNavigatorScript.CurrentLevel > gamedata.LevelsCompleted)
+        {
+            gamedata.LevelsCompleted = LevelNavigatorScript.CurrentLevel;
+        }
+    }
+
+    public void LoadData(GameData gamedata) 
+    {
+        return;
+    }
+
 }

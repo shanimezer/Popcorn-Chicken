@@ -52,8 +52,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChickenWalk
   WalkSpeed: 0.8
-  StopDurationRange: f4010000b0040000
-  WalkDurationRange: bc020000b0040000
+  StopDurationRange: f4010000b0040000i
+  WalkDurationRange: bc020000b0040000i
   IsWalking: 1
   animator: {fileID: 6752091153340376765}
   spriteRenderer: {fileID: 6777161705121571974}
@@ -73,10 +73,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExplosionForce
   ExplosionorceMulti: 23
   explosionRadius: 2.14
-  explosion: {fileID: 2219896251268688013, guid: bb94bbf2b5f85451899afdefa946db79, type: 3}
+  explosion: {fileID: 5484726745493770016, guid: b9641d6bf46493e44bdff09768fc5e53, type: 3}
   ShowRadius: 0
 --- !u!212 &6777161705121571974
 SpriteRenderer:
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -122,6 +123,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 2274795569823063983, guid: 748dab3e9c1d4a84fa5a420df3155ca8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -131,8 +133,8 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!50 &5915186703881684977
 Rigidbody2D:
   serializedVersion: 5
@@ -275,6 +277,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1472805371705942966
 SpriteRenderer:
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -320,6 +323,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -13
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   m_Color: {r: 0, g: 0, b: 0, a: 0.4392157}
   m_FlipX: 0
@@ -329,5 +333,5 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []

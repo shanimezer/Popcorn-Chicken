@@ -13,7 +13,10 @@ public class EggObjectScript : MonoBehaviour
     private float _eggValue;
     public float EggIdleValue;
     public float EggSweetSpotValue;
-
+    public GameObject EggParticleObject;
+    [Header("Econmy values")]
+    public int eggMoneyValue = 1;
+    public int eggSweetSpotMoneyValue = 2;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
@@ -43,6 +46,7 @@ public class EggObjectScript : MonoBehaviour
                 GetComponent<Animator>().SetBool("isIdle", false);
                 _eggTick = EggSweetSpotTime;
                 _eggValue = EggSweetSpotValue;
+                eggMoneyValue = eggSweetSpotMoneyValue;
                 return;
             }
             else 
@@ -66,5 +70,4 @@ public class EggObjectScript : MonoBehaviour
     {
         return _eggValue;
     }
-
 }

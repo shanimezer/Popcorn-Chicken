@@ -8,7 +8,7 @@ public class LevelNavigatorScript : MonoBehaviour
 {
     //public static LevelNavigatorScript instance;
 
-    private static int _currentLevel = 0;
+    public static int CurrentLevel = 0;
     public string MainMenuSceneName;
     public List<string> LevelNameList = new List<string>();
 
@@ -31,10 +31,10 @@ public class LevelNavigatorScript : MonoBehaviour
 
         if (levelIndex < LevelNameList.Count)
         {
-            _currentLevel = levelIndex;
+            CurrentLevel = levelIndex;
             SoundManager.instance.PlaySound2D("Button");
             MusicManager.instance.StopMusic();
-            SceneManager.LoadScene(LevelNameList[_currentLevel]);
+            SceneManager.LoadScene(LevelNameList[CurrentLevel]);
         }
         else
         {
@@ -44,13 +44,13 @@ public class LevelNavigatorScript : MonoBehaviour
 
     public void LoadNextLevel()
     {
-        int nextLevelIndex = _currentLevel + 1;
+        int nextLevelIndex = CurrentLevel + 1;
         if (nextLevelIndex < LevelNameList.Count)
         {
-            _currentLevel++;
+            CurrentLevel++;
             SoundManager.instance.PlaySound2D("Button");
             MusicManager.instance.StopMusic();
-            SceneManager.LoadScene(LevelNameList[_currentLevel]);
+            SceneManager.LoadScene(LevelNameList[CurrentLevel]);
 
         }
         else

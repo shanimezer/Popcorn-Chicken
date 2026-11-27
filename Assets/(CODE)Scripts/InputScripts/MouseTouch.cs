@@ -25,14 +25,12 @@ public class MouseTouch : MonoBehaviour
     private int TapableLayerMask = 7;
     [SerializeField] private Camera mainCamera;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         //because masks are in bits then you have to convert it to a bit
         TapableLayerMask = 1 << TapableLayerMask;
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (Input.GetMouseButtonDown(0)) 
@@ -57,8 +55,15 @@ public class MouseTouch : MonoBehaviour
         {
             Debug.Log($"Chicken hit{hit.transform.position}");
             //this play sound should probably go to the chickens
-            //SoundManager.instance.PlaySound2D("ChickenSound");
-            hit.GetComponent<ExplosionForce>().Explode();
+            
+            ExplosionForce explodeCode = hit.GetComponent<ExplosionForce>();
+
+            if (explodeCode != null) 
+            {
+                SoundManager.instance.PlaySound2D("ChickenSound");
+                explodeCode.Explode();
+            }
+            
             return;
         }
 
@@ -71,13 +76,14 @@ public class MouseTouch : MonoBehaviour
 
         if (hit != null && hit.CompareTag("Egg"))
         {
-            Debug.Log("egg hit");
+            //Debug.Log("egg hit");
             //the event needs to get the egg value and send it to the level manager
             EggObjectScript eggscript = hit.GetComponentInChildren<EggObjectScript>();
             
             float value = eggscript.GetEggValue();
             ReduceLevelTime.Invoke(value);
             Destroy(hit.gameObject);
+            IncrementEggsCollected(eggscript.eggMoneyValue);
             return;
         }
     }
@@ -91,5 +97,15 @@ public class MouseTouch : MonoBehaviour
             Gizmos.DrawWireSphere(mousePos, CircleCastRadius);
         }
         
+    }
+
+    private void IncrementEggsCollected(int eggMoneyValue) 
+    {
+
+        DataCollectorScript DataCollectorScript = FindAnyObjectByType<DataCollectorScript>();
+        if(DataCollectorScript != null)
+        {
+            DataCollectorScript.EggsCollected += eggMoneyValue;
+        }
     }
 }

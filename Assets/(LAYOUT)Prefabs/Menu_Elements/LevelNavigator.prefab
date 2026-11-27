@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5492158000796855149}
   - component: {fileID: 4887501488217743836}
+  - component: {fileID: 2300870962781233139}
   m_Layer: 0
   m_Name: LevelNavigator
   m_TagString: Untagged
@@ -59,3 +60,17 @@ MonoBehaviour:
   - Level9Hen
   - Level10
   - Level11End
+--- !u!114 &2300870962781233139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3064368839180742715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8efa9c4c00ff1824fb4216f27e9655bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DataCollectorScript
+  EggsCollected: 0
+  LevelsCompleted: 0

@@ -104,7 +104,7 @@ public class Fox : MonoBehaviour, IDamagable
     {
         if (_freezeTimer > 0)
         {
-            Debug.Log("freezing");
+            //Debug.Log("freezing");
             _freezeTimer -= Time.deltaTime;
 
             return;
@@ -235,7 +235,7 @@ public class Fox : MonoBehaviour, IDamagable
             return;
         }
 
-        Debug.Log("stunning fox");
+        //Debug.Log("stunning fox");
         EffectsManager.AddEffect("StunFox", StunDuration, StunPower);
         ParticleSystem stunParticleSystem = SetParticleActive("FoxStun", true);
         var main = stunParticleSystem.main;
@@ -247,7 +247,7 @@ public class Fox : MonoBehaviour, IDamagable
     {
         //load animation
         StopMoving(ChewingDuration);
-        Debug.Log("Eat");
+        //Debug.Log("Eat");
         SoundManager.instance.PlaySound2D("FoxEat");
     }
 

@@ -1,6 +1,7 @@
 using System.CodeDom.Compiler;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 //using Unity.Mathematics;
 
 
@@ -27,6 +28,8 @@ public class EggSpawnerScript : MonoBehaviour
     [Header("Egg time reduction")]
     public float EggIdleValue;
     public float EggSweetSpotValue;
+    [Header("Egg time reduction")]
+    public int EggSweetSpotMoneyValue = 2;
 
     [Header ("Gizmos")]
     public bool DrawGizmos;
@@ -73,7 +76,10 @@ public class EggSpawnerScript : MonoBehaviour
         spawnedEggScript.EggGrowingTime = EggGrowingTime;
         spawnedEggScript.EggIdleTime = EggIdleTime;
         spawnedEggScript.EggSweetSpotTime = EggSweetSpotTime;
-        
+        //economy
+        spawnedEggScript.eggMoneyValue = 1;
+        spawnedEggScript.eggSweetSpotMoneyValue = EggSweetSpotMoneyValue;
+
     }
 
     private void OnDrawGizmos()
