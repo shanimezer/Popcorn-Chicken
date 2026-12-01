@@ -14,7 +14,7 @@ public class ExplosionForce : MonoBehaviour
     { 
        //Debug.Log("🐔 BOOM");
        GameObject _exp = Instantiate(explosion, transform.position, transform.rotation);
-        Destroy(_exp, 1.5f);
+        //Destroy(_exp, 1.5f);
         
         inExplosionRadius = Physics2D.OverlapCircleAll(transform.position, explosionRadius);
         foreach (Collider2D o in inExplosionRadius)

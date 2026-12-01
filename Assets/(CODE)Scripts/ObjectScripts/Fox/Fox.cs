@@ -225,7 +225,7 @@ public class Fox : MonoBehaviour, IDamagable
             
         
         GameObject _exp = Instantiate(featherType, position, rotaion);
-        Destroy(_exp, 1.5f);
+        //Destroy(_exp, 1.5f);
     }
 
     public void StunFox() 

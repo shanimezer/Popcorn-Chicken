@@ -1,7 +1,10 @@
+using Unity.Mathematics;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.XR;
+using UnityEngine.UIElements;
 
 public class MouseTouch : MonoBehaviour
 {
@@ -21,9 +24,13 @@ public class MouseTouch : MonoBehaviour
     public UnityEvent<float> ReduceLevelTime;
 
 
+    [Header("Layer Mask")]
     //private int TapableLayerMaskNumber = 7;
     private int TapableLayerMask = 7;
     [SerializeField] private Camera mainCamera;
+
+    [Header("Egg Particles")]
+    [SerializeField] private GameObject EggParticle;
 
     void Start()
     {
@@ -82,6 +89,7 @@ public class MouseTouch : MonoBehaviour
             
             float value = eggscript.GetEggValue();
             ReduceLevelTime.Invoke(value);
+            SpawnEggParticle(hit.transform.position);
             Destroy(hit.gameObject);
             IncrementEggsCollected(eggscript.eggMoneyValue);
             return;
@@ -107,5 +115,11 @@ public class MouseTouch : MonoBehaviour
         {
             DataCollectorScript.EggsCollected += eggMoneyValue;
         }
+    }
+
+    private void SpawnEggParticle(Vector3 eggLocation) 
+    {
+        quaternion eggRotation = new quaternion();
+        Instantiate(EggParticle,eggLocation,eggRotation);
     }
 }
