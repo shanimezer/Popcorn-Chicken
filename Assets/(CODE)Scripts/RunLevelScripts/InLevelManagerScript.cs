@@ -62,6 +62,7 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
             PauseTimer(IsPaused);
             TouchManagerObject.SetActive(IsActive);
             AnimalEnablerScript.SetElementsActive(IsActive);
+            //consider adding chicken counter here
             if (EggSpawnerObject != null) 
             {
                 EggSpawnerObject.SetActive(IsActive);
@@ -76,6 +77,19 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
 
     public void LoseLevel()
     {
+        WaveManger waveManager = GetComponent<WaveManger>();
+        if(waveManager != null) 
+        {
+            if (waveManager.SetUpNewWave()) 
+            {
+                PauseGame(true);
+                IsLevelRunning = false;
+                Transform startButton = GameObject.FindGameObjectWithTag("StartButton").transform.GetChild(0);
+                startButton.gameObject.SetActive(true);
+                return;
+            }
+        }
+
         EndLevel(false);
     }
     public void AddLevelTime(float timeToAdd) 

@@ -25,7 +25,7 @@ public class ChickenCounter : MonoBehaviour
         {
             Debug.Log("You have lost all your chickens :(");
             LevelManager.GetComponent<InLevelManagerScript>().LoseLevel();
-            this.enabled = false;
+            //this.enabled = false;
         }
     }
     public int GetChickenCount()

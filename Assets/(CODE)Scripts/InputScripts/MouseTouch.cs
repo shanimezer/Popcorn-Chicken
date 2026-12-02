@@ -94,6 +94,21 @@ public class MouseTouch : MonoBehaviour
             IncrementEggsCollected(eggscript.eggMoneyValue);
             return;
         }
+        if (hit != null && hit.CompareTag("Dummy"))
+        {
+            
+            Debug.Log($"Dummy hit{hit.transform.position}");
+
+            ExplosionForce explodeCode = hit.GetComponent<ExplosionForce>();
+
+            if (explodeCode != null)
+            {
+                SoundManager.instance.PlaySound2D("ChickenSound");
+                explodeCode.Explode();
+            }
+
+            return;
+        }
     }
 
     public void OnDrawGizmos()

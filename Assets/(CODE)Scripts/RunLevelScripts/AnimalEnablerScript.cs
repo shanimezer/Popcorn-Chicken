@@ -33,6 +33,9 @@ public class AnimalEnablerScript : MonoBehaviour
                 case "Egg":
                     SetEggActive(Element, IsActive);
                     break;
+                case "Dummy":
+                    SetDummyActive(Element, IsActive);
+                    break;
             }
         }
     }
@@ -108,5 +111,15 @@ public class AnimalEnablerScript : MonoBehaviour
         
 
         
+    }
+
+    private void SetDummyActive(UnityEngine.Transform Element, bool IsActive)
+    {
+        //Element.GetComponent<Animator>().enabled = IsActive;
+        if (Element.GetComponent<ExplosionForce>() != null)
+        {
+            Element.GetComponent<ExplosionForce>().enabled = IsActive;
+        }
+        Element.GetComponent<BoxCollider2D>().enabled = IsActive;
     }
 }
