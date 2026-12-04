@@ -33,7 +33,7 @@ public class Fox : MonoBehaviour, IDamagable
 
     
     public float SpeedModifier = 0;
-    [SerializeField] private NewMonoBehaviourScript EffectsManager;
+    [SerializeField] private FoxEffectsManager EffectsManager;
     [Header("Mud Power")]
     [SerializeField] private float MudSlowPower = -30000;
     [SerializeField] private int MudSlowDuration = 30;
@@ -41,11 +41,16 @@ public class Fox : MonoBehaviour, IDamagable
     [SerializeField] private float StunPower = -30000;
     [SerializeField] private int StunDuration = 30;
     public bool WasStunned = false;
+    private bool isStunned = false;
+    //private float WhiledStunnedFriction = 3f;
+    //private float StoredFriction;
+
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
+        //StoredFriction = rb.linearDamping;
     }
     void FixedUpdate()
     {
@@ -136,10 +141,10 @@ public class Fox : MonoBehaviour, IDamagable
 
     public void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log("Collision with " + other.gameObject.tag);
+        Debug.Log("Collision with" + other.gameObject.tag);
         if (other.gameObject.CompareTag("Chicken") || other.gameObject.CompareTag("Dummy"))
         {
-            if (animator.GetBool("IsWalking"))
+            if (animator.GetBool("IsWalking") && !isStunned)
             {
                 target = null;
                 CreateFeatherExplosion(transform.position, transform.rotation, other.gameObject);
@@ -158,6 +163,13 @@ public class Fox : MonoBehaviour, IDamagable
 
         }
     }
+    /*
+    public void OnTriggerStay2D()
+    {
+       
+    }
+    */
+
     public void OnTriggerExit2D(Collider2D other)
     {
         if (other.gameObject.CompareTag("Mud"))
@@ -172,6 +184,7 @@ public class Fox : MonoBehaviour, IDamagable
             
         }
     }
+
 
     private ParticleSystem SetParticleActive(string ParticleTag, bool SetActive) 
     {
@@ -236,12 +249,37 @@ public class Fox : MonoBehaviour, IDamagable
         }
 
         //Debug.Log("stunning fox");
+        //main effect
         EffectsManager.AddEffect("StunFox", StunDuration, StunPower);
+        WasStunned = true;
+        SetFoxToStunnedMode(true);
+
+
+
+        //stun visual audio 
         ParticleSystem stunParticleSystem = SetParticleActive("FoxStun", true);
         var main = stunParticleSystem.main;
         main.startLifetime = StunDuration/50;
-        WasStunned = true;
+        SetParticleActive("FoxStunIndicator", false);
         SoundManager.instance.PlaySound2D("Zbang");
+    }
+    public void SetFoxToStunnedMode(bool isStunning)
+    {
+
+        isStunned = isStunning;
+        GetComponent<CircleCollider2D>().enabled = !isStunning;
+        GetComponent<Animator>().SetTrigger("StunTrigger");
+
+        /*
+        if (isStunning) 
+        {
+            rb.linearDamping = WhiledStunnedFriction;
+        }
+        else 
+        {
+            rb.linearDamping = StoredFriction;
+        }
+        */
     }
     private void Eat()
     {
@@ -250,17 +288,17 @@ public class Fox : MonoBehaviour, IDamagable
         //Debug.Log("Eat");
         SoundManager.instance.PlaySound2D("FoxEat");
     }
-
     public void TakeExplosionForce(int amount)
     {
         _freezeTimer = ExplosionStunDuration;
     }
-
     public void StopMoving(float duration)
     {
         _freezeTimer = duration;
         animator.SetBool("IsWalking", false);
     }
+
+    
 
     public void Die()
     {

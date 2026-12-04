@@ -16,11 +16,12 @@ public class ChickenSpawner : MonoBehaviour
     public GameObject SpawnParticles;
     public GameObject ChickenChar;
 
-    public GameObject ChickenEnabler; 
+    //public GameObject ChickenEnabler; 
 
     private GameObject SpawnChicken(int InitialChickenCount)
     {
-        return Instantiate(ChickenChar, ChickenEnabler.transform);
+        AnimalEnablerScript animalEnabler = FindAnyObjectByType<AnimalEnablerScript>();
+        return Instantiate(ChickenChar, animalEnabler.gameObject.transform);
     }
 
     public void SpawnBatch()

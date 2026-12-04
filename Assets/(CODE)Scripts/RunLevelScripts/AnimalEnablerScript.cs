@@ -10,7 +10,7 @@ public class AnimalEnablerScript : MonoBehaviour
 
     public void SetElementsActive(bool IsActive, bool DoHideFoxes = false)
     {
-        Debug.Log("enabling foxes");
+        Debug.Log("Enabling Elements");
         for (int i = 0; i < transform.childCount; i++)
         {
             UnityEngine.Transform Element = transform.GetChild(i);
@@ -36,6 +36,9 @@ public class AnimalEnablerScript : MonoBehaviour
                 case "Dummy":
                     SetDummyActive(Element, IsActive);
                     break;
+                case "Spawner":
+                    SetSpawnerActive(Element, IsActive);
+                    break;
             }
         }
     }
@@ -46,7 +49,7 @@ public class AnimalEnablerScript : MonoBehaviour
         Element.GetComponent<Fox>().enabled = IsActive;
         Element.GetComponent<CircleCollider2D>().enabled = IsActive;
         //ObjectEffectSctipt
-        Element.GetComponent<NewMonoBehaviourScript>().enabled = IsActive;
+        Element.GetComponent<FoxEffectsManager>().enabled = IsActive;
         PauseStunParticleEffect(Element, !IsActive);
         //hide fox stun indicator
         UnityEngine.Transform FoxStunIndicator = GetParticleEffectObjectByTag(Element, "FoxStunIndicator");
@@ -121,5 +124,14 @@ public class AnimalEnablerScript : MonoBehaviour
             Element.GetComponent<ExplosionForce>().enabled = IsActive;
         }
         Element.GetComponent<BoxCollider2D>().enabled = IsActive;
+    }
+
+    private void SetSpawnerActive(UnityEngine.Transform Element, bool IsActive)
+    {
+        
+        if (Element.GetComponent<ChickenSpawner>() != null)
+        {
+            Element.GetComponent<ChickenSpawner>().enabled = IsActive;
+        }
     }
 }

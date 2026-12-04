@@ -9,39 +9,39 @@ EditorBuildSettings:
     path: Assets/(LAYOUT)Scenes/MainMenu.unity
     guid: a9703fc657296412d9e7fd4d3dd5db37
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/TutorialLevel0.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/TutorialLevel0.unity
     guid: 8820081764b82c443bb20c733169c282
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level1.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level1.unity
     guid: 4ce201ff37ed2d24eb1db222ca2e77f8
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level2.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level2.unity
     guid: 62b915c8dea42d74eb84f20862087831
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level3Dummy.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level3Dummy.unity
     guid: 6d327610cb4184e47a84a1dc909ef334
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level4.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level4.unity
     guid: 674acfba24049ac47b5c6e0772dd15ec
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level5Mud.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level5Mud.unity
     guid: bf0e21668332c3c458bdac5ca55cc981
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level6Coop.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level6Coop.unity
     guid: 9da6c017b0c4e504792b71f2d8289aa2
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level7FoxStun.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level7FoxStun.unity
     guid: 89d260c77bd37fc49ac800d423f05be7
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level10.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level10.unity
     guid: d38e1ad95454db84b8cc462877b547c3
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level9Hen.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level9Hen.unity
     guid: 38b8e6eb796bfc24d960a1a486ac218b
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level8.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level8.unity
     guid: 48ae36097bb68da45b6c35c96caa3ef1
   - enabled: 1
-    path: Assets/(LAYOUT)Scenes/Levels(New)/Level11End.unity
+    path: Assets/(LAYOUT)Scenes/Levels(before Egg)/Level11End.unity
     guid: 16685a75f85d5114da6f8330b157e850
   m_configObjects: {}

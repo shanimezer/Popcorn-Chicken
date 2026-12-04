@@ -76,24 +76,27 @@ public class MouseTouch : MonoBehaviour
 
         if (hit != null && hit.CompareTag("Spawner"))
         {
-            //SoundManager.instance.PlaySound2D("ChickenSound");
-            hit.GetComponent<ChickenSpawner>().SpawnBatch();
+            ChickenSpawner spawnerScript = hit.GetComponent<ChickenSpawner>();
+            if (spawnerScript != null && spawnerScript.isActiveAndEnabled) 
+            {
+                SoundManager.instance.PlaySound2D("ChickenSound");
+                spawnerScript.SpawnBatch();
+            }
+                
             return;
         }
 
-        if (hit != null && hit.CompareTag("Egg"))
+        if (hit != null && hit.CompareTag("fox"))
         {
-            //Debug.Log("egg hit");
-            //the event needs to get the egg value and send it to the level manager
-            EggObjectScript eggscript = hit.GetComponentInChildren<EggObjectScript>();
+            Fox foxScript = hit.GetComponent<Fox>();
+            if (foxScript != null && foxScript.isActiveAndEnabled)
+            {
+                foxScript.StunFox();
+            }
             
-            float value = eggscript.GetEggValue();
-            ReduceLevelTime.Invoke(value);
-            SpawnEggParticle(hit.transform.position);
-            Destroy(hit.gameObject);
-            IncrementEggsCollected(eggscript.eggMoneyValue);
             return;
         }
+
         if (hit != null && hit.CompareTag("Dummy"))
         {
             
@@ -107,6 +110,23 @@ public class MouseTouch : MonoBehaviour
                 explodeCode.Explode();
             }
 
+            return;
+        }
+
+        if (hit != null && hit.CompareTag("Egg"))
+        {
+            //Debug.Log("egg hit");
+            //the event needs to get the egg value and send it to the level manager
+            EggObjectScript eggscript = hit.GetComponentInChildren<EggObjectScript>();
+            if (eggscript != null && eggscript.isActiveAndEnabled) 
+            {
+                float value = eggscript.GetEggValue();
+                ReduceLevelTime.Invoke(value);
+                SpawnEggParticle(hit.transform.position);
+                Destroy(hit.gameObject);
+                IncrementEggsCollected(eggscript.eggMoneyValue);
+            }
+            
             return;
         }
     }

@@ -34,6 +34,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4228601445884837601
 SpriteRenderer:
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -79,6 +80,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -13
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   m_Color: {r: 0, g: 0, b: 0, a: 0.4392157}
   m_FlipX: 0
@@ -88,8 +90,8 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!1 &7008050790239641214
 GameObject:
   m_ObjectHideFlags: 0
@@ -105,7 +107,7 @@ GameObject:
   - component: {fileID: 6790859918331155522}
   - component: {fileID: 4801086079336830885}
   - component: {fileID: 2820699727306232023}
-  - component: {fileID: 4691704683429569938}
+  - component: {fileID: 902842196080966307}
   m_Layer: 7
   m_Name: Fox
   m_TagString: fox
@@ -134,6 +136,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2517916579688826631
 SpriteRenderer:
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -179,6 +182,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 10
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 1704063600090276758, guid: 5543f23741f7f174fa7990db5ca5ba89, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -188,8 +192,8 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!114 &1375993172341153
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -214,10 +218,10 @@ MonoBehaviour:
   BabyChickFeatherExplosion: {fileID: 7869001039259587711, guid: 48fe458ce6738c6448a1a8cf65f4cd0b, type: 3}
   DummyFeatherExplosion: {fileID: 6771959979322035999, guid: 6a14a0e312f9d1d46addc7a82a46e396, type: 3}
   SpeedModifier: 0
-  EffectsManager: {fileID: 4691704683429569938}
+  EffectsManager: {fileID: 902842196080966307}
   MudSlowPower: -0.7
   MudSlowDuration: 100000
-  StunPower: -0.6
+  StunPower: -1
   StunDuration: 200
   WasStunned: 0
 --- !u!50 &5325107745765306371
@@ -321,7 +325,7 @@ BoxCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -351,18 +355,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.1, y: 0.1}
   m_EdgeRadius: 0.13
---- !u!114 &4691704683429569938
+--- !u!114 &902842196080966307
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7008050790239641214}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f9434fd753e76ee40861a9c18f745921, type: 3}
+  m_Script: {fileID: 11500000, guid: 2eef1374c5ada214c8a345b123ba6fd3, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  m_EditorClassIdentifier: Assembly-CSharp::FoxEffectsManager
   FoxScript: {fileID: 1375993172341153}
 --- !u!1001 &7664725041058206221
 PrefabInstance:
