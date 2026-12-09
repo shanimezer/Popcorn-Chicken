@@ -111,5 +111,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExplosionForce
   ExplosionorceMulti: 23
   explosionRadius: 2.14
-  explosion: {fileID: 5484726745493770016, guid: b9641d6bf46493e44bdff09768fc5e53, type: 3}
+  explosion: {fileID: 5484726745493770016, guid: 3f217e124923fb04a9aa61e8abda792b, type: 3}
   ShowRadius: 0

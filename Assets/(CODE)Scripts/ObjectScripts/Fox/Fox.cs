@@ -8,7 +8,7 @@ public class Fox : MonoBehaviour, IDamagable
 {
     public int health { get; set; }
     [SerializeField] private Rigidbody2D rb;
-
+    [SerializeField] private CircleCollider2D EatHitCircle;
 
     [SerializeField] private GameObject target;
     private GameObject[] _chickenTargets;
@@ -21,7 +21,7 @@ public class Fox : MonoBehaviour, IDamagable
     [SerializeField] private float ExplosionStunDuration = 0.5f;
 
     [Header("Animation")]
-    public Animator animator;
+    [SerializeField] private Animator animator;
     public SpriteRenderer spriteRenderer;
 
     [Header("Particles")]
@@ -49,6 +49,8 @@ public class Fox : MonoBehaviour, IDamagable
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        EatHitCircle = GetComponent<CircleCollider2D>();
+        animator = GetComponent<Animator>();
         // _chickens = GameObject.FindGameObjectsWithTag("Chicken");
         //StoredFriction = rb.linearDamping;
     }
@@ -115,14 +117,18 @@ public class Fox : MonoBehaviour, IDamagable
             return;
         }
 
-        float cappedSpeedModifier = Mathf.Clamp(SpeedModifier, -speed,100f);
-        
+        float cappedSpeedModifier = Mathf.Clamp(SpeedModifier, -speed, 100f);
+
         Rigidbody2D targetRb = target.GetComponent<Rigidbody2D>();
         Vector3 pos = Vector3.MoveTowards(rb.position, targetRb.position, (speed + cappedSpeedModifier) * Time.deltaTime);
         rb.MovePosition(pos);
 
 
-        GetComponent<CircleCollider2D>().enabled = true;
+        if (!EatHitCircle.enabled && !isStunned) 
+        {
+            EatHitCircle.enabled = true;
+        }
+        
         animator.SetBool("IsWalking", true);
         FlipSpriteToDirection(pos);
     }
@@ -144,13 +150,13 @@ public class Fox : MonoBehaviour, IDamagable
         Debug.Log("Collision with" + other.gameObject.tag);
         if (other.gameObject.CompareTag("Chicken") || other.gameObject.CompareTag("Dummy"))
         {
-            if (animator.GetBool("IsWalking") && !isStunned)
+            if (animator.GetBool("IsWalking"))
             {
                 target = null;
                 CreateFeatherExplosion(transform.position, transform.rotation, other.gameObject);
                 Destroy(other.gameObject);
                 Eat();
-                GetComponent<CircleCollider2D>().enabled = false;
+                EatHitCircle.enabled = false;
             }
 
         }
@@ -267,8 +273,8 @@ public class Fox : MonoBehaviour, IDamagable
     {
 
         isStunned = isStunning;
-        GetComponent<CircleCollider2D>().enabled = !isStunning;
-        GetComponent<Animator>().SetTrigger("StunTrigger");
+        EatHitCircle.enabled = !isStunning;
+        animator.SetTrigger("StunTrigger");
 
         /*
         if (isStunning) 

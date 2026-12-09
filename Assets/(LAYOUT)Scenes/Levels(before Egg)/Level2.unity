@@ -1077,18 +1077,6 @@ PrefabInstance:
       value: Baby chick (2)
       objectReference: {fileID: 0}
     - target: {fileID: 3109335337659142617, guid: 25fca23f1104e4c4db7e180a0eaaeca6, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 3.7199998
-      objectReference: {fileID: 0}
-    - target: {fileID: 3109335337659142617, guid: 25fca23f1104e4c4db7e180a0eaaeca6, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 3.7199998
-      objectReference: {fileID: 0}
-    - target: {fileID: 3109335337659142617, guid: 25fca23f1104e4c4db7e180a0eaaeca6, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 3.7199998
-      objectReference: {fileID: 0}
-    - target: {fileID: 3109335337659142617, guid: 25fca23f1104e4c4db7e180a0eaaeca6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.6
       objectReference: {fileID: 0}

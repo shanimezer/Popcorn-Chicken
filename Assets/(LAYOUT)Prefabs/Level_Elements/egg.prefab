@@ -145,6 +145,8 @@ MonoBehaviour:
   EggIdleValue: 10
   EggSweetSpotValue: -2
   EggParticleObject: {fileID: 883620489116783262, guid: b8adf8f6dd1fb2c4da4313f07f84d835, type: 3}
+  eggMoneyValue: 1
+  eggSweetSpotMoneyValue: 2
 --- !u!95 &604316231913773996
 Animator:
   serializedVersion: 7
@@ -253,9 +255,9 @@ Transform:
   m_GameObject: {fileID: 5847148950321305536}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.14724, y: 3.634, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: -0.14724, y: 3.5983, z: 0}
+  m_LocalScale: {x: 1.4, y: 1.4, z: 1.4}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7488424558373558489}
   - {fileID: 112318033203589987}
