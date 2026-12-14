@@ -14,6 +14,7 @@ public class ExplosionForce : MonoBehaviour
     { 
        //Debug.Log("🐔 BOOM");
        GameObject _exp = Instantiate(explosion, transform.position, transform.rotation);
+        TimeScaleModifierScript.TriggerTimeSlow();
         //Destroy(_exp, 1.5f);
         
         inExplosionRadius = Physics2D.OverlapCircleAll(transform.position, explosionRadius);
@@ -46,4 +47,6 @@ public class ExplosionForce : MonoBehaviour
             Gizmos.DrawWireSphere(transform.position, explosionRadius);
         }
     }
+
+    
 }

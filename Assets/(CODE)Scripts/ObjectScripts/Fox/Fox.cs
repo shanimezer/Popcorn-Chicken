@@ -259,7 +259,7 @@ public class Fox : MonoBehaviour, IDamagable
         EffectsManager.AddEffect("StunFox", StunDuration, StunPower);
         WasStunned = true;
         SetFoxToStunnedMode(true);
-
+        
 
 
         //stun visual audio 

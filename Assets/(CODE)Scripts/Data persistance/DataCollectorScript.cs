@@ -7,7 +7,15 @@ public class DataCollectorScript : MonoBehaviour, IDataPersistenceManager
 
     private void Start()
     {
-        DataPersistenceManager.Instance.StartInNewScene();
+        if (DataPersistenceManager.Instance != null)
+        {
+            DataPersistenceManager.Instance.StartInNewScene();
+        }
+        else 
+        {
+            Debug.Log("Running Test Level, No DataPersistence");
+        }
+        
     }
 
     public void SaveData(GameData gamedata)

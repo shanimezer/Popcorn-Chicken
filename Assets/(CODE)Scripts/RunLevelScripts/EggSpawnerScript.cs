@@ -15,8 +15,7 @@ public class EggSpawnerScript : MonoBehaviour
     [Header("Egg Spawn Location Range")]
     public GameObject AchorObject;
 
-    [Header("LevelManager (AnimalEnabler)")]
-    public GameObject LevelManager;
+    private GameObject LevelManager;
 
     [Header("Egg Stats")]
 
@@ -39,6 +38,8 @@ public class EggSpawnerScript : MonoBehaviour
     {
         _eggTick = EggSpawnRateMax;
         int rngnum = UnityEngine.Random.Range(EggSpawnRateMin, EggSpawnRateMax);
+
+        LevelManager = FindAnyObjectByType<InLevelManagerScript>().gameObject;
 
         
     }

@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -36,6 +37,7 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
         });
 
         reduceTimeEvent.ReduceLevelTime.AddListener(AddLevelTime);
+
     }
 
     private void SetTimerTime()
@@ -117,7 +119,15 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
         }
 
         IsLevelWon = isLevelWon;
-        DataPersistenceManager.Instance.SaveGame();
+        if (DataPersistenceManager.Instance != null) 
+        {
+            DataPersistenceManager.Instance.SaveGame();
+        }
+        else 
+        {
+            Debug.Log("Running in test mode, Saving disabled");
+        }
+        
         
     }
 

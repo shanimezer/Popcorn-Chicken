@@ -81,4 +81,4 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   mainCamera: {fileID: 0}
-  EggParticle: {fileID: 883620489116783262, guid: b8adf8f6dd1fb2c4da4313f07f84d835, type: 3}
+  EggParticle: {fileID: 8573684866026304275, guid: dca97685b47697f4f8acab84b98bc175, type: 3}
