@@ -1,0 +1,666 @@
+fileFormatVersion: 2
+guid: c2074febdb1530f4195bc5f6e053a89a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5310265738657011768
+    second: more particles and floor decals_0
+  - first:
+      213: -3874606032988224349
+    second: more particles and floor decals_1
+  - first:
+      213: 7703973162402441680
+    second: more particles and floor decals_2
+  - first:
+      213: 1499777637720835271
+    second: more particles and floor decals_3
+  - first:
+      213: -3293183387846975756
+    second: more particles and floor decals_4
+  - first:
+      213: -6116630169000738526
+    second: more particles and floor decals_5
+  - first:
+      213: 5041138230643721122
+    second: more particles and floor decals_6
+  - first:
+      213: -470949788896983431
+    second: more particles and floor decals_7
+  - first:
+      213: -7137302499476575816
+    second: more particles and floor decals_8
+  - first:
+      213: 6201540355047760798
+    second: more particles and floor decals_9
+  - first:
+      213: 4736977134268276261
+    second: more particles and floor decals_10
+  - first:
+      213: -1681014796052605956
+    second: more particles and floor decals_11
+  - first:
+      213: 7856186165729504568
+    second: more particles and floor decals_12
+  - first:
+      213: -8257771984592372159
+    second: more particles and floor decals_13
+  - first:
+      213: 5750261290407212567
+    second: more particles and floor decals_14
+  - first:
+      213: 2334248202854153777
+    second: more particles and floor decals_15
+  - first:
+      213: -6932068213910627412
+    second: more particles and floor decals_16
+  - first:
+      213: 3832131226594334440
+    second: more particles and floor decals_17
+  - first:
+      213: 6169334938129400263
+    second: more particles and floor decals_18
+  - first:
+      213: 9135234593505672256
+    second: more particles and floor decals_19
+  - first:
+      213: -6182910256516879085
+    second: more particles and floor decals_20
+  - first:
+      213: 5007762617643525199
+    second: more particles and floor decals_21
+  - first:
+      213: 7744860568831007604
+    second: more particles and floor decals_22
+  - first:
+      213: 6534188989050560725
+    second: more particles and floor decals_23
+  - first:
+      213: -3884192991413935123
+    second: more particles and floor decals_24
+  - first:
+      213: 4301913700149443631
+    second: more particles and floor decals_25
+  - first:
+      213: -3284110318884817565
+    second: more particles and floor decals_26
+  - first:
+      213: -1527608718106303252
+    second: more particles and floor decals_27
+  - first:
+      213: 4296124497945614568
+    second: more particles and floor decals_28
+  - first:
+      213: 8873867570391537287
+    second: more particles and floor decals_29
+  - first:
+      213: -1818464953281102685
+    second: more particles and floor decals_30
+  - first:
+      213: -897283445154085702
+    second: more particles and floor decals_31
+  - first:
+      213: -7692528738595756884
+    second: more particles and floor decals_32
+  - first:
+      213: 2510287135815779594
+    second: more particles and floor decals_33
+  - first:
+      213: 3934517207593664048
+    second: more particles and floor decals_34
+  - first:
+      213: -2751962451736527125
+    second: more particles and floor decals_35
+  - first:
+      213: 2117462351199177392
+    second: more particles and floor decals_36
+  - first:
+      213: 7819959906182483031
+    second: more particles and floor decals_37
+  - first:
+      213: -4176177161484580668
+    second: more particles and floor decals_38
+  - first:
+      213: 5735707879638832374
+    second: more particles and floor decals_39
+  - first:
+      213: 1347298881214763520
+    second: more particles and floor decals_40
+  - first:
+      213: 3579912508644047912
+    second: more particles and floor decals_41
+  - first:
+      213: -7576113144439333955
+    second: more particles and floor decals_42
+  - first:
+      213: -762781482611065639
+    second: more particles and floor decals_43
+  - first:
+      213: 1093205326133209626
+    second: more particles and floor decals_44
+  - first:
+      213: -2228790226067554358
+    second: more particles and floor decals_45
+  - first:
+      213: 1852466682306046240
+    second: more particles and floor decals_46
+  - first:
+      213: 8746447651937308785
+    second: more particles and floor decals_47
+  - first:
+      213: 6751225263386546066
+    second: more particles and floor decals_48
+  - first:
+      213: -3075841101934125429
+    second: more particles and floor decals_49
+  - first:
+      213: 8989722763485267387
+    second: more particles and floor decals_50
+  - first:
+      213: 8298140067655999003
+    second: more particles and floor decals_51
+  - first:
+      213: -7673403014886180922
+    second: more particles and floor decals_52
+  - first:
+      213: -8870342571670275360
+    second: more particles and floor decals_53
+  - first:
+      213: 3707558650203116437
+    second: more particles and floor decals_54
+  - first:
+      213: 2230386560061240406
+    second: more particles and floor decals_55
+  - first:
+      213: 4231208189413731872
+    second: more particles and floor decals_56
+  - first:
+      213: -3332201641945728401
+    second: more particles and floor decals_57
+  - first:
+      213: -2786058608824893921
+    second: more particles and floor decals_58
+  - first:
+      213: 1945635551882943522
+    second: more particles and floor decals_59
+  - first:
+      213: 995569682661525518
+    second: more particles and floor decals_60
+  - first:
+      213: -3036253301013473586
+    second: more particles and floor decals_61
+  - first:
+      213: 3052836872072149984
+    second: more particles and floor decals_62
+  - first:
+      213: 8670016518709695581
+    second: more particles and floor decals_63
+  - first:
+      213: -250369560902808836
+    second: more particles and floor decals_64
+  - first:
+      213: 1446180922695679457
+    second: more particles and floor decals_65
+  - first:
+      213: -3529046561576079876
+    second: more particles and floor decals_66
+  - first:
+      213: 406532396213874024
+    second: more particles and floor decals_67
+  - first:
+      213: -3667165254524146875
+    second: more particles and floor decals_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 648
+        width: 90
+        height: 128
+      alignment: 9
+      pivot: {x: 0.4362464, y: 0.10878134}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eebce8a59c7f5174fad87d672f240f23
+      internalID: 1824102334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_1
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 662
+        width: 111
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5328956, y: 0.28521442}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41e4168e74c49a54cba1323ffe92dc7b
+      internalID: -356474128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_2
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 450
+        width: 91
+        height: 109
+      alignment: 9
+      pivot: {x: 0.5260813, y: 0.5217742}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71543f8c82c265c4fb979e1c8e5e12d8
+      internalID: -617985968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 148
+        width: 179
+        height: 188
+      alignment: 9
+      pivot: {x: 0.4867407, y: 0.48737556}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cbeac82ca367f148bc639aecbf8fec1
+      internalID: 1908547429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 175
+        width: 109
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b55e37cf148eeac4e96bb8a1d24b2e14
+      internalID: -2124797611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_5
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 448
+        width: 63
+        height: 109
+      alignment: 9
+      pivot: {x: 0.34930807, y: 0.49564496}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25574abe0116bc4458da073b0f7513bf
+      internalID: -51298181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 469
+        width: 56
+        height: 91
+      alignment: 9
+      pivot: {x: 0.44914135, y: 0.45305356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed96b415a20c9fd4fb6614d586aeb1d8
+      internalID: -1912183281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_7
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 646
+        width: 87
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87cb9920d5412734396b6b460c4d92b8
+      internalID: -338231894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_8
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 640
+        width: 54
+        height: 87
+      alignment: 9
+      pivot: {x: 0.47102186, y: 0.20021635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 980d6845fc3ec7441bd407fdb785a562
+      internalID: 1759097884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_9
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 814
+        width: 169
+        height: 152
+      alignment: 9
+      pivot: {x: 0.45175752, y: 0.28380063}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d12e809a082e36a4baeb697e67e3bae2
+      internalID: -1808610112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_10
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 813
+        width: 146
+        height: 156
+      alignment: 9
+      pivot: {x: 0.50714594, y: 0.4431571}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1a318c45ceaab1479a9a02e09466b77
+      internalID: 1362346780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_11
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 828
+        width: 155
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f81217b5f80a6bc41a9cf0d0df18097a
+      internalID: 1099269668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particles (FoxStarFlowerRockFlag)_12
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 657
+        width: 158
+        height: 281
+      alignment: 9
+      pivot: {x: 0.29697296, y: 0.095322795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 173e7bac81c3f94409dbf7014ae58582
+      internalID: 1430920473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f387869521c9fc147b2bb406b252a3c4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":975.0,"y":222.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      particles (FoxStarFlowerRockFlag)_0: 1824102334
+      particles (FoxStarFlowerRockFlag)_1: -356474128
+      particles (FoxStarFlowerRockFlag)_10: 1362346780
+      particles (FoxStarFlowerRockFlag)_11: 1099269668
+      particles (FoxStarFlowerRockFlag)_12: 1430920473
+      particles (FoxStarFlowerRockFlag)_2: -617985968
+      particles (FoxStarFlowerRockFlag)_3: 1908547429
+      particles (FoxStarFlowerRockFlag)_4: -2124797611
+      particles (FoxStarFlowerRockFlag)_5: -51298181
+      particles (FoxStarFlowerRockFlag)_6: -1912183281
+      particles (FoxStarFlowerRockFlag)_7: -338231894
+      particles (FoxStarFlowerRockFlag)_8: 1759097884
+      particles (FoxStarFlowerRockFlag)_9: -1808610112
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
