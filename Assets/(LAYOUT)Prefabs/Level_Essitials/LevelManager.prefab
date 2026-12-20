@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6872056883628089681}
   - component: {fileID: 3760854578387994099}
   - component: {fileID: 27003855283331630}
+  - component: {fileID: 1605891703123133536}
   m_Layer: 0
   m_Name: LevelManager
   m_TagString: Untagged
@@ -80,3 +81,18 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+--- !u!114 &1605891703123133536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7654417111982976703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb1ddf34e2f4ecc4992d4a6e7be0d0fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TimeScaleModifierScript
+  DefaultTimeScale: 1
+  DefaultAmount: 0.2
+  DefaultDuration: 0.2
