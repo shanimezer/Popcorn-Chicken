@@ -3,17 +3,18 @@ using UnityEngine;
 public class ExplosionForce : MonoBehaviour
 {
     private Collider2D[] inExplosionRadius;
-    [SerializeField] private float ExplosionorceMulti =10f;
+    [SerializeField] private float ExplosionorceMulti = 10f;
     public float explosionRadius = 10;
     
-    public GameObject explosion;
+    [SerializeField] private GameObject ExplosionParticles;
+    [SerializeField] private GameObject SmokeTrail;
 
     public bool ShowRadius = true;
 
     public void Explode()
     { 
        //Debug.Log("🐔 BOOM");
-       GameObject _exp = Instantiate(explosion, transform.position, transform.rotation);
+       GameObject _exp = Instantiate(ExplosionParticles, transform.position, transform.rotation);
         TimeScaleModifierScript.TriggerTimeSlow();
         //Destroy(_exp, 1.5f);
         
@@ -33,6 +34,19 @@ public class ExplosionForce : MonoBehaviour
                     SoundManager.instance.PlaySound2D("ChickenPops");
                     float explostionForce = ExplosionorceMulti / distanceVector.magnitude;
                     o_rb.AddForce(distanceVector.normalized * explostionForce, ForceMode2D.Impulse);
+
+                    //smoke trail
+                    if (SmokeTrail) 
+                    {
+                        GameObject smoketrailP = Instantiate(SmokeTrail);
+                        smoketrailP.transform.SetParent(o.transform);
+                        smoketrailP.transform.position = o.transform.position;
+                    }
+                    
+
+                    
+
+                    
                 } 
             }
         }

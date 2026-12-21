@@ -111,5 +111,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExplosionForce
   ExplosionorceMulti: 23
   explosionRadius: 2.14
-  explosion: {fileID: 5484726745493770016, guid: 3f217e124923fb04a9aa61e8abda792b, type: 3}
+  ExplosionParticles: {fileID: 5484726745493770016, guid: 3f217e124923fb04a9aa61e8abda792b, type: 3}
+  SmokeTrail: {fileID: 6403041511084166456, guid: 65e223a57b880c142bd40365e45f94a7, type: 3}
   ShowRadius: 0
