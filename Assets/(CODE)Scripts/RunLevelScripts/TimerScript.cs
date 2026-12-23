@@ -12,6 +12,7 @@ public class TimerScript : MonoBehaviour
 
     public float TimeInLevel = 10;
     private bool isPaused = true;
+    public bool IsClockRunning = true;
 
     public GameObject LevelManager;
 
@@ -39,6 +40,11 @@ public class TimerScript : MonoBehaviour
     
     public void PauseTimer (bool IsPaused)
     {
+        if (!IsClockRunning) 
+        {
+            return;
+        }
+
         isPaused = IsPaused;
     }
 

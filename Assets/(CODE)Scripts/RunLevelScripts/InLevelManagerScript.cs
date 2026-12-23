@@ -22,6 +22,7 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
     public GameObject WinScreenObject;
 
     private bool IsLevelWon = false;
+    [SerializeField] private bool IsClockRunning = true;
 
     private void Start()
     {
@@ -30,13 +31,15 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
 
         //subscribe to egg
         MouseTouch reduceTimeEvent = FindAnyObjectByType<MouseTouch>().GetComponent<MouseTouch>();
-        
+
         reduceTimeEvent.ReduceLevelTime.AddListener((num) =>
         {
 
         });
 
         reduceTimeEvent.ReduceLevelTime.AddListener(AddLevelTime);
+
+        SetClockActive(IsClockRunning);
 
     }
 
@@ -46,26 +49,26 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
         TimerScript.TimeInLevel = TimeInLevel;
     }
 
-    private void PauseTimer(bool IsPaused) 
-    { 
+    private void PauseTimer(bool IsPaused)
+    {
         TimerScript TimerScript = TimerObject.GetComponent<TimerScript>();
         TimerScript.PauseTimer(IsPaused);
     }
-    public void StartLevel() 
+    public void StartLevel()
     {
         IsLevelRunning = true;
         PauseGame(false);
     }
-    public void PauseGame(bool IsPaused) 
+    public void PauseGame(bool IsPaused)
     {
         bool IsActive = !IsPaused;
-        if (IsLevelRunning) 
+        if (IsLevelRunning)
         {
             PauseTimer(IsPaused);
             TouchManagerObject.SetActive(IsActive);
             AnimalEnablerScript.SetElementsActive(IsActive);
             //consider adding chicken counter here
-            if (EggSpawnerObject != null) 
+            if (EggSpawnerObject != null)
             {
                 EggSpawnerObject.SetActive(IsActive);
             }
@@ -80,9 +83,9 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
     public void LoseLevel()
     {
         WaveManger waveManager = GetComponent<WaveManger>();
-        if(waveManager != null) 
+        if (waveManager != null)
         {
-            if (waveManager.SetUpNewWave()) 
+            if (waveManager.SetUpNewWave())
             {
                 PauseGame(true);
                 IsLevelRunning = false;
@@ -94,13 +97,13 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
 
         EndLevel(false);
     }
-    public void AddLevelTime(float timeToAdd) 
+    public void AddLevelTime(float timeToAdd)
     {
-        
+
         TimerObject.GetComponent<TimerScript>().AddLevelTime(timeToAdd);
     }
 
-    private void EndLevel(bool isLevelWon) 
+    private void EndLevel(bool isLevelWon)
     {
         PauseTimer(true);
         TouchManagerObject.SetActive(false);
@@ -113,23 +116,38 @@ public class InLevelManagerScript : MonoBehaviour, IDataPersistenceManager
         }
 
         //hides only the fox
-        if (isLevelWon) 
+        if (isLevelWon)
         {
             AnimalEnablerScript.SetElementsActive(true, true);
         }
 
         IsLevelWon = isLevelWon;
-        if (DataPersistenceManager.Instance != null) 
+        if (DataPersistenceManager.Instance != null)
         {
             DataPersistenceManager.Instance.SaveGame();
         }
-        else 
+        else
         {
             Debug.Log("Running in test mode, Saving disabled");
         }
-        
-        
+
+
     }
+
+    private void SetClockActive(bool doActivateClock) 
+    {
+        if (doActivateClock) 
+        {
+            return;
+        }
+
+        TimerScript timescript = TimerObject.GetComponent<TimerScript>();
+
+        timescript.IsClockRunning = false;
+
+    
+    }
+        
 
     public void SaveData(GameData gamedata)
     {
